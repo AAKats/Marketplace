@@ -1,0 +1,33 @@
+00:24:35.764 | DEBUG    | New user details:
+
+00:24:35.764 | DEBUG    |   name: Wanda
+
+00:24:35.764 | DEBUG    |   email: 500fd03d_goodwinmichelle@example.com
+
+00:24:35.764 | DEBUG    |   title: Mr
+
+00:24:35.764 | DEBUG    |   birth_day: 19
+
+00:24:35.764 | DEBUG    |   birth_month: 4
+
+00:24:35.764 | DEBUG    |   birth_year: 1938
+
+00:24:35.764 | DEBUG    |   firstname: Wanda
+
+00:24:35.764 | DEBUG    |   lastname: Weaver
+
+00:24:35.764 | DEBUG    |   company: Bell Ltd
+
+00:24:35.764 | DEBUG    |   address1: 468 Timothy Burg Apt. 486
+
+00:24:35.764 | DEBUG    |   address2: Apt. 146
+
+00:24:35.764 | DEBUG    |   country: India
+
+00:24:35.764 | DEBUG    |   state: Pennsylvania
+
+00:24:35.764 | DEBUG    |   city: East Leah
+
+00:24:35.764 | DEBUG    |   zipcode: 46800
+
+00:24:35.843 | DEBUG    | Status code correct: 200
