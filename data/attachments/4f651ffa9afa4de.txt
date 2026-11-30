@@ -1,0 +1,169 @@
+01:13:43.493 | DEBUG    | Product Blue Top added, quantity 1
+
+01:13:44.328 | DEBUG    | Product Blue Top added, quantity 2
+
+01:13:45.180 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:13:46.506 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:13:46.841 | DEBUG    | Proceed to checkout button clicked
+
+01:13:47.037 | DEBUG    | Register via modal button clicked
+
+01:13:47.045 | DEBUG    | New user Signup title is presented
+
+01:13:47.052 | DEBUG    | New user Signup title text is correct
+
+01:13:47.056 | DEBUG    | Signup email field is presented
+
+01:13:47.060 | DEBUG    | Signup name field is presented
+
+01:13:47.098 | DEBUG    | Email signup field filled
+
+01:13:47.124 | DEBUG    | Name signup field filled
+
+01:13:47.299 | DEBUG    | Signup button is clicked
+
+01:13:47.310 | DEBUG    | Account information title is presented
+
+01:13:47.317 | DEBUG    | Account information title text is correct
+
+01:13:47.338 | DEBUG    | Mr radiobutton is presented
+
+01:13:47.342 | DEBUG    | Mrs radiobutton is presented
+
+01:13:47.372 | DEBUG    | Selected MRS title
+
+01:13:47.377 | DEBUG    | Password field is presented
+
+01:13:47.407 | DEBUG    | Password is filled in
+
+01:13:47.412 | DEBUG    | Day of birth list is presented
+
+01:13:47.448 | DEBUG    | Day of birth selected
+
+01:13:47.454 | DEBUG    | Month of birth list is presented
+
+01:13:47.483 | DEBUG    | Month of birth selected
+
+01:13:47.488 | DEBUG    | Year of birth list is presented
+
+01:13:47.518 | DEBUG    | Year of birth selected
+
+01:13:47.551 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+01:13:47.551 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+01:13:47.556 | DEBUG    | First name field is presented
+
+01:13:47.581 | DEBUG    | First name is filled in
+
+01:13:47.588 | DEBUG    | Last name field is presented
+
+01:13:47.614 | DEBUG    | Last name is filled in
+
+01:13:47.620 | DEBUG    | Company field is presented
+
+01:13:47.647 | DEBUG    | Company is filled in
+
+01:13:47.653 | DEBUG    | Address 1 field is presented
+
+01:13:47.685 | DEBUG    | Address 1 is filled in
+
+01:13:47.691 | DEBUG    | Address 2 field is presented
+
+01:13:47.718 | DEBUG    | Address 2 is filled in
+
+01:13:47.754 | DEBUG    | State field is presented
+
+01:13:47.780 | DEBUG    | State is filled in
+
+01:13:47.786 | DEBUG    | City field is presented
+
+01:13:47.814 | DEBUG    | City is filled in
+
+01:13:47.820 | DEBUG    | Zipcode field is presented
+
+01:13:47.845 | DEBUG    | Zipcode is filled in
+
+01:13:47.852 | DEBUG    | Mobile number field is presented
+
+01:13:47.879 | DEBUG    | Mobile number is filled in
+
+01:13:48.727 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:13:48.742 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:13:48.742 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:13:48.746 | DEBUG    | Continue button is presented
+
+01:13:49.217 | DEBUG    | Username is correct Logged in as Marcus
+
+01:13:50.359 | DEBUG    | Proceed to checkout button clicked
+
+01:13:50.372 | DEBUG    | Name is correct in the delivery information: Mrs. Marcus Williams
+
+01:13:50.382 | DEBUG    | Company name is correct in the delivery information: Martin Group
+
+01:13:50.392 | DEBUG    | Address 1 is correct in the delivery information: 1362 Jeffrey Manors
+
+01:13:50.402 | DEBUG    | Address 2 is correct in the delivery information: Apt. 344
+
+01:13:50.412 | DEBUG    | City is correct in the delivery information: North Frank Florida 65546
+
+01:13:50.422 | DEBUG    | Country is correct in the delivery information: Israel
+
+01:13:50.432 | DEBUG    | Phone is correct in the delivery information: 905-926-2856
+
+01:13:50.442 | DEBUG    | Name is correct in the billing information: Mrs. Marcus Williams
+
+01:13:50.452 | DEBUG    | Company name is correct in the billing information: Martin Group
+
+01:13:50.462 | DEBUG    | Address 1 is correct in the billing information: 1362 Jeffrey Manors
+
+01:13:50.472 | DEBUG    | Address 2 is correct in the billing information: Apt. 344
+
+01:13:50.481 | DEBUG    | City is correct in the billing information: North Frank Florida 65546
+
+01:13:50.491 | DEBUG    | Country is correct in the billing information: Israel
+
+01:13:50.501 | DEBUG    | Phone is correct in the billing information: 905-926-2856
+
+01:13:50.509 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+01:13:50.523 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:13:50.529 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:13:50.538 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+01:13:50.538 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+01:13:50.554 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:13:50.563 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:13:50.580 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:13:50.589 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:13:50.641 | DEBUG    | Comment filled in with: Without enter arm culture man people. Well fly article design bed.
+
+01:13:50.824 | DEBUG    | Place order button clicked
+
+01:13:50.862 | DEBUG    | Name on card filled in with: ****
+
+01:13:50.896 | DEBUG    | Card number filled in with: ****3000
+
+01:13:52.360 | DEBUG    | Pay and confirm button clicked
+
+01:13:52.389 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+01:13:52.616 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:13:52.616 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:13:52.616 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:13:53.291 | DEBUG    | Continue button clicked

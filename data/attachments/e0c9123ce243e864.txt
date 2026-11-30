@@ -1,0 +1,13 @@
+01:13:38.897 | DEBUG    | Product "Cotton Silk Hand Block Print Saree" (ID: 39) opened
+
+01:13:38.946 | DEBUG    | Quantity = 3 selected
+
+01:13:38.983 | DEBUG    | Product was added to cart
+
+01:13:40.911 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+01:13:40.920 | DEBUG    | Product: Cotton Silk Hand Block Print Saree found in cart: Cotton Silk Hand Block Print Saree
+
+01:13:40.934 | DEBUG    | Product Cotton Silk Hand Block Print Saree price in cart: 3000 matches added price: 3000
+
+01:13:40.952 | DEBUG    | Product Cotton Silk Hand Block Print Saree quantity in cart: 3 matches added quantity: 3

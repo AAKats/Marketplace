@@ -1,0 +1,37 @@
+01:16:00.302 | DEBUG    | New user details:
+
+01:16:00.302 | DEBUG    |   name: Juan
+
+01:16:00.302 | DEBUG    |   email: 60153e0f_thomas54@example.com
+
+01:16:00.302 | DEBUG    |   title: Mrs
+
+01:16:00.302 | DEBUG    |   birth_day: 23
+
+01:16:00.302 | DEBUG    |   birth_month: 3
+
+01:16:00.302 | DEBUG    |   birth_year: 1931
+
+01:16:00.302 | DEBUG    |   firstname: Juan
+
+01:16:00.302 | DEBUG    |   lastname: Keith
+
+01:16:00.302 | DEBUG    |   company: Cross Group
+
+01:16:00.302 | DEBUG    |   address1: 65035 Bob Creek
+
+01:16:00.302 | DEBUG    |   address2: Apt. 774
+
+01:16:00.302 | DEBUG    |   country: New Zealand
+
+01:16:00.302 | DEBUG    |   state: Nebraska
+
+01:16:00.302 | DEBUG    |   city: Lindsaymouth
+
+01:16:00.302 | DEBUG    |   zipcode: 45213
+
+01:16:00.467 | DEBUG    | Status code correct: 200
+
+01:16:00.467 | DEBUG    | ResponseCode correct: 201
+
+01:16:00.467 | DEBUG    | Response message correct: "User created!"

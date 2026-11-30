@@ -1,0 +1,67 @@
+01:15:10.261 | DEBUG    | Email filled in
+
+01:15:10.290 | DEBUG    | Password filled in
+
+01:15:10.296 | DEBUG    | Login button is presented
+
+01:15:10.325 | DEBUG    | Login button is clicked
+
+01:15:11.425 | DEBUG    | Username is correct Logged in as John
+
+01:15:12.306 | DEBUG    | Product Blue Top added, quantity 1
+
+01:15:13.143 | DEBUG    | Product Blue Top added, quantity 2
+
+01:15:14.593 | DEBUG    | Product Blue Top added, quantity 3
+
+01:15:15.198 | DEBUG    | Proceed to checkout button clicked
+
+01:15:15.210 | DEBUG    | Name is correct in the delivery information: Mr. John Davis
+
+01:15:15.220 | DEBUG    | Company name is correct in the delivery information: Clements-Small
+
+01:15:15.230 | DEBUG    | Address 1 is correct in the delivery information: 413 James Port
+
+01:15:15.240 | DEBUG    | Address 2 is correct in the delivery information: Suite 813
+
+01:15:15.249 | DEBUG    | City is correct in the delivery information: Davidmouth Kentucky 49441
+
+01:15:15.260 | DEBUG    | Country is correct in the delivery information: Canada
+
+01:15:15.270 | DEBUG    | Phone is correct in the delivery information: 877-279-5327
+
+01:15:15.280 | DEBUG    | Name is correct in the billing information: Mr. John Davis
+
+01:15:15.290 | DEBUG    | Company name is correct in the billing information: Clements-Small
+
+01:15:15.300 | DEBUG    | Address 1 is correct in the billing information: 413 James Port
+
+01:15:15.310 | DEBUG    | Address 2 is correct in the billing information: Suite 813
+
+01:15:15.319 | DEBUG    | City is correct in the billing information: Davidmouth Kentucky 49441
+
+01:15:15.329 | DEBUG    | Country is correct in the billing information: Canada
+
+01:15:15.338 | DEBUG    | Phone is correct in the billing information: 877-279-5327
+
+01:15:15.346 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+01:15:15.360 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:15:15.366 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+01:15:15.382 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+01:15:15.397 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+01:15:15.448 | DEBUG    | Comment filled in with: Answer within sort. War story road pay mind option stay.
+
+01:15:15.916 | DEBUG    | Place order button clicked
+
+01:15:15.956 | DEBUG    | Name on card filled in with: ****
+
+01:15:15.999 | DEBUG    | Card number filled in with: ****4806
+
+01:15:16.138 | DEBUG    | Pay and confirm button clicked
+
+01:15:18.129 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

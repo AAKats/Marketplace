@@ -1,0 +1,43 @@
+01:16:00.474 | DEBUG    | New user details:
+
+01:16:00.474 | DEBUG    |   name: Sandra
+
+01:16:00.474 | DEBUG    |   email: 5d8652a1_thomasdaniels@example.com
+
+01:16:00.474 | DEBUG    |   title: Mrs
+
+01:16:00.474 | DEBUG    |   birth_day: 20
+
+01:16:00.474 | DEBUG    |   birth_month: 9
+
+01:16:00.474 | DEBUG    |   birth_year: 1998
+
+01:16:00.474 | DEBUG    |   firstname: Sandra
+
+01:16:00.474 | DEBUG    |   lastname: Baker
+
+01:16:00.474 | DEBUG    |   company: Green, Myers and Farrell
+
+01:16:00.474 | DEBUG    |   address1: 72089 Rivera Club Apt. 776
+
+01:16:00.474 | DEBUG    |   address2: Apt. 150
+
+01:16:00.474 | DEBUG    |   country: Canada
+
+01:16:00.474 | DEBUG    |   state: Florida
+
+01:16:00.474 | DEBUG    |   city: Port Kenneth
+
+01:16:00.474 | DEBUG    |   zipcode: 13835
+
+01:16:00.617 | DEBUG    | Status code correct: 200
+
+01:16:00.617 | DEBUG    | ResponseCode correct: 201
+
+01:16:00.617 | DEBUG    | Response message correct: "User created!"
+
+01:16:00.749 | DEBUG    | Status code correct: 200
+
+01:16:00.749 | DEBUG    | ResponseCode correct: 200
+
+01:16:00.749 | DEBUG    | Response message correct: "Account deleted!"
