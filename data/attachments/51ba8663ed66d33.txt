@@ -1,0 +1,13 @@
+08:55:28.117 | DEBUG    | Product "Rose Pink Embroidered Maxi Dress" (ID: 38) opened
+
+08:55:28.167 | DEBUG    | Quantity = 9 selected
+
+08:55:28.204 | DEBUG    | Product was added to cart
+
+08:55:29.504 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:55:29.513 | DEBUG    | Product: Rose Pink Embroidered Maxi Dress found in cart: Rose Pink Embroidered Maxi Dress
+
+08:55:29.528 | DEBUG    | Product Rose Pink Embroidered Maxi Dress price in cart: 2300 matches added price: 2300
+
+08:55:29.547 | DEBUG    | Product Rose Pink Embroidered Maxi Dress quantity in cart: 9 matches added quantity: 9

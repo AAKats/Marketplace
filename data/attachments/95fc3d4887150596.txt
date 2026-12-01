@@ -1,0 +1,169 @@
+08:55:32.386 | DEBUG    | Product Blue Top added, quantity 1
+
+08:55:33.230 | DEBUG    | Product Blue Top added, quantity 2
+
+08:55:34.084 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:55:35.161 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:55:35.633 | DEBUG    | Proceed to checkout button clicked
+
+08:55:35.997 | DEBUG    | Register via modal button clicked
+
+08:55:36.006 | DEBUG    | New user Signup title is presented
+
+08:55:36.013 | DEBUG    | New user Signup title text is correct
+
+08:55:36.019 | DEBUG    | Signup email field is presented
+
+08:55:36.023 | DEBUG    | Signup name field is presented
+
+08:55:36.060 | DEBUG    | Email signup field filled
+
+08:55:36.088 | DEBUG    | Name signup field filled
+
+08:55:36.516 | DEBUG    | Signup button is clicked
+
+08:55:36.526 | DEBUG    | Account information title is presented
+
+08:55:36.534 | DEBUG    | Account information title text is correct
+
+08:55:36.555 | DEBUG    | Mr radiobutton is presented
+
+08:55:36.559 | DEBUG    | Mrs radiobutton is presented
+
+08:55:36.590 | DEBUG    | Selected MRS title
+
+08:55:36.597 | DEBUG    | Password field is presented
+
+08:55:36.624 | DEBUG    | Password is filled in
+
+08:55:36.631 | DEBUG    | Day of birth list is presented
+
+08:55:36.668 | DEBUG    | Day of birth selected
+
+08:55:36.673 | DEBUG    | Month of birth list is presented
+
+08:55:36.701 | DEBUG    | Month of birth selected
+
+08:55:36.706 | DEBUG    | Year of birth list is presented
+
+08:55:36.736 | DEBUG    | Year of birth selected
+
+08:55:36.768 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+08:55:36.768 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+08:55:36.773 | DEBUG    | First name field is presented
+
+08:55:36.801 | DEBUG    | First name is filled in
+
+08:55:36.806 | DEBUG    | Last name field is presented
+
+08:55:36.835 | DEBUG    | Last name is filled in
+
+08:55:36.840 | DEBUG    | Company field is presented
+
+08:55:36.868 | DEBUG    | Company is filled in
+
+08:55:36.874 | DEBUG    | Address 1 field is presented
+
+08:55:36.905 | DEBUG    | Address 1 is filled in
+
+08:55:36.910 | DEBUG    | Address 2 field is presented
+
+08:55:36.937 | DEBUG    | Address 2 is filled in
+
+08:55:36.975 | DEBUG    | State field is presented
+
+08:55:37.000 | DEBUG    | State is filled in
+
+08:55:37.005 | DEBUG    | City field is presented
+
+08:55:37.034 | DEBUG    | City is filled in
+
+08:55:37.039 | DEBUG    | Zipcode field is presented
+
+08:55:37.066 | DEBUG    | Zipcode is filled in
+
+08:55:37.071 | DEBUG    | Mobile number field is presented
+
+08:55:37.103 | DEBUG    | Mobile number is filled in
+
+08:55:38.427 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:55:38.444 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:55:38.445 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:55:38.452 | DEBUG    | Continue button is presented
+
+08:55:40.000 | DEBUG    | Username is correct Logged in as Jessica
+
+08:55:41.612 | DEBUG    | Proceed to checkout button clicked
+
+08:55:41.626 | DEBUG    | Name is correct in the delivery information: Mrs. Jessica Peters
+
+08:55:41.637 | DEBUG    | Company name is correct in the delivery information: Harris-Rivera
+
+08:55:41.648 | DEBUG    | Address 1 is correct in the delivery information: 0911 Banks Harbor
+
+08:55:41.659 | DEBUG    | Address 2 is correct in the delivery information: Apt. 756
+
+08:55:41.671 | DEBUG    | City is correct in the delivery information: Charlesland Utah 22454
+
+08:55:41.681 | DEBUG    | Country is correct in the delivery information: Singapore
+
+08:55:41.692 | DEBUG    | Phone is correct in the delivery information: 505-756-3807x14780
+
+08:55:41.703 | DEBUG    | Name is correct in the billing information: Mrs. Jessica Peters
+
+08:55:41.714 | DEBUG    | Company name is correct in the billing information: Harris-Rivera
+
+08:55:41.725 | DEBUG    | Address 1 is correct in the billing information: 0911 Banks Harbor
+
+08:55:41.736 | DEBUG    | Address 2 is correct in the billing information: Apt. 756
+
+08:55:41.746 | DEBUG    | City is correct in the billing information: Charlesland Utah 22454
+
+08:55:41.758 | DEBUG    | Country is correct in the billing information: Singapore
+
+08:55:41.769 | DEBUG    | Phone is correct in the billing information: 505-756-3807x14780
+
+08:55:41.778 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+08:55:41.795 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:55:41.802 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:55:41.815 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+08:55:41.815 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+08:55:41.838 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:55:41.849 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:55:41.870 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:55:41.882 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:55:41.964 | DEBUG    | Comment filled in with: Movement pick camera new. Fund cost special dream sell market me.
+
+08:55:42.166 | DEBUG    | Place order button clicked
+
+08:55:42.214 | DEBUG    | Name on card filled in with: ****
+
+08:55:42.250 | DEBUG    | Card number filled in with: ****6560
+
+08:55:43.872 | DEBUG    | Pay and confirm button clicked
+
+08:55:43.899 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+08:55:44.121 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:55:44.122 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:55:44.122 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:55:44.584 | DEBUG    | Continue button clicked

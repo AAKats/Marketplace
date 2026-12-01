@@ -1,0 +1,67 @@
+08:57:10.697 | DEBUG    | Email filled in
+
+08:57:10.725 | DEBUG    | Password filled in
+
+08:57:10.730 | DEBUG    | Login button is presented
+
+08:57:10.761 | DEBUG    | Login button is clicked
+
+08:57:11.921 | DEBUG    | Username is correct Logged in as Austin
+
+08:57:12.806 | DEBUG    | Product Blue Top added, quantity 1
+
+08:57:13.663 | DEBUG    | Product Blue Top added, quantity 2
+
+08:57:14.799 | DEBUG    | Product Blue Top added, quantity 3
+
+08:57:15.414 | DEBUG    | Proceed to checkout button clicked
+
+08:57:15.428 | DEBUG    | Name is correct in the delivery information: Mr. Austin Anderson
+
+08:57:15.438 | DEBUG    | Company name is correct in the delivery information: Edwards Group
+
+08:57:15.450 | DEBUG    | Address 1 is correct in the delivery information: 6592 Lisa Landing
+
+08:57:15.461 | DEBUG    | Address 2 is correct in the delivery information: Apt. 791
+
+08:57:15.472 | DEBUG    | City is correct in the delivery information: Willistown Indiana 75032
+
+08:57:15.483 | DEBUG    | Country is correct in the delivery information: Singapore
+
+08:57:15.496 | DEBUG    | Phone is correct in the delivery information: 001-691-803-2776x4814
+
+08:57:15.507 | DEBUG    | Name is correct in the billing information: Mr. Austin Anderson
+
+08:57:15.519 | DEBUG    | Company name is correct in the billing information: Edwards Group
+
+08:57:15.529 | DEBUG    | Address 1 is correct in the billing information: 6592 Lisa Landing
+
+08:57:15.540 | DEBUG    | Address 2 is correct in the billing information: Apt. 791
+
+08:57:15.551 | DEBUG    | City is correct in the billing information: Willistown Indiana 75032
+
+08:57:15.561 | DEBUG    | Country is correct in the billing information: Singapore
+
+08:57:15.572 | DEBUG    | Phone is correct in the billing information: 001-691-803-2776x4814
+
+08:57:15.580 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:57:15.596 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:57:15.603 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+08:57:15.620 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+08:57:15.637 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+08:57:15.690 | DEBUG    | Comment filled in with: Fire evidence couple performance. Small our window pattern meeting do break.
+
+08:57:16.029 | DEBUG    | Place order button clicked
+
+08:57:16.068 | DEBUG    | Name on card filled in with: ****
+
+08:57:16.103 | DEBUG    | Card number filled in with: ****7401
+
+08:57:16.240 | DEBUG    | Pay and confirm button clicked
+
+08:57:17.673 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

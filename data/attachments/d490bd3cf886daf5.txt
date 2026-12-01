@@ -1,0 +1,165 @@
+08:57:58.465 | DEBUG    | New user Signup title is presented
+
+08:57:58.475 | DEBUG    | New user Signup title text is correct
+
+08:57:58.480 | DEBUG    | Signup email field is presented
+
+08:57:58.484 | DEBUG    | Signup name field is presented
+
+08:57:58.522 | DEBUG    | Email signup field filled
+
+08:57:58.548 | DEBUG    | Name signup field filled
+
+08:57:58.719 | DEBUG    | Signup button is clicked
+
+08:57:58.731 | DEBUG    | Account information title is presented
+
+08:57:58.739 | DEBUG    | Account information title text is correct
+
+08:57:58.761 | DEBUG    | Mr radiobutton is presented
+
+08:57:58.765 | DEBUG    | Mrs radiobutton is presented
+
+08:57:58.795 | DEBUG    | Selected MR title
+
+08:57:58.800 | DEBUG    | Password field is presented
+
+08:57:58.831 | DEBUG    | Password is filled in
+
+08:57:58.836 | DEBUG    | Day of birth list is presented
+
+08:57:58.874 | DEBUG    | Day of birth selected
+
+08:57:58.879 | DEBUG    | Month of birth list is presented
+
+08:57:58.909 | DEBUG    | Month of birth selected
+
+08:57:58.914 | DEBUG    | Year of birth list is presented
+
+08:57:58.943 | DEBUG    | Year of birth selected
+
+08:57:58.974 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+08:57:58.975 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+08:57:58.980 | DEBUG    | First name field is presented
+
+08:57:59.007 | DEBUG    | First name is filled in
+
+08:57:59.012 | DEBUG    | Last name field is presented
+
+08:57:59.039 | DEBUG    | Last name is filled in
+
+08:57:59.044 | DEBUG    | Company field is presented
+
+08:57:59.073 | DEBUG    | Company is filled in
+
+08:57:59.078 | DEBUG    | Address 1 field is presented
+
+08:57:59.113 | DEBUG    | Address 1 is filled in
+
+08:57:59.118 | DEBUG    | Address 2 field is presented
+
+08:57:59.143 | DEBUG    | Address 2 is filled in
+
+08:57:59.181 | DEBUG    | State field is presented
+
+08:57:59.208 | DEBUG    | State is filled in
+
+08:57:59.213 | DEBUG    | City field is presented
+
+08:57:59.242 | DEBUG    | City is filled in
+
+08:57:59.248 | DEBUG    | Zipcode field is presented
+
+08:57:59.273 | DEBUG    | Zipcode is filled in
+
+08:57:59.279 | DEBUG    | Mobile number field is presented
+
+08:57:59.307 | DEBUG    | Mobile number is filled in
+
+08:58:00.163 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:58:00.181 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:58:00.181 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:00.185 | DEBUG    | Continue button is presented
+
+08:58:00.943 | DEBUG    | Username is correct Logged in as Stephanie
+
+08:58:02.499 | DEBUG    | Product Blue Top added, quantity 1
+
+08:58:03.343 | DEBUG    | Product Blue Top added, quantity 2
+
+08:58:04.209 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:58:05.614 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:58:06.165 | DEBUG    | Proceed to checkout button clicked
+
+08:58:06.180 | DEBUG    | Name is correct in the delivery information: Mr. Stephanie Ross
+
+08:58:06.192 | DEBUG    | Company name is correct in the delivery information: Richmond and Sons
+
+08:58:06.204 | DEBUG    | Address 1 is correct in the delivery information: 0830 Kaitlyn Underpass Apt. 923
+
+08:58:06.216 | DEBUG    | Address 2 is correct in the delivery information: Apt. 760
+
+08:58:06.227 | DEBUG    | City is correct in the delivery information: South Saraborough Montana 14264
+
+08:58:06.237 | DEBUG    | Country is correct in the delivery information: Israel
+
+08:58:06.248 | DEBUG    | Phone is correct in the delivery information: (270)841-8637
+
+08:58:06.259 | DEBUG    | Name is correct in the billing information: Mr. Stephanie Ross
+
+08:58:06.270 | DEBUG    | Company name is correct in the billing information: Richmond and Sons
+
+08:58:06.282 | DEBUG    | Address 1 is correct in the billing information: 0830 Kaitlyn Underpass Apt. 923
+
+08:58:06.292 | DEBUG    | Address 2 is correct in the billing information: Apt. 760
+
+08:58:06.303 | DEBUG    | City is correct in the billing information: South Saraborough Montana 14264
+
+08:58:06.314 | DEBUG    | Country is correct in the billing information: Israel
+
+08:58:06.325 | DEBUG    | Phone is correct in the billing information: (270)841-8637
+
+08:58:06.333 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+08:58:06.349 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:58:06.356 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:58:06.367 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+08:58:06.367 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+08:58:06.384 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:58:06.395 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:58:06.413 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:58:06.423 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:58:06.482 | DEBUG    | Comment filled in with: Evening executive suggest increase write determine. Member system direction letter Congress system.
+
+08:58:06.659 | DEBUG    | Place order button clicked
+
+08:58:06.696 | DEBUG    | Name on card filled in with: ****
+
+08:58:06.729 | DEBUG    | Card number filled in with: ****6633
+
+08:58:08.146 | DEBUG    | Pay and confirm button clicked
+
+08:58:08.178 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+08:58:08.413 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:58:08.413 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:58:08.413 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:09.023 | DEBUG    | Continue button clicked

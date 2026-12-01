@@ -1,0 +1,17 @@
+08:57:56.380 | DEBUG    | New user Signup title is presented
+
+08:57:56.390 | DEBUG    | New user Signup title text is correct
+
+08:57:56.394 | DEBUG    | Signup email field is presented
+
+08:57:56.399 | DEBUG    | Signup name field is presented
+
+08:57:56.436 | DEBUG    | Existing email filled in
+
+08:57:56.461 | DEBUG    | Name signup field filled
+
+08:57:56.494 | DEBUG    | Signup button is clicked
+
+08:57:57.006 | DEBUG    | Error is presented
+
+08:57:57.014 | DEBUG    | Error message is correct: Email Address already exist!

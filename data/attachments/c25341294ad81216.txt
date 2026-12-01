@@ -1,0 +1,37 @@
+08:58:09.984 | DEBUG    | New user details:
+
+08:58:09.984 | DEBUG    |   name: Brittany
+
+08:58:09.984 | DEBUG    |   email: ab323be9_booneryan@example.net
+
+08:58:09.984 | DEBUG    |   title: Mrs
+
+08:58:09.984 | DEBUG    |   birth_day: 10
+
+08:58:09.984 | DEBUG    |   birth_month: 12
+
+08:58:09.984 | DEBUG    |   birth_year: 1937
+
+08:58:09.984 | DEBUG    |   firstname: Brittany
+
+08:58:09.984 | DEBUG    |   lastname: Powers
+
+08:58:09.984 | DEBUG    |   company: Vincent, Hardin and Cox
+
+08:58:09.984 | DEBUG    |   address1: 43837 Kyle Glens Apt. 823
+
+08:58:09.984 | DEBUG    |   address2: Apt. 179
+
+08:58:09.984 | DEBUG    |   country: New Zealand
+
+08:58:09.984 | DEBUG    |   state: Connecticut
+
+08:58:09.984 | DEBUG    |   city: West Lisaland
+
+08:58:09.984 | DEBUG    |   zipcode: 48769
+
+08:58:10.112 | DEBUG    | Status code correct: 200
+
+08:58:10.112 | DEBUG    | ResponseCode correct: 201
+
+08:58:10.113 | DEBUG    | Response message correct: "User created!"

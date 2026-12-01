@@ -1,0 +1,49 @@
+08:55:57.407 | DEBUG    | Search field is presented
+
+08:55:57.446 | DEBUG    | Search field is filled in with: "Sleeves Top and Short - Blue & Pink"
+
+08:55:57.452 | DEBUG    | Search button is presented
+
+08:55:57.736 | DEBUG    | Search button is clicked
+
+08:55:57.749 | DEBUG    | Title is presented
+
+08:55:57.750 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+08:55:57.753 | DEBUG    | 1 products found
+
+08:55:57.756 | DEBUG    | "Sleeves Top and Short - Blue & Pink" product found, and contains "Sleeves Top and Short - Blue & Pink"
+
+08:55:58.870 | DEBUG    | Product Sleeves Top and Short - Blue & Pink added, quantity 1
+
+08:55:59.158 | DEBUG    | Product: Sleeves Top and Short - Blue & Pink found in cart: Sleeves Top and Short - Blue & Pink
+
+08:55:59.174 | DEBUG    | Product Sleeves Top and Short - Blue & Pink price in cart: 478 matches added price: 478
+
+08:55:59.191 | DEBUG    | Product Sleeves Top and Short - Blue & Pink quantity in cart: 1 matches added quantity: 1
+
+08:55:59.209 | DEBUG    | Product Sleeves Top and Short - Blue & Pink total in cart: 478 matches expected total: 478
+
+08:55:59.390 | DEBUG    | Login email field is presented
+
+08:55:59.395 | DEBUG    | Password field is presented
+
+08:55:59.430 | DEBUG    | Email filled in
+
+08:55:59.456 | DEBUG    | Password filled in
+
+08:55:59.461 | DEBUG    | Login button is presented
+
+08:55:59.489 | DEBUG    | Login button is clicked
+
+08:56:00.997 | DEBUG    | Product: Sleeves Top and Short - Blue & Pink found in cart: Sleeves Top and Short - Blue & Pink
+
+08:56:01.009 | DEBUG    | Product Sleeves Top and Short - Blue & Pink price in cart: 478 matches added price: 478
+
+08:56:01.025 | DEBUG    | Product Sleeves Top and Short - Blue & Pink quantity in cart: 1 matches added quantity: 1
+
+08:56:01.041 | DEBUG    | Product Sleeves Top and Short - Blue & Pink total in cart: 478 matches expected total: 478
+
+08:56:05.640 | DEBUG    | All products deleted
+
+08:56:05.647 | DEBUG    | Empty cart text correct: Cart is empty!

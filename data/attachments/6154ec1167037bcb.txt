@@ -1,0 +1,43 @@
+08:58:10.119 | DEBUG    | New user details:
+
+08:58:10.119 | DEBUG    |   name: Emily
+
+08:58:10.119 | DEBUG    |   email: e23dc7bb_kristin40@example.net
+
+08:58:10.119 | DEBUG    |   title: Mr
+
+08:58:10.119 | DEBUG    |   birth_day: 27
+
+08:58:10.119 | DEBUG    |   birth_month: 4
+
+08:58:10.119 | DEBUG    |   birth_year: 2021
+
+08:58:10.119 | DEBUG    |   firstname: Emily
+
+08:58:10.119 | DEBUG    |   lastname: Newton
+
+08:58:10.119 | DEBUG    |   company: Jones Inc
+
+08:58:10.119 | DEBUG    |   address1: 59461 Lee Avenue
+
+08:58:10.119 | DEBUG    |   address2: Apt. 995
+
+08:58:10.119 | DEBUG    |   country: United States
+
+08:58:10.119 | DEBUG    |   state: Maine
+
+08:58:10.120 | DEBUG    |   city: Blankenshipview
+
+08:58:10.120 | DEBUG    |   zipcode: 39695
+
+08:58:10.269 | DEBUG    | Status code correct: 200
+
+08:58:10.270 | DEBUG    | ResponseCode correct: 201
+
+08:58:10.270 | DEBUG    | Response message correct: "User created!"
+
+08:58:10.406 | DEBUG    | Status code correct: 200
+
+08:58:10.407 | DEBUG    | ResponseCode correct: 200
+
+08:58:10.407 | DEBUG    | Response message correct: "Account deleted!"

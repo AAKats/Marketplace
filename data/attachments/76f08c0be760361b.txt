@@ -1,0 +1,17 @@
+08:57:43.721 | DEBUG    | Scrolled to recommended items
+
+08:57:43.753 | DEBUG    | Recommended items title is correct: "RECOMMENDED ITEMS"
+
+08:57:44.413 | DEBUG    | Switched to next recommended items slide
+
+08:57:44.537 | DEBUG    | Found 6 recommended products
+
+08:57:44.569 | DEBUG    | Recommended product "Blue Top" added to cart, quantity 1
+
+08:57:46.631 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:57:46.641 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+08:57:46.655 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:57:46.672 | DEBUG    | Product Blue Top quantity in cart: 1 matches added quantity: 1

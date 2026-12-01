@@ -1,0 +1,17 @@
+08:56:48.044 | DEBUG    | Login title is presented
+
+08:56:48.053 | DEBUG    | Login title text is correct
+
+08:56:48.058 | DEBUG    | Login email field is presented
+
+08:56:48.062 | DEBUG    | Password field is presented
+
+08:56:48.099 | DEBUG    | Email filled in
+
+08:56:48.126 | DEBUG    | Password filled in
+
+08:56:48.131 | DEBUG    | Login button is presented
+
+08:56:50.761 | DEBUG    | Login button is clicked
+
+08:56:50.775 | DEBUG    | Username is correct Logged in as Austin
