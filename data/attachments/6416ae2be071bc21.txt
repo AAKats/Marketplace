@@ -1,0 +1,13 @@
+15:35:13.294 | DEBUG    | Product "Cotton Mull Embroidered Dress" (ID: 20) opened
+
+15:35:13.353 | DEBUG    | Quantity = 1 selected
+
+15:35:13.391 | DEBUG    | Product was added to cart
+
+15:35:17.701 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+15:35:17.710 | DEBUG    | Product: Cotton Mull Embroidered Dress found in cart: Cotton Mull Embroidered Dress
+
+15:35:17.725 | DEBUG    | Product Cotton Mull Embroidered Dress price in cart: 1190 matches added price: 1190
+
+15:35:17.744 | DEBUG    | Product Cotton Mull Embroidered Dress quantity in cart: 1 matches added quantity: 1

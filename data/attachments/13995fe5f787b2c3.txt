@@ -1,0 +1,7 @@
+15:37:59.997 | DEBUG    | Text is correct: SUBSCRIPTION
+
+15:38:00.051 | DEBUG    | Email filled in with "ba344973_davidwilliams@example.org"
+
+15:38:00.092 | DEBUG    | Subscribe button is clicked
+
+15:38:00.112 | DEBUG    | Text is correct: You have been successfully subscribed!

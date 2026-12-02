@@ -1,0 +1,15 @@
+15:38:02.230 | DEBUG    | Products list is presented
+
+15:38:02.576 | DEBUG    | View button for the 1 product from the start (id = 2) clicked
+
+15:38:02.584 | DEBUG    | Product name field is presented
+
+15:38:02.590 | DEBUG    | Category field is presented
+
+15:38:02.595 | DEBUG    | Price field is presented
+
+15:38:02.600 | DEBUG    | Availability field is presented
+
+15:38:02.605 | DEBUG    | Condition field is presented
+
+15:38:02.611 | DEBUG    | Brand field is presented

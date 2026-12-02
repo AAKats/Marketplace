@@ -1,0 +1,17 @@
+15:38:29.547 | DEBUG    | New user Signup title is presented
+
+15:38:29.556 | DEBUG    | New user Signup title text is correct
+
+15:38:29.562 | DEBUG    | Signup email field is presented
+
+15:38:29.567 | DEBUG    | Signup name field is presented
+
+15:38:29.605 | DEBUG    | Existing email filled in
+
+15:38:29.631 | DEBUG    | Name signup field filled
+
+15:38:29.664 | DEBUG    | Signup button is clicked
+
+15:38:29.835 | DEBUG    | Error is presented
+
+15:38:29.844 | DEBUG    | Error message is correct: Email Address already exist!

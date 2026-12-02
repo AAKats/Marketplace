@@ -1,0 +1,39 @@
+15:37:18.745 | DEBUG    | Main title is presented
+
+15:37:18.763 | DEBUG    | Main title is correct: CONTACT US
+
+15:37:18.768 | DEBUG    | Second title is presented
+
+15:37:18.781 | DEBUG    | Second title is correct: GET IN TOUCH
+
+15:37:18.787 | DEBUG    | Name field is presented
+
+15:37:18.818 | DEBUG    | Name field filled in with: Annette
+
+15:37:18.824 | DEBUG    | Email field is presented
+
+15:37:18.861 | DEBUG    | Email field filled in with: 2ee956cc_sandersmorgan@example.org
+
+15:37:18.868 | DEBUG    | Subject field is presented
+
+15:37:18.896 | DEBUG    | Subject field filled in with: Again.
+
+15:37:18.902 | DEBUG    | Message field is presented
+
+15:37:18.963 | DEBUG    | Message field filled in with: Your avoid short street beyond nature. Movement say card success reach skin participant.
+
+15:37:18.969 | DEBUG    | Upload field is presented
+
+15:37:18.989 | DEBUG    | File uploaded
+
+15:37:18.996 | DEBUG    | Submit button is presented
+
+15:37:19.056 | DEBUG    | Alert is presented
+
+15:37:19.096 | DEBUG    | Success message is presented
+
+15:37:19.096 | DEBUG    | Success message is correct
+
+15:37:19.101 | DEBUG    | Home button is presented
+
+15:37:19.829 | DEBUG    | Home button is clicked

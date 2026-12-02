@@ -1,0 +1,49 @@
+15:36:17.711 | DEBUG    | Search field is presented
+
+15:36:17.746 | DEBUG    | Search field is filled in with: "Sleeveless Dress"
+
+15:36:17.751 | DEBUG    | Search button is presented
+
+15:36:18.080 | DEBUG    | Search button is clicked
+
+15:36:18.094 | DEBUG    | Title is presented
+
+15:36:18.094 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+15:36:18.097 | DEBUG    | 1 products found
+
+15:36:18.101 | DEBUG    | "Sleeveless Dress" product found, and contains "Sleeveless Dress"
+
+15:36:19.322 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+15:36:19.656 | DEBUG    | Product: Sleeveless Dress found in cart: Sleeveless Dress
+
+15:36:19.671 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+15:36:19.688 | DEBUG    | Product Sleeveless Dress quantity in cart: 1 matches added quantity: 1
+
+15:36:19.705 | DEBUG    | Product Sleeveless Dress total in cart: 1000 matches expected total: 1000
+
+15:36:19.909 | DEBUG    | Login email field is presented
+
+15:36:19.914 | DEBUG    | Password field is presented
+
+15:36:19.949 | DEBUG    | Email filled in
+
+15:36:19.976 | DEBUG    | Password filled in
+
+15:36:19.982 | DEBUG    | Login button is presented
+
+15:36:23.674 | DEBUG    | Login button is clicked
+
+15:36:24.756 | DEBUG    | Product: Sleeveless Dress found in cart: Sleeveless Dress
+
+15:36:24.769 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+15:36:24.785 | DEBUG    | Product Sleeveless Dress quantity in cart: 1 matches added quantity: 1
+
+15:36:24.801 | DEBUG    | Product Sleeveless Dress total in cart: 1000 matches expected total: 1000
+
+15:36:29.406 | DEBUG    | All products deleted
+
+15:36:29.412 | DEBUG    | Empty cart text correct: Cart is empty!

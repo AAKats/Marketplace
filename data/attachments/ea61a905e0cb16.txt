@@ -1,0 +1,135 @@
+15:32:51.922 | DEBUG    | Product Blue Top added, quantity 1
+
+15:32:53.799 | DEBUG    | Product Blue Top added, quantity 2
+
+15:32:55.159 | DEBUG    | Product Men Tshirt added, quantity 1
+
+15:32:56.513 | DEBUG    | Product Men Tshirt added, quantity 2
+
+15:32:57.876 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+15:32:59.225 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+15:33:01.105 | DEBUG    | Product Stylish Dress added, quantity 1
+
+15:33:02.456 | DEBUG    | Product Stylish Dress added, quantity 2
+
+15:33:03.827 | DEBUG    | Product Winter Top added, quantity 1
+
+15:33:04.664 | DEBUG    | Product Winter Top added, quantity 2
+
+15:33:06.026 | DEBUG    | Product Summer White Top added, quantity 1
+
+15:33:07.372 | DEBUG    | Product Summer White Top added, quantity 2
+
+15:33:08.727 | DEBUG    | Product Madame Top For Women added, quantity 1
+
+15:33:10.077 | DEBUG    | Product Madame Top For Women added, quantity 2
+
+15:33:10.937 | DEBUG    | Product Fancy Green Top added, quantity 1
+
+15:33:12.291 | DEBUG    | Product Fancy Green Top added, quantity 2
+
+15:33:13.665 | DEBUG    | Product Sleeves Printed Top - White added, quantity 1
+
+15:33:15.537 | DEBUG    | Product Sleeves Printed Top - White added, quantity 2
+
+15:33:17.404 | DEBUG    | Product Half Sleeves Top Schiffli Detailing - Pink added, quantity 1
+
+15:33:20.277 | DEBUG    | Product Half Sleeves Top Schiffli Detailing - Pink added, quantity 2
+
+15:33:21.643 | DEBUG    | Product Frozen Tops For Kids added, quantity 1
+
+15:33:23.497 | DEBUG    | Product Frozen Tops For Kids added, quantity 2
+
+15:33:25.370 | DEBUG    | Product Full Sleeves Top Cherry - Pink added, quantity 1
+
+15:33:27.739 | DEBUG    | Product Full Sleeves Top Cherry - Pink added, quantity 2
+
+15:33:28.606 | DEBUG    | Product Printed Off Shoulder Top - White added, quantity 1
+
+15:33:29.957 | DEBUG    | Product Printed Off Shoulder Top - White added, quantity 2
+
+15:33:31.328 | DEBUG    | Product Sleeves Top and Short - Blue & Pink added, quantity 1
+
+15:33:33.197 | DEBUG    | Product Sleeves Top and Short - Blue & Pink added, quantity 2
+
+15:33:34.568 | DEBUG    | Product Little Girls Mr. Panda Shirt added, quantity 1
+
+15:33:35.924 | DEBUG    | Product Little Girls Mr. Panda Shirt added, quantity 2
+
+15:33:37.803 | DEBUG    | Product Sleeveless Unicorn Patch Gown - Pink added, quantity 1
+
+15:33:48.259 | DEBUG    | Product Sleeveless Unicorn Patch Gown - Pink added, quantity 2
+
+15:33:50.137 | DEBUG    | Product Cotton Mull Embroidered Dress added, quantity 1
+
+15:33:51.488 | DEBUG    | Product Cotton Mull Embroidered Dress added, quantity 2
+
+15:33:52.861 | DEBUG    | Product Blue Cotton Indie Mickey Dress added, quantity 1
+
+15:33:54.223 | DEBUG    | Product Blue Cotton Indie Mickey Dress added, quantity 2
+
+15:33:56.104 | DEBUG    | Product Long Maxi Tulle Fancy Dress Up Outfits -Pink added, quantity 1
+
+15:33:57.456 | DEBUG    | Product Long Maxi Tulle Fancy Dress Up Outfits -Pink added, quantity 2
+
+15:33:58.826 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi added, quantity 1
+
+15:34:00.189 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi added, quantity 2
+
+15:34:01.567 | DEBUG    | Product Colour Blocked Shirt – Sky Blue added, quantity 1
+
+15:34:02.922 | DEBUG    | Product Colour Blocked Shirt – Sky Blue added, quantity 2
+
+15:34:04.289 | DEBUG    | Product Pure Cotton V-Neck T-Shirt added, quantity 1
+
+15:34:05.637 | DEBUG    | Product Pure Cotton V-Neck T-Shirt added, quantity 2
+
+15:34:07.519 | DEBUG    | Product Green Side Placket Detail T-Shirt added, quantity 1
+
+15:34:08.873 | DEBUG    | Product Green Side Placket Detail T-Shirt added, quantity 2
+
+15:34:10.244 | DEBUG    | Product Premium Polo T-Shirts added, quantity 1
+
+15:34:11.095 | DEBUG    | Product Premium Polo T-Shirts added, quantity 2
+
+15:34:12.462 | DEBUG    | Product Pure Cotton Neon Green Tshirt added, quantity 1
+
+15:34:14.329 | DEBUG    | Product Pure Cotton Neon Green Tshirt added, quantity 2
+
+15:34:16.201 | DEBUG    | Product Soft Stretch Jeans added, quantity 1
+
+15:34:17.557 | DEBUG    | Product Soft Stretch Jeans added, quantity 2
+
+15:34:18.420 | DEBUG    | Product Regular Fit Straight Jeans added, quantity 1
+
+15:34:19.262 | DEBUG    | Product Regular Fit Straight Jeans added, quantity 2
+
+15:34:20.118 | DEBUG    | Product Grunt Blue Slim Fit Jeans added, quantity 1
+
+15:34:21.471 | DEBUG    | Product Grunt Blue Slim Fit Jeans added, quantity 2
+
+15:34:23.353 | DEBUG    | Product Rose Pink Embroidered Maxi Dress added, quantity 1
+
+15:34:25.213 | DEBUG    | Product Rose Pink Embroidered Maxi Dress added, quantity 2
+
+15:34:35.673 | DEBUG    | Product Cotton Silk Hand Block Print Saree added, quantity 1
+
+15:34:46.122 | DEBUG    | Product Cotton Silk Hand Block Print Saree added, quantity 2
+
+15:34:48.002 | DEBUG    | Product Rust Red Linen Saree added, quantity 1
+
+15:34:50.369 | DEBUG    | Product Rust Red Linen Saree added, quantity 2
+
+15:34:52.249 | DEBUG    | Product Beautiful Peacock Blue Cotton Linen Saree added, quantity 1
+
+15:34:54.108 | DEBUG    | Product Beautiful Peacock Blue Cotton Linen Saree added, quantity 2
+
+15:34:55.481 | DEBUG    | Product Lace Top For Women added, quantity 1
+
+15:34:56.836 | DEBUG    | Product Lace Top For Women added, quantity 2
+
+15:34:58.717 | DEBUG    | Product GRAPHIC DESIGN MEN T SHIRT - BLUE added, quantity 1
+
+15:35:02.968 | DEBUG    | Product GRAPHIC DESIGN MEN T SHIRT - BLUE added, quantity 2

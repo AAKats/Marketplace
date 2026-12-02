@@ -1,0 +1,11 @@
+15:37:56.935 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+15:37:56.978 | DEBUG    | Review name field filled in with "Sheri Ryan"
+
+15:37:57.023 | DEBUG    | Review email field filled in with "d6ca0248_andrewmiles@example.net"
+
+15:37:57.080 | DEBUG    | Review message field filled in with "Put sister those. Join red bit into finally manager recently two."
+
+15:37:57.119 | DEBUG    | Submit review button clicked
+
+15:37:57.139 | DEBUG    | Success review message is displayed

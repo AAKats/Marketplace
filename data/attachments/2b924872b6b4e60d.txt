@@ -1,0 +1,75 @@
+15:38:45.170 | DEBUG    | New user details:
+
+15:38:45.170 | DEBUG    |   name: Kirk
+
+15:38:45.170 | DEBUG    |   email: c92116ee_francisco43@example.org
+
+15:38:45.170 | DEBUG    |   title: Mr
+
+15:38:45.170 | DEBUG    |   birth_day: 24
+
+15:38:45.170 | DEBUG    |   birth_month: 8
+
+15:38:45.170 | DEBUG    |   birth_year: 1932
+
+15:38:45.170 | DEBUG    |   firstname: Kirk
+
+15:38:45.170 | DEBUG    |   lastname: Casey
+
+15:38:45.170 | DEBUG    |   company: Burton-White
+
+15:38:45.170 | DEBUG    |   address1: 709 Washington Fort Apt. 741
+
+15:38:45.170 | DEBUG    |   address2: Suite 829
+
+15:38:45.170 | DEBUG    |   country: Israel
+
+15:38:45.170 | DEBUG    |   state: Kansas
+
+15:38:45.170 | DEBUG    |   city: Johnsmouth
+
+15:38:45.170 | DEBUG    |   zipcode: 87221
+
+15:38:45.409 | DEBUG    | Status code correct: 200
+
+15:38:45.409 | DEBUG    | ResponseCode correct: 201
+
+15:38:45.409 | DEBUG    | Response message correct: "User created!"
+
+15:38:45.410 | DEBUG    | Updated user details:
+
+15:38:45.410 | DEBUG    |   name: Kirk
+
+15:38:45.410 | DEBUG    |   email: c92116ee_francisco43@example.org
+
+15:38:45.410 | DEBUG    |   title: Mr
+
+15:38:45.410 | DEBUG    |   birth_day: 24
+
+15:38:45.410 | DEBUG    |   birth_month: 8
+
+15:38:45.410 | DEBUG    |   birth_year: 1932
+
+15:38:45.410 | DEBUG    |   firstname: Kirk
+
+15:38:45.410 | DEBUG    |   lastname: Casey
+
+15:38:45.410 | DEBUG    |   company: Burton-White
+
+15:38:45.410 | DEBUG    |   address1: 709 Washington Fort Apt. 741
+
+15:38:45.410 | DEBUG    |   address2: Suite 829
+
+15:38:45.410 | DEBUG    |   country: Israel
+
+15:38:45.410 | DEBUG    |   state: Kansas
+
+15:38:45.410 | DEBUG    |   city: Johnsmouth
+
+15:38:45.411 | DEBUG    |   zipcode: 87221
+
+15:38:45.576 | DEBUG    | Status code correct: 200
+
+15:38:45.576 | DEBUG    | ResponseCode correct: 200
+
+15:38:45.576 | DEBUG    | Response message correct: "User updated!"

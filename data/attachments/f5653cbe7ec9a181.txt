@@ -1,0 +1,17 @@
+15:37:21.908 | DEBUG    | Login title is presented
+
+15:37:21.918 | DEBUG    | Login title text is correct
+
+15:37:21.924 | DEBUG    | Login email field is presented
+
+15:37:21.928 | DEBUG    | Password field is presented
+
+15:37:21.968 | DEBUG    | Email filled in
+
+15:37:21.997 | DEBUG    | Password filled in
+
+15:37:22.002 | DEBUG    | Login button is presented
+
+15:37:23.307 | DEBUG    | Login button is clicked
+
+15:37:23.323 | DEBUG    | Username is correct Logged in as Steven
