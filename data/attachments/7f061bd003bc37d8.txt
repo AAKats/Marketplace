@@ -1,0 +1,49 @@
+20:09:16.426 | DEBUG    | Search field is presented
+
+20:09:16.462 | DEBUG    | Search field is filled in with: "Madame Top For Women"
+
+20:09:16.468 | DEBUG    | Search button is presented
+
+20:09:16.657 | DEBUG    | Search button is clicked
+
+20:09:16.672 | DEBUG    | Title is presented
+
+20:09:16.672 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+20:09:16.675 | DEBUG    | 1 products found
+
+20:09:16.679 | DEBUG    | "Madame Top For Women" product found, and contains "Madame Top For Women"
+
+20:09:17.686 | DEBUG    | Product Madame Top For Women added, quantity 1
+
+20:09:17.872 | DEBUG    | Product: Madame Top For Women found in cart: Madame Top For Women
+
+20:09:17.888 | DEBUG    | Product Madame Top For Women price in cart: 1000 matches added price: 1000
+
+20:09:17.905 | DEBUG    | Product Madame Top For Women quantity in cart: 1 matches added quantity: 1
+
+20:09:17.922 | DEBUG    | Product Madame Top For Women total in cart: 1000 matches expected total: 1000
+
+20:09:18.055 | DEBUG    | Login email field is presented
+
+20:09:18.061 | DEBUG    | Password field is presented
+
+20:09:18.095 | DEBUG    | Email filled in
+
+20:09:18.123 | DEBUG    | Password filled in
+
+20:09:18.129 | DEBUG    | Login button is presented
+
+20:09:19.475 | DEBUG    | Login button is clicked
+
+20:09:19.680 | DEBUG    | Product: Madame Top For Women found in cart: Madame Top For Women
+
+20:09:19.692 | DEBUG    | Product Madame Top For Women price in cart: 1000 matches added price: 1000
+
+20:09:19.707 | DEBUG    | Product Madame Top For Women quantity in cart: 1 matches added quantity: 1
+
+20:09:19.723 | DEBUG    | Product Madame Top For Women total in cart: 1000 matches expected total: 1000
+
+20:09:24.329 | DEBUG    | All products deleted
+
+20:09:24.335 | DEBUG    | Empty cart text correct: Cart is empty!

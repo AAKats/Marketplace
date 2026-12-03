@@ -1,0 +1,43 @@
+20:11:05.176 | DEBUG    | New user details:
+
+20:11:05.176 | DEBUG    |   name: Kimberly
+
+20:11:05.176 | DEBUG    |   email: cb558b8f_saramcintosh@example.com
+
+20:11:05.176 | DEBUG    |   title: Mr
+
+20:11:05.176 | DEBUG    |   birth_day: 18
+
+20:11:05.176 | DEBUG    |   birth_month: 9
+
+20:11:05.176 | DEBUG    |   birth_year: 1959
+
+20:11:05.176 | DEBUG    |   firstname: Kimberly
+
+20:11:05.176 | DEBUG    |   lastname: Gonzales
+
+20:11:05.176 | DEBUG    |   company: Jones-Hoover
+
+20:11:05.176 | DEBUG    |   address1: 617 Cisneros Via Suite 325
+
+20:11:05.176 | DEBUG    |   address2: Apt. 060
+
+20:11:05.176 | DEBUG    |   country: India
+
+20:11:05.176 | DEBUG    |   state: Arizona
+
+20:11:05.176 | DEBUG    |   city: Rodriguezfort
+
+20:11:05.176 | DEBUG    |   zipcode: 43724
+
+20:11:05.262 | DEBUG    | Status code correct: 200
+
+20:11:05.262 | DEBUG    | ResponseCode correct: 201
+
+20:11:05.262 | DEBUG    | Response message correct: "User created!"
+
+20:11:05.348 | DEBUG    | Status code correct: 200
+
+20:11:05.348 | DEBUG    | ResponseCode correct: 200
+
+20:11:05.348 | DEBUG    | Response message correct: "Account deleted!"

@@ -1,0 +1,13 @@
+20:08:51.530 | DEBUG    | Product "Soft Stretch Jeans" (ID: 33) opened
+
+20:08:51.591 | DEBUG    | Quantity = 1 selected
+
+20:08:51.626 | DEBUG    | Product was added to cart
+
+20:08:52.338 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+20:08:52.346 | DEBUG    | Product: Soft Stretch Jeans found in cart: Soft Stretch Jeans
+
+20:08:52.361 | DEBUG    | Product Soft Stretch Jeans price in cart: 799 matches added price: 799
+
+20:08:52.378 | DEBUG    | Product Soft Stretch Jeans quantity in cart: 1 matches added quantity: 1

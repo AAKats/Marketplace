@@ -1,0 +1,169 @@
+20:08:54.670 | DEBUG    | Product Blue Top added, quantity 1
+
+20:08:55.530 | DEBUG    | Product Blue Top added, quantity 2
+
+20:08:56.395 | DEBUG    | Product Men Tshirt added, quantity 1
+
+20:08:57.409 | DEBUG    | Product Men Tshirt added, quantity 2
+
+20:08:57.662 | DEBUG    | Proceed to checkout button clicked
+
+20:08:57.821 | DEBUG    | Register via modal button clicked
+
+20:08:57.830 | DEBUG    | New user Signup title is presented
+
+20:08:57.836 | DEBUG    | New user Signup title text is correct
+
+20:08:57.841 | DEBUG    | Signup email field is presented
+
+20:08:57.845 | DEBUG    | Signup name field is presented
+
+20:08:57.892 | DEBUG    | Email signup field filled
+
+20:08:57.918 | DEBUG    | Name signup field filled
+
+20:08:58.067 | DEBUG    | Signup button is clicked
+
+20:08:58.079 | DEBUG    | Account information title is presented
+
+20:08:58.086 | DEBUG    | Account information title text is correct
+
+20:08:58.106 | DEBUG    | Mr radiobutton is presented
+
+20:08:58.110 | DEBUG    | Mrs radiobutton is presented
+
+20:08:58.163 | DEBUG    | Selected MR title
+
+20:08:58.169 | DEBUG    | Password field is presented
+
+20:08:58.216 | DEBUG    | Password is filled in
+
+20:08:58.222 | DEBUG    | Day of birth list is presented
+
+20:08:58.268 | DEBUG    | Day of birth selected
+
+20:08:58.276 | DEBUG    | Month of birth list is presented
+
+20:08:58.313 | DEBUG    | Month of birth selected
+
+20:08:58.319 | DEBUG    | Year of birth list is presented
+
+20:08:58.356 | DEBUG    | Year of birth selected
+
+20:08:58.396 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+20:08:58.396 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+20:08:58.402 | DEBUG    | First name field is presented
+
+20:08:58.438 | DEBUG    | First name is filled in
+
+20:08:58.445 | DEBUG    | Last name field is presented
+
+20:08:58.473 | DEBUG    | Last name is filled in
+
+20:08:58.479 | DEBUG    | Company field is presented
+
+20:08:58.512 | DEBUG    | Company is filled in
+
+20:08:58.518 | DEBUG    | Address 1 field is presented
+
+20:08:58.553 | DEBUG    | Address 1 is filled in
+
+20:08:58.560 | DEBUG    | Address 2 field is presented
+
+20:08:58.587 | DEBUG    | Address 2 is filled in
+
+20:08:58.629 | DEBUG    | State field is presented
+
+20:08:58.657 | DEBUG    | State is filled in
+
+20:08:58.664 | DEBUG    | City field is presented
+
+20:08:58.696 | DEBUG    | City is filled in
+
+20:08:58.701 | DEBUG    | Zipcode field is presented
+
+20:08:58.731 | DEBUG    | Zipcode is filled in
+
+20:08:58.736 | DEBUG    | Mobile number field is presented
+
+20:08:58.769 | DEBUG    | Mobile number is filled in
+
+20:09:00.260 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+20:09:00.278 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+20:09:00.278 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+20:09:00.286 | DEBUG    | Continue button is presented
+
+20:09:00.933 | DEBUG    | Username is correct Logged in as Leah
+
+20:09:02.218 | DEBUG    | Proceed to checkout button clicked
+
+20:09:02.232 | DEBUG    | Name is correct in the delivery information: Mr. Leah Contreras
+
+20:09:02.243 | DEBUG    | Company name is correct in the delivery information: Gonzalez-Mitchell
+
+20:09:02.253 | DEBUG    | Address 1 is correct in the delivery information: 09247 Smith Rue Apt. 346
+
+20:09:02.263 | DEBUG    | Address 2 is correct in the delivery information: Apt. 780
+
+20:09:02.273 | DEBUG    | City is correct in the delivery information: Port Christyberg Indiana 41055
+
+20:09:02.284 | DEBUG    | Country is correct in the delivery information: Israel
+
+20:09:02.297 | DEBUG    | Phone is correct in the delivery information: 001-247-523-4111
+
+20:09:02.310 | DEBUG    | Name is correct in the billing information: Mr. Leah Contreras
+
+20:09:02.321 | DEBUG    | Company name is correct in the billing information: Gonzalez-Mitchell
+
+20:09:02.332 | DEBUG    | Address 1 is correct in the billing information: 09247 Smith Rue Apt. 346
+
+20:09:02.343 | DEBUG    | Address 2 is correct in the billing information: Apt. 780
+
+20:09:02.353 | DEBUG    | City is correct in the billing information: Port Christyberg Indiana 41055
+
+20:09:02.364 | DEBUG    | Country is correct in the billing information: Israel
+
+20:09:02.374 | DEBUG    | Phone is correct in the billing information: 001-247-523-4111
+
+20:09:02.382 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+20:09:02.398 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+20:09:02.404 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+20:09:02.414 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+20:09:02.414 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+20:09:02.431 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+20:09:02.441 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+20:09:02.458 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+20:09:02.468 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+20:09:02.531 | DEBUG    | Comment filled in with: Car total bill laugh move. Music region culture outside view. Lot like tell media.
+
+20:09:02.698 | DEBUG    | Place order button clicked
+
+20:09:02.737 | DEBUG    | Name on card filled in with: ****
+
+20:09:02.840 | DEBUG    | Card number filled in with: ****8823
+
+20:09:04.302 | DEBUG    | Pay and confirm button clicked
+
+20:09:04.329 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+20:09:04.514 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+20:09:04.514 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+20:09:04.514 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+20:09:04.901 | DEBUG    | Continue button clicked

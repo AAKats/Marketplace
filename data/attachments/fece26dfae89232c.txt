@@ -1,0 +1,163 @@
+20:09:26.816 | DEBUG    | New user Signup title is presented
+
+20:09:26.825 | DEBUG    | New user Signup title text is correct
+
+20:09:26.829 | DEBUG    | Signup email field is presented
+
+20:09:26.833 | DEBUG    | Signup name field is presented
+
+20:09:26.873 | DEBUG    | Email signup field filled
+
+20:09:26.905 | DEBUG    | Name signup field filled
+
+20:09:27.054 | DEBUG    | Signup button is clicked
+
+20:09:27.067 | DEBUG    | Account information title is presented
+
+20:09:27.074 | DEBUG    | Account information title text is correct
+
+20:09:27.094 | DEBUG    | Mr radiobutton is presented
+
+20:09:27.098 | DEBUG    | Mrs radiobutton is presented
+
+20:09:27.129 | DEBUG    | Selected MRS title
+
+20:09:27.135 | DEBUG    | Password field is presented
+
+20:09:27.167 | DEBUG    | Password is filled in
+
+20:09:27.172 | DEBUG    | Day of birth list is presented
+
+20:09:27.208 | DEBUG    | Day of birth selected
+
+20:09:27.214 | DEBUG    | Month of birth list is presented
+
+20:09:27.246 | DEBUG    | Month of birth selected
+
+20:09:27.251 | DEBUG    | Year of birth list is presented
+
+20:09:27.281 | DEBUG    | Year of birth selected
+
+20:09:27.313 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+20:09:27.345 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+20:09:27.350 | DEBUG    | First name field is presented
+
+20:09:27.376 | DEBUG    | First name is filled in
+
+20:09:27.381 | DEBUG    | Last name field is presented
+
+20:09:27.408 | DEBUG    | Last name is filled in
+
+20:09:27.413 | DEBUG    | Company field is presented
+
+20:09:27.446 | DEBUG    | Company is filled in
+
+20:09:27.451 | DEBUG    | Address 1 field is presented
+
+20:09:27.481 | DEBUG    | Address 1 is filled in
+
+20:09:27.486 | DEBUG    | Address 2 field is presented
+
+20:09:27.514 | DEBUG    | Address 2 is filled in
+
+20:09:27.552 | DEBUG    | State field is presented
+
+20:09:27.581 | DEBUG    | State is filled in
+
+20:09:27.586 | DEBUG    | City field is presented
+
+20:09:27.627 | DEBUG    | City is filled in
+
+20:09:27.633 | DEBUG    | Zipcode field is presented
+
+20:09:27.657 | DEBUG    | Zipcode is filled in
+
+20:09:27.662 | DEBUG    | Mobile number field is presented
+
+20:09:27.694 | DEBUG    | Mobile number is filled in
+
+20:09:28.316 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+20:09:28.331 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+20:09:28.332 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+20:09:28.335 | DEBUG    | Continue button is presented
+
+20:09:28.882 | DEBUG    | Username is correct Logged in as Timothy
+
+20:09:29.764 | DEBUG    | Product Blue Top added, quantity 1
+
+20:09:30.605 | DEBUG    | Product Blue Top added, quantity 2
+
+20:09:31.459 | DEBUG    | Product Men Tshirt added, quantity 1
+
+20:09:32.334 | DEBUG    | Product Men Tshirt added, quantity 2
+
+20:09:33.200 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+20:09:34.572 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+20:09:34.891 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+20:09:34.891 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+20:09:34.891 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+20:09:34.906 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+20:09:34.912 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+20:09:34.919 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+20:09:34.936 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+20:09:34.946 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+20:09:34.956 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+20:09:34.974 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+20:09:34.983 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+20:09:34.993 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+20:09:35.287 | DEBUG    | Proceed to checkout button clicked
+
+20:09:35.300 | DEBUG    | Name is correct in the delivery information: Mrs. Timothy Henson
+
+20:09:35.311 | DEBUG    | Company name is correct in the delivery information: French, Davies and Mcgee
+
+20:09:35.322 | DEBUG    | Address 1 is correct in the delivery information: 392 Fisher Summit
+
+20:09:35.332 | DEBUG    | Address 2 is correct in the delivery information: Suite 643
+
+20:09:35.342 | DEBUG    | City is correct in the delivery information: Lake Charles Pennsylvania 66476
+
+20:09:35.352 | DEBUG    | Country is correct in the delivery information: Singapore
+
+20:09:35.365 | DEBUG    | Phone is correct in the delivery information: 929-657-9193x09313
+
+20:09:35.375 | DEBUG    | Name is correct in the billing information: Mrs. Timothy Henson
+
+20:09:35.386 | DEBUG    | Company name is correct in the billing information: French, Davies and Mcgee
+
+20:09:35.396 | DEBUG    | Address 1 is correct in the billing information: 392 Fisher Summit
+
+20:09:35.406 | DEBUG    | Address 2 is correct in the billing information: Suite 643
+
+20:09:35.416 | DEBUG    | City is correct in the billing information: Lake Charles Pennsylvania 66476
+
+20:09:35.427 | DEBUG    | Country is correct in the billing information: Singapore
+
+20:09:35.437 | DEBUG    | Phone is correct in the billing information: 929-657-9193x09313
+
+20:09:35.620 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+20:09:35.620 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+20:09:35.620 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+20:09:36.687 | DEBUG    | Continue button clicked

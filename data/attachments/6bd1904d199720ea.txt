@@ -1,0 +1,165 @@
+20:10:55.930 | DEBUG    | New user Signup title is presented
+
+20:10:55.940 | DEBUG    | New user Signup title text is correct
+
+20:10:55.944 | DEBUG    | Signup email field is presented
+
+20:10:55.948 | DEBUG    | Signup name field is presented
+
+20:10:55.988 | DEBUG    | Email signup field filled
+
+20:10:56.013 | DEBUG    | Name signup field filled
+
+20:10:56.145 | DEBUG    | Signup button is clicked
+
+20:10:56.159 | DEBUG    | Account information title is presented
+
+20:10:56.166 | DEBUG    | Account information title text is correct
+
+20:10:56.186 | DEBUG    | Mr radiobutton is presented
+
+20:10:56.190 | DEBUG    | Mrs radiobutton is presented
+
+20:10:56.221 | DEBUG    | Selected MRS title
+
+20:10:56.227 | DEBUG    | Password field is presented
+
+20:10:56.259 | DEBUG    | Password is filled in
+
+20:10:56.265 | DEBUG    | Day of birth list is presented
+
+20:10:56.300 | DEBUG    | Day of birth selected
+
+20:10:56.306 | DEBUG    | Month of birth list is presented
+
+20:10:56.336 | DEBUG    | Month of birth selected
+
+20:10:56.341 | DEBUG    | Year of birth list is presented
+
+20:10:56.372 | DEBUG    | Year of birth selected
+
+20:10:56.372 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+20:10:56.372 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+20:10:56.379 | DEBUG    | First name field is presented
+
+20:10:56.405 | DEBUG    | First name is filled in
+
+20:10:56.410 | DEBUG    | Last name field is presented
+
+20:10:56.438 | DEBUG    | Last name is filled in
+
+20:10:56.443 | DEBUG    | Company field is presented
+
+20:10:56.472 | DEBUG    | Company is filled in
+
+20:10:56.477 | DEBUG    | Address 1 field is presented
+
+20:10:56.508 | DEBUG    | Address 1 is filled in
+
+20:10:56.513 | DEBUG    | Address 2 field is presented
+
+20:10:56.540 | DEBUG    | Address 2 is filled in
+
+20:10:56.578 | DEBUG    | State field is presented
+
+20:10:56.605 | DEBUG    | State is filled in
+
+20:10:56.610 | DEBUG    | City field is presented
+
+20:10:56.638 | DEBUG    | City is filled in
+
+20:10:56.644 | DEBUG    | Zipcode field is presented
+
+20:10:56.668 | DEBUG    | Zipcode is filled in
+
+20:10:56.674 | DEBUG    | Mobile number field is presented
+
+20:10:56.705 | DEBUG    | Mobile number is filled in
+
+20:10:57.230 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+20:10:57.246 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+20:10:57.246 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+20:10:57.250 | DEBUG    | Continue button is presented
+
+20:10:57.617 | DEBUG    | Username is correct Logged in as Amy
+
+20:10:59.087 | DEBUG    | Product Blue Top added, quantity 1
+
+20:10:59.938 | DEBUG    | Product Blue Top added, quantity 2
+
+20:11:00.791 | DEBUG    | Product Men Tshirt added, quantity 1
+
+20:11:01.793 | DEBUG    | Product Men Tshirt added, quantity 2
+
+20:11:02.210 | DEBUG    | Proceed to checkout button clicked
+
+20:11:02.225 | DEBUG    | Name is correct in the delivery information: Mrs. Amy Powers
+
+20:11:02.235 | DEBUG    | Company name is correct in the delivery information: Pugh-Higgins
+
+20:11:02.246 | DEBUG    | Address 1 is correct in the delivery information: 1408 Anderson Hill
+
+20:11:02.256 | DEBUG    | Address 2 is correct in the delivery information: Suite 891
+
+20:11:02.266 | DEBUG    | City is correct in the delivery information: West Nichole Oklahoma 13940
+
+20:11:02.276 | DEBUG    | Country is correct in the delivery information: Canada
+
+20:11:02.287 | DEBUG    | Phone is correct in the delivery information: +1-388-536-7396x25322
+
+20:11:02.297 | DEBUG    | Name is correct in the billing information: Mrs. Amy Powers
+
+20:11:02.307 | DEBUG    | Company name is correct in the billing information: Pugh-Higgins
+
+20:11:02.319 | DEBUG    | Address 1 is correct in the billing information: 1408 Anderson Hill
+
+20:11:02.328 | DEBUG    | Address 2 is correct in the billing information: Suite 891
+
+20:11:02.339 | DEBUG    | City is correct in the billing information: West Nichole Oklahoma 13940
+
+20:11:02.358 | DEBUG    | Country is correct in the billing information: Canada
+
+20:11:02.378 | DEBUG    | Phone is correct in the billing information: +1-388-536-7396x25322
+
+20:11:02.394 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+20:11:02.409 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+20:11:02.415 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+20:11:02.425 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+20:11:02.425 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+20:11:02.444 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+20:11:02.456 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+20:11:02.475 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+20:11:02.485 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+20:11:02.529 | DEBUG    | Comment filled in with: Thing more any fish team take.
+
+20:11:02.688 | DEBUG    | Place order button clicked
+
+20:11:02.726 | DEBUG    | Name on card filled in with: ****
+
+20:11:02.761 | DEBUG    | Card number filled in with: ****2333
+
+20:11:02.894 | DEBUG    | Pay and confirm button clicked
+
+20:11:04.135 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+20:11:04.299 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+20:11:04.299 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+20:11:04.299 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+20:11:04.582 | DEBUG    | Continue button clicked
