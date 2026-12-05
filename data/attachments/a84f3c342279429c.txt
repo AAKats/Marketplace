@@ -1,0 +1,250 @@
+01:40:44.134 | DEBUG    | Product Blue Top added, quantity 1
+
+01:40:45.014 | DEBUG    | Product Blue Top added, quantity 2
+
+01:40:45.893 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:40:46.777 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:40:47.658 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+01:40:48.534 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+01:40:49.938 | DEBUG    | Product Stylish Dress added, quantity 1
+
+01:40:50.809 | DEBUG    | Product Stylish Dress added, quantity 2
+
+01:40:51.694 | DEBUG    | Product Winter Top added, quantity 1
+
+01:40:52.837 | DEBUG    | Product Winter Top added, quantity 2
+
+01:40:53.169 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:53.169 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:53.169 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:53.169 | DEBUG    | Product: Stylish Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:53.169 | DEBUG    | Product: Winter Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:53.189 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:40:53.197 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:40:53.206 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+01:40:53.215 | DEBUG    | Product Stylish Dress price in cart: 1500 matches added price: 1500
+
+01:40:53.223 | DEBUG    | Product Winter Top price in cart: 600 matches added price: 600
+
+01:40:53.246 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:40:53.259 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:40:53.272 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+01:40:53.285 | DEBUG    | Product Stylish Dress quantity in cart: 2 matches added quantity: 2
+
+01:40:53.298 | DEBUG    | Product Winter Top quantity in cart: 2 matches added quantity: 2
+
+01:40:53.321 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:40:53.334 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:40:53.346 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+01:40:53.359 | DEBUG    | Product Stylish Dress total in cart: 3000 matches expected total: 3000
+
+01:40:53.371 | DEBUG    | Product Winter Top total in cart: 1200 matches expected total: 1200
+
+01:40:53.416 | DEBUG    | Proceed to checkout button clicked
+
+01:40:53.603 | DEBUG    | Register via modal button clicked
+
+01:40:53.613 | DEBUG    | New user Signup title is presented
+
+01:40:53.623 | DEBUG    | New user Signup title text is correct
+
+01:40:53.629 | DEBUG    | Signup email field is presented
+
+01:40:53.636 | DEBUG    | Signup name field is presented
+
+01:40:53.687 | DEBUG    | Email signup field filled
+
+01:40:53.720 | DEBUG    | Name signup field filled
+
+01:40:53.929 | DEBUG    | Signup button is clicked
+
+01:40:53.945 | DEBUG    | Account information title is presented
+
+01:40:53.954 | DEBUG    | Account information title text is correct
+
+01:40:53.983 | DEBUG    | Mr radiobutton is presented
+
+01:40:53.988 | DEBUG    | Mrs radiobutton is presented
+
+01:40:54.029 | DEBUG    | Selected MR title
+
+01:40:54.036 | DEBUG    | Password field is presented
+
+01:40:54.072 | DEBUG    | Password is filled in
+
+01:40:54.080 | DEBUG    | Day of birth list is presented
+
+01:40:54.132 | DEBUG    | Day of birth selected
+
+01:40:54.140 | DEBUG    | Month of birth list is presented
+
+01:40:54.181 | DEBUG    | Month of birth selected
+
+01:40:54.189 | DEBUG    | Year of birth list is presented
+
+01:40:54.234 | DEBUG    | Year of birth selected
+
+01:40:54.235 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+01:40:54.235 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+01:40:54.244 | DEBUG    | First name field is presented
+
+01:40:54.286 | DEBUG    | First name is filled in
+
+01:40:54.293 | DEBUG    | Last name field is presented
+
+01:40:54.330 | DEBUG    | Last name is filled in
+
+01:40:54.338 | DEBUG    | Company field is presented
+
+01:40:54.391 | DEBUG    | Company is filled in
+
+01:40:54.399 | DEBUG    | Address 1 field is presented
+
+01:40:54.459 | DEBUG    | Address 1 is filled in
+
+01:40:54.470 | DEBUG    | Address 2 field is presented
+
+01:40:54.525 | DEBUG    | Address 2 is filled in
+
+01:40:54.596 | DEBUG    | State field is presented
+
+01:40:54.656 | DEBUG    | State is filled in
+
+01:40:54.663 | DEBUG    | City field is presented
+
+01:40:54.706 | DEBUG    | City is filled in
+
+01:40:54.713 | DEBUG    | Zipcode field is presented
+
+01:40:54.745 | DEBUG    | Zipcode is filled in
+
+01:40:54.753 | DEBUG    | Mobile number field is presented
+
+01:40:54.791 | DEBUG    | Mobile number is filled in
+
+01:40:56.129 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:40:56.151 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:40:56.151 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:40:56.156 | DEBUG    | Continue button is presented
+
+01:40:56.911 | DEBUG    | Username is correct Logged in as Adrian
+
+01:40:57.814 | DEBUG    | Proceed to checkout button clicked
+
+01:40:57.831 | DEBUG    | Name is correct in the delivery information: Mr. Adrian Carrillo
+
+01:40:57.845 | DEBUG    | Company name is correct in the delivery information: Dyer, Humphrey and Black
+
+01:40:57.859 | DEBUG    | Address 1 is correct in the delivery information: 42067 Cynthia Path
+
+01:40:57.872 | DEBUG    | Address 2 is correct in the delivery information: Apt. 693
+
+01:40:57.886 | DEBUG    | City is correct in the delivery information: South Cody Arkansas 97730
+
+01:40:57.899 | DEBUG    | Country is correct in the delivery information: Australia
+
+01:40:57.913 | DEBUG    | Phone is correct in the delivery information: 624.982.4559x17576
+
+01:40:57.926 | DEBUG    | Name is correct in the billing information: Mr. Adrian Carrillo
+
+01:40:57.939 | DEBUG    | Company name is correct in the billing information: Dyer, Humphrey and Black
+
+01:40:57.953 | DEBUG    | Address 1 is correct in the billing information: 42067 Cynthia Path
+
+01:40:57.967 | DEBUG    | Address 2 is correct in the billing information: Apt. 693
+
+01:40:57.980 | DEBUG    | City is correct in the billing information: South Cody Arkansas 97730
+
+01:40:57.993 | DEBUG    | Country is correct in the billing information: Australia
+
+01:40:58.007 | DEBUG    | Phone is correct in the billing information: 624.982.4559x17576
+
+01:40:58.032 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:58.032 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:58.032 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:58.032 | DEBUG    | Product: Stylish Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:58.032 | DEBUG    | Product: Winter Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+01:40:58.048 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:40:58.057 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:40:58.066 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+01:40:58.074 | DEBUG    | Product Stylish Dress price in cart: 1500 matches added price: 1500
+
+01:40:58.082 | DEBUG    | Product Winter Top price in cart: 600 matches added price: 600
+
+01:40:58.102 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:40:58.115 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:40:58.127 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+01:40:58.140 | DEBUG    | Product Stylish Dress quantity in cart: 2 matches added quantity: 2
+
+01:40:58.152 | DEBUG    | Product Winter Top quantity in cart: 2 matches added quantity: 2
+
+01:40:58.173 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:40:58.185 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:40:58.197 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+01:40:58.210 | DEBUG    | Product Stylish Dress total in cart: 3000 matches expected total: 3000
+
+01:40:58.223 | DEBUG    | Product Winter Top total in cart: 1200 matches expected total: 1200
+
+01:40:58.301 | DEBUG    | Comment filled in with: Admit herself just. To upon cup recently.
+Loss majority view here now small. Throw fight cell do.
+
+01:40:58.503 | DEBUG    | Place order button clicked
+
+01:40:58.553 | DEBUG    | Name on card filled in with: ****
+
+01:40:58.597 | DEBUG    | Card number filled in with: ****8253
+
+01:41:00.159 | DEBUG    | Pay and confirm button clicked
+
+01:41:00.316 | DEBUG    | Download invoice button clicked
+
+01:41:00.316 | DEBUG    | File downloaded: /home/runner/work/Marketplace/Marketplace/temp/.com.google.Chrome.EwjZmA
+
+01:41:00.317 | DEBUG    | Invoice content is valid
+
+01:41:00.493 | DEBUG    | Continue button clicked
+
+01:41:00.721 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:41:00.721 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:41:00.721 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:41:01.320 | DEBUG    | Continue button clicked

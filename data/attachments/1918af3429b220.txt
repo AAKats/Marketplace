@@ -1,0 +1,49 @@
+01:40:18.648 | DEBUG    | Search field is presented
+
+01:40:18.702 | DEBUG    | Search field is filled in with: "Cotton Mull Embroidered Dress"
+
+01:40:18.709 | DEBUG    | Search button is presented
+
+01:40:19.017 | DEBUG    | Search button is clicked
+
+01:40:19.037 | DEBUG    | Title is presented
+
+01:40:19.037 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+01:40:19.041 | DEBUG    | 1 products found
+
+01:40:19.046 | DEBUG    | "Cotton Mull Embroidered Dress" product found, and contains "Cotton Mull Embroidered Dress"
+
+01:40:20.192 | DEBUG    | Product Cotton Mull Embroidered Dress added, quantity 1
+
+01:40:20.989 | DEBUG    | Product: Cotton Mull Embroidered Dress found in cart: Cotton Mull Embroidered Dress
+
+01:40:21.009 | DEBUG    | Product Cotton Mull Embroidered Dress price in cart: 1190 matches added price: 1190
+
+01:40:21.033 | DEBUG    | Product Cotton Mull Embroidered Dress quantity in cart: 1 matches added quantity: 1
+
+01:40:21.056 | DEBUG    | Product Cotton Mull Embroidered Dress total in cart: 1190 matches expected total: 1190
+
+01:40:21.433 | DEBUG    | Login email field is presented
+
+01:40:21.439 | DEBUG    | Password field is presented
+
+01:40:21.484 | DEBUG    | Email filled in
+
+01:40:21.520 | DEBUG    | Password filled in
+
+01:40:21.526 | DEBUG    | Login button is presented
+
+01:40:24.101 | DEBUG    | Login button is clicked
+
+01:40:24.610 | DEBUG    | Product: Cotton Mull Embroidered Dress found in cart: Cotton Mull Embroidered Dress
+
+01:40:24.628 | DEBUG    | Product Cotton Mull Embroidered Dress price in cart: 1190 matches added price: 1190
+
+01:40:24.649 | DEBUG    | Product Cotton Mull Embroidered Dress quantity in cart: 1 matches added quantity: 1
+
+01:40:24.670 | DEBUG    | Product Cotton Mull Embroidered Dress total in cart: 1190 matches expected total: 1190
+
+01:40:29.805 | DEBUG    | All products deleted
+
+01:40:29.814 | DEBUG    | Empty cart text correct: Cart is empty!

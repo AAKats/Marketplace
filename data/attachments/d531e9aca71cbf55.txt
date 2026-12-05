@@ -1,0 +1,169 @@
+01:39:54.319 | DEBUG    | Product Blue Top added, quantity 1
+
+01:39:55.216 | DEBUG    | Product Blue Top added, quantity 2
+
+01:39:56.119 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:39:57.235 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:39:57.586 | DEBUG    | Proceed to checkout button clicked
+
+01:39:58.037 | DEBUG    | Register via modal button clicked
+
+01:39:58.054 | DEBUG    | New user Signup title is presented
+
+01:39:58.063 | DEBUG    | New user Signup title text is correct
+
+01:39:58.069 | DEBUG    | Signup email field is presented
+
+01:39:58.075 | DEBUG    | Signup name field is presented
+
+01:39:58.125 | DEBUG    | Email signup field filled
+
+01:39:58.160 | DEBUG    | Name signup field filled
+
+01:39:58.203 | DEBUG    | Signup button is clicked
+
+01:39:58.742 | DEBUG    | Account information title is presented
+
+01:39:58.750 | DEBUG    | Account information title text is correct
+
+01:39:58.776 | DEBUG    | Mr radiobutton is presented
+
+01:39:58.782 | DEBUG    | Mrs radiobutton is presented
+
+01:39:58.860 | DEBUG    | Selected MR title
+
+01:39:58.867 | DEBUG    | Password field is presented
+
+01:39:58.927 | DEBUG    | Password is filled in
+
+01:39:58.936 | DEBUG    | Day of birth list is presented
+
+01:39:58.986 | DEBUG    | Day of birth selected
+
+01:39:58.993 | DEBUG    | Month of birth list is presented
+
+01:39:59.035 | DEBUG    | Month of birth selected
+
+01:39:59.042 | DEBUG    | Year of birth list is presented
+
+01:39:59.084 | DEBUG    | Year of birth selected
+
+01:39:59.085 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+01:39:59.128 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+01:39:59.178 | DEBUG    | First name field is presented
+
+01:39:59.212 | DEBUG    | First name is filled in
+
+01:39:59.221 | DEBUG    | Last name field is presented
+
+01:39:59.257 | DEBUG    | Last name is filled in
+
+01:39:59.264 | DEBUG    | Company field is presented
+
+01:39:59.312 | DEBUG    | Company is filled in
+
+01:39:59.321 | DEBUG    | Address 1 field is presented
+
+01:39:59.366 | DEBUG    | Address 1 is filled in
+
+01:39:59.374 | DEBUG    | Address 2 field is presented
+
+01:39:59.410 | DEBUG    | Address 2 is filled in
+
+01:39:59.443 | DEBUG    | State field is presented
+
+01:39:59.478 | DEBUG    | State is filled in
+
+01:39:59.487 | DEBUG    | City field is presented
+
+01:39:59.529 | DEBUG    | City is filled in
+
+01:39:59.538 | DEBUG    | Zipcode field is presented
+
+01:39:59.574 | DEBUG    | Zipcode is filled in
+
+01:39:59.581 | DEBUG    | Mobile number field is presented
+
+01:39:59.627 | DEBUG    | Mobile number is filled in
+
+01:40:00.967 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:40:00.994 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:40:00.994 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:40:01.000 | DEBUG    | Continue button is presented
+
+01:40:01.611 | DEBUG    | Username is correct Logged in as Rebecca
+
+01:40:02.914 | DEBUG    | Proceed to checkout button clicked
+
+01:40:02.932 | DEBUG    | Name is correct in the delivery information: Mr. Rebecca Fowler
+
+01:40:02.947 | DEBUG    | Company name is correct in the delivery information: Crawford, Bradshaw and Rodriguez
+
+01:40:02.961 | DEBUG    | Address 1 is correct in the delivery information: 13950 White Estate Apt. 528
+
+01:40:02.975 | DEBUG    | Address 2 is correct in the delivery information: Suite 072
+
+01:40:02.990 | DEBUG    | City is correct in the delivery information: Jenningsport New York 35797
+
+01:40:03.005 | DEBUG    | Country is correct in the delivery information: India
+
+01:40:03.020 | DEBUG    | Phone is correct in the delivery information: 001-574-423-1658x73794
+
+01:40:03.035 | DEBUG    | Name is correct in the billing information: Mr. Rebecca Fowler
+
+01:40:03.048 | DEBUG    | Company name is correct in the billing information: Crawford, Bradshaw and Rodriguez
+
+01:40:03.062 | DEBUG    | Address 1 is correct in the billing information: 13950 White Estate Apt. 528
+
+01:40:03.076 | DEBUG    | Address 2 is correct in the billing information: Suite 072
+
+01:40:03.091 | DEBUG    | City is correct in the billing information: Jenningsport New York 35797
+
+01:40:03.105 | DEBUG    | Country is correct in the billing information: India
+
+01:40:03.120 | DEBUG    | Phone is correct in the billing information: 001-574-423-1658x73794
+
+01:40:03.131 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+01:40:03.153 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:40:03.162 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:40:03.176 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+01:40:03.176 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+01:40:03.200 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:40:03.213 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:40:03.235 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:40:03.248 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:40:03.303 | DEBUG    | Comment filled in with: Would entire ok stuff perform.
+
+01:40:03.828 | DEBUG    | Place order button clicked
+
+01:40:03.878 | DEBUG    | Name on card filled in with: ****
+
+01:40:03.926 | DEBUG    | Card number filled in with: ****7131
+
+01:40:05.546 | DEBUG    | Pay and confirm button clicked
+
+01:40:05.581 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+01:40:05.820 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:40:05.820 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:40:05.820 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:40:06.290 | DEBUG    | Continue button clicked

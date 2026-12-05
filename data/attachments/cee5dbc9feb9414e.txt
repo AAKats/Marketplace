@@ -1,0 +1,75 @@
+01:42:21.837 | DEBUG    | New user details:
+
+01:42:21.837 | DEBUG    |   name: Brooke
+
+01:42:21.837 | DEBUG    |   email: 9131e75c_corysullivan@example.com
+
+01:42:21.837 | DEBUG    |   title: Mr
+
+01:42:21.837 | DEBUG    |   birth_day: 12
+
+01:42:21.837 | DEBUG    |   birth_month: 8
+
+01:42:21.837 | DEBUG    |   birth_year: 1974
+
+01:42:21.837 | DEBUG    |   firstname: Brooke
+
+01:42:21.837 | DEBUG    |   lastname: Gonzalez
+
+01:42:21.837 | DEBUG    |   company: Miranda Group
+
+01:42:21.837 | DEBUG    |   address1: 786 Morales Ford
+
+01:42:21.837 | DEBUG    |   address2: Suite 443
+
+01:42:21.837 | DEBUG    |   country: Israel
+
+01:42:21.837 | DEBUG    |   state: New Jersey
+
+01:42:21.837 | DEBUG    |   city: Port Hannah
+
+01:42:21.837 | DEBUG    |   zipcode: 71501
+
+01:42:21.950 | DEBUG    | Status code correct: 200
+
+01:42:21.950 | DEBUG    | ResponseCode correct: 201
+
+01:42:21.950 | DEBUG    | Response message correct: "User created!"
+
+01:42:21.950 | DEBUG    | Updated user details:
+
+01:42:21.950 | DEBUG    |   name: Brooke
+
+01:42:21.950 | DEBUG    |   email: 9131e75c_corysullivan@example.com
+
+01:42:21.950 | DEBUG    |   title: Mr
+
+01:42:21.950 | DEBUG    |   birth_day: 12
+
+01:42:21.950 | DEBUG    |   birth_month: 8
+
+01:42:21.950 | DEBUG    |   birth_year: 1974
+
+01:42:21.950 | DEBUG    |   firstname: Brooke
+
+01:42:21.950 | DEBUG    |   lastname: Gonzalez
+
+01:42:21.950 | DEBUG    |   company: Miranda Group
+
+01:42:21.951 | DEBUG    |   address1: 786 Morales Ford
+
+01:42:21.951 | DEBUG    |   address2: Suite 443
+
+01:42:21.951 | DEBUG    |   country: Israel
+
+01:42:21.951 | DEBUG    |   state: New Jersey
+
+01:42:21.951 | DEBUG    |   city: Port Hannah
+
+01:42:21.952 | DEBUG    |   zipcode: 71501
+
+01:42:22.071 | DEBUG    | Status code correct: 200
+
+01:42:22.072 | DEBUG    | ResponseCode correct: 200
+
+01:42:22.072 | DEBUG    | Response message correct: "User updated!"

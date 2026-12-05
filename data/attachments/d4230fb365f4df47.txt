@@ -1,0 +1,67 @@
+01:41:28.473 | DEBUG    | Email filled in
+
+01:41:28.510 | DEBUG    | Password filled in
+
+01:41:28.517 | DEBUG    | Login button is presented
+
+01:41:28.557 | DEBUG    | Login button is clicked
+
+01:41:31.633 | DEBUG    | Username is correct Logged in as Shelley
+
+01:41:32.560 | DEBUG    | Product Blue Top added, quantity 1
+
+01:41:33.438 | DEBUG    | Product Blue Top added, quantity 2
+
+01:41:34.587 | DEBUG    | Product Blue Top added, quantity 3
+
+01:41:35.094 | DEBUG    | Proceed to checkout button clicked
+
+01:41:35.113 | DEBUG    | Name is correct in the delivery information: Mr. Shelley Hart
+
+01:41:35.127 | DEBUG    | Company name is correct in the delivery information: Webster Ltd
+
+01:41:35.141 | DEBUG    | Address 1 is correct in the delivery information: 82014 Williams Pines Apt. 561
+
+01:41:35.154 | DEBUG    | Address 2 is correct in the delivery information: Suite 099
+
+01:41:35.168 | DEBUG    | City is correct in the delivery information: Michellehaven Colorado 79854
+
+01:41:35.182 | DEBUG    | Country is correct in the delivery information: Singapore
+
+01:41:35.197 | DEBUG    | Phone is correct in the delivery information: 854.667.6213x4635
+
+01:41:35.211 | DEBUG    | Name is correct in the billing information: Mr. Shelley Hart
+
+01:41:35.225 | DEBUG    | Company name is correct in the billing information: Webster Ltd
+
+01:41:35.239 | DEBUG    | Address 1 is correct in the billing information: 82014 Williams Pines Apt. 561
+
+01:41:35.253 | DEBUG    | Address 2 is correct in the billing information: Suite 099
+
+01:41:35.266 | DEBUG    | City is correct in the billing information: Michellehaven Colorado 79854
+
+01:41:35.280 | DEBUG    | Country is correct in the billing information: Singapore
+
+01:41:35.293 | DEBUG    | Phone is correct in the billing information: 854.667.6213x4635
+
+01:41:35.304 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+01:41:35.324 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:41:35.333 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+01:41:35.355 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+01:41:35.377 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+01:41:35.456 | DEBUG    | Comment filled in with: Return simply hundred always shoulder ready. Address tree building run. Close benefit say.
+
+01:41:35.642 | DEBUG    | Place order button clicked
+
+01:41:35.692 | DEBUG    | Name on card filled in with: ****
+
+01:41:35.738 | DEBUG    | Card number filled in with: ****4000
+
+01:41:37.652 | DEBUG    | Pay and confirm button clicked
+
+01:41:37.685 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

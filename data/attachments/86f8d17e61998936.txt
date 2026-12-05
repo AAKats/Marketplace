@@ -1,0 +1,17 @@
+01:41:06.225 | DEBUG    | Login title is presented
+
+01:41:06.237 | DEBUG    | Login title text is correct
+
+01:41:06.245 | DEBUG    | Login email field is presented
+
+01:41:06.252 | DEBUG    | Password field is presented
+
+01:41:06.300 | DEBUG    | Email filled in
+
+01:41:06.336 | DEBUG    | Password filled in
+
+01:41:06.343 | DEBUG    | Login button is presented
+
+01:41:07.805 | DEBUG    | Login button is clicked
+
+01:41:07.824 | DEBUG    | Username is correct Logged in as Shelley

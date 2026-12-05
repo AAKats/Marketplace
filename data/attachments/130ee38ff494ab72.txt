@@ -1,5 +1,0 @@
-20:10:31.529 | DEBUG    | Status code correct: 200
-
-20:10:31.529 | DEBUG    | ResponseCode correct: 400
-
-20:10:31.529 | DEBUG    | Response message correct: "Bad request, search_product parameter is missing in POST request."
