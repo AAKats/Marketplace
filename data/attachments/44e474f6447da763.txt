@@ -1,0 +1,163 @@
+00:52:16.368 | DEBUG    | New user Signup title is presented
+
+00:52:16.382 | DEBUG    | New user Signup title text is correct
+
+00:52:16.389 | DEBUG    | Signup email field is presented
+
+00:52:16.395 | DEBUG    | Signup name field is presented
+
+00:52:16.444 | DEBUG    | Email signup field filled
+
+00:52:16.481 | DEBUG    | Name signup field filled
+
+00:52:16.526 | DEBUG    | Signup button is clicked
+
+00:52:16.722 | DEBUG    | Account information title is presented
+
+00:52:16.732 | DEBUG    | Account information title text is correct
+
+00:52:16.760 | DEBUG    | Mr radiobutton is presented
+
+00:52:16.766 | DEBUG    | Mrs radiobutton is presented
+
+00:52:16.811 | DEBUG    | Selected MR title
+
+00:52:16.818 | DEBUG    | Password field is presented
+
+00:52:16.859 | DEBUG    | Password is filled in
+
+00:52:16.867 | DEBUG    | Day of birth list is presented
+
+00:52:16.921 | DEBUG    | Day of birth selected
+
+00:52:16.929 | DEBUG    | Month of birth list is presented
+
+00:52:16.970 | DEBUG    | Month of birth selected
+
+00:52:16.977 | DEBUG    | Year of birth list is presented
+
+00:52:17.021 | DEBUG    | Year of birth selected
+
+00:52:17.066 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+00:52:17.067 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+00:52:17.075 | DEBUG    | First name field is presented
+
+00:52:17.111 | DEBUG    | First name is filled in
+
+00:52:17.121 | DEBUG    | Last name field is presented
+
+00:52:17.157 | DEBUG    | Last name is filled in
+
+00:52:17.164 | DEBUG    | Company field is presented
+
+00:52:17.207 | DEBUG    | Company is filled in
+
+00:52:17.214 | DEBUG    | Address 1 field is presented
+
+00:52:17.259 | DEBUG    | Address 1 is filled in
+
+00:52:17.267 | DEBUG    | Address 2 field is presented
+
+00:52:17.305 | DEBUG    | Address 2 is filled in
+
+00:52:17.358 | DEBUG    | State field is presented
+
+00:52:17.398 | DEBUG    | State is filled in
+
+00:52:17.407 | DEBUG    | City field is presented
+
+00:52:17.447 | DEBUG    | City is filled in
+
+00:52:17.456 | DEBUG    | Zipcode field is presented
+
+00:52:17.490 | DEBUG    | Zipcode is filled in
+
+00:52:17.498 | DEBUG    | Mobile number field is presented
+
+00:52:17.540 | DEBUG    | Mobile number is filled in
+
+00:52:18.289 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+00:52:18.312 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+00:52:18.312 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+00:52:18.319 | DEBUG    | Continue button is presented
+
+00:52:19.123 | DEBUG    | Username is correct Logged in as Pamela
+
+00:52:20.056 | DEBUG    | Product Blue Top added, quantity 1
+
+00:52:20.941 | DEBUG    | Product Blue Top added, quantity 2
+
+00:52:21.843 | DEBUG    | Product Men Tshirt added, quantity 1
+
+00:52:22.724 | DEBUG    | Product Men Tshirt added, quantity 2
+
+00:52:23.625 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+00:52:24.738 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+00:52:25.041 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+00:52:25.041 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+00:52:25.041 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+00:52:25.061 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+00:52:25.072 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+00:52:25.081 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+00:52:25.105 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+00:52:25.118 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+00:52:25.132 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+00:52:25.156 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+00:52:25.170 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+00:52:25.183 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+00:52:25.469 | DEBUG    | Proceed to checkout button clicked
+
+00:52:25.488 | DEBUG    | Name is correct in the delivery information: Mr. Pamela Chavez
+
+00:52:25.504 | DEBUG    | Company name is correct in the delivery information: Garcia-Cunningham
+
+00:52:25.519 | DEBUG    | Address 1 is correct in the delivery information: 197 Larsen Mountain
+
+00:52:25.533 | DEBUG    | Address 2 is correct in the delivery information: Suite 897
+
+00:52:25.548 | DEBUG    | City is correct in the delivery information: Sandovalshire South Dakota 13899
+
+00:52:25.563 | DEBUG    | Country is correct in the delivery information: Singapore
+
+00:52:25.577 | DEBUG    | Phone is correct in the delivery information: 612-850-6697x349
+
+00:52:25.593 | DEBUG    | Name is correct in the billing information: Mr. Pamela Chavez
+
+00:52:25.610 | DEBUG    | Company name is correct in the billing information: Garcia-Cunningham
+
+00:52:25.624 | DEBUG    | Address 1 is correct in the billing information: 197 Larsen Mountain
+
+00:52:25.639 | DEBUG    | Address 2 is correct in the billing information: Suite 897
+
+00:52:25.654 | DEBUG    | City is correct in the billing information: Sandovalshire South Dakota 13899
+
+00:52:25.668 | DEBUG    | Country is correct in the billing information: Singapore
+
+00:52:25.683 | DEBUG    | Phone is correct in the billing information: 612-850-6697x349
+
+00:52:25.933 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+00:52:25.933 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+00:52:25.933 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+00:52:26.417 | DEBUG    | Continue button clicked

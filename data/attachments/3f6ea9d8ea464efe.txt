@@ -1,0 +1,49 @@
+00:52:06.621 | DEBUG    | Search field is presented
+
+00:52:06.666 | DEBUG    | Search field is filled in with: "Fancy Green Top"
+
+00:52:06.674 | DEBUG    | Search button is presented
+
+00:52:06.973 | DEBUG    | Search button is clicked
+
+00:52:06.992 | DEBUG    | Title is presented
+
+00:52:06.992 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+00:52:06.996 | DEBUG    | 1 products found
+
+00:52:07.001 | DEBUG    | "Fancy Green Top" product found, and contains "Fancy Green Top"
+
+00:52:08.158 | DEBUG    | Product Fancy Green Top added, quantity 1
+
+00:52:08.544 | DEBUG    | Product: Fancy Green Top found in cart: Fancy Green Top
+
+00:52:08.566 | DEBUG    | Product Fancy Green Top price in cart: 700 matches added price: 700
+
+00:52:08.592 | DEBUG    | Product Fancy Green Top quantity in cart: 1 matches added quantity: 1
+
+00:52:08.617 | DEBUG    | Product Fancy Green Top total in cart: 700 matches expected total: 700
+
+00:52:08.802 | DEBUG    | Login email field is presented
+
+00:52:08.809 | DEBUG    | Password field is presented
+
+00:52:08.856 | DEBUG    | Email filled in
+
+00:52:08.892 | DEBUG    | Password filled in
+
+00:52:08.900 | DEBUG    | Login button is presented
+
+00:52:08.940 | DEBUG    | Login button is clicked
+
+00:52:10.327 | DEBUG    | Product: Fancy Green Top found in cart: Fancy Green Top
+
+00:52:10.345 | DEBUG    | Product Fancy Green Top price in cart: 700 matches added price: 700
+
+00:52:10.367 | DEBUG    | Product Fancy Green Top quantity in cart: 1 matches added quantity: 1
+
+00:52:10.389 | DEBUG    | Product Fancy Green Top total in cart: 700 matches expected total: 700
+
+00:52:15.014 | DEBUG    | All products deleted
+
+00:52:15.023 | DEBUG    | Empty cart text correct: Cart is empty!

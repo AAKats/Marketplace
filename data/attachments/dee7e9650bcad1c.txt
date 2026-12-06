@@ -1,0 +1,5 @@
+00:54:08.258 | DEBUG    | Status code correct: 200
+
+00:54:08.258 | DEBUG    | ResponseCode correct: 200
+
+00:54:08.258 | DEBUG    | Response message correct: "User exists!"

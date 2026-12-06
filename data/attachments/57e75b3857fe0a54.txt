@@ -1,0 +1,43 @@
+00:54:08.727 | DEBUG    | New user details:
+
+00:54:08.727 | DEBUG    |   name: Lawrence
+
+00:54:08.727 | DEBUG    |   email: 8875ff00_heather79@example.org
+
+00:54:08.727 | DEBUG    |   title: Mr
+
+00:54:08.727 | DEBUG    |   birth_day: 28
+
+00:54:08.727 | DEBUG    |   birth_month: 5
+
+00:54:08.727 | DEBUG    |   birth_year: 1961
+
+00:54:08.727 | DEBUG    |   firstname: Lawrence
+
+00:54:08.727 | DEBUG    |   lastname: Dunlap
+
+00:54:08.727 | DEBUG    |   company: Jimenez, Ward and Hamilton
+
+00:54:08.727 | DEBUG    |   address1: 44608 Christina Extensions Apt. 211
+
+00:54:08.727 | DEBUG    |   address2: Suite 295
+
+00:54:08.727 | DEBUG    |   country: India
+
+00:54:08.727 | DEBUG    |   state: Kansas
+
+00:54:08.727 | DEBUG    |   city: Kelseychester
+
+00:54:08.727 | DEBUG    |   zipcode: 84498
+
+00:54:08.847 | DEBUG    | Status code correct: 200
+
+00:54:08.847 | DEBUG    | ResponseCode correct: 201
+
+00:54:08.847 | DEBUG    | Response message correct: "User created!"
+
+00:54:08.962 | DEBUG    | Status code correct: 200
+
+00:54:08.962 | DEBUG    | ResponseCode correct: 200
+
+00:54:08.962 | DEBUG    | Response message correct: "Account deleted!"

@@ -1,0 +1,11 @@
+00:53:22.792 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+00:53:22.848 | DEBUG    | Review name field filled in with "Brian Harris"
+
+00:53:22.910 | DEBUG    | Review email field filled in with "c3adadb0_mathew15@example.org"
+
+00:53:22.982 | DEBUG    | Review message field filled in with "Before production account inside guy list. Similar avoid election."
+
+00:53:23.037 | DEBUG    | Submit review button clicked
+
+00:53:23.061 | DEBUG    | Success review message is displayed
