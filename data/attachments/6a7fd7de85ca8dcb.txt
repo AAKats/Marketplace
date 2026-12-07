@@ -1,0 +1,37 @@
+01:07:40.137 | DEBUG    | New user details:
+
+01:07:40.137 | DEBUG    |   name: James
+
+01:07:40.137 | DEBUG    |   email: 00ad4ae7_careycharles@example.com
+
+01:07:40.137 | DEBUG    |   title: Mr
+
+01:07:40.137 | DEBUG    |   birth_day: 9
+
+01:07:40.137 | DEBUG    |   birth_month: 9
+
+01:07:40.137 | DEBUG    |   birth_year: 1957
+
+01:07:40.137 | DEBUG    |   firstname: James
+
+01:07:40.137 | DEBUG    |   lastname: Thornton
+
+01:07:40.137 | DEBUG    |   company: Mccarthy-Johnston
+
+01:07:40.137 | DEBUG    |   address1: 698 Cohen Route
+
+01:07:40.137 | DEBUG    |   address2: Apt. 190
+
+01:07:40.137 | DEBUG    |   country: India
+
+01:07:40.137 | DEBUG    |   state: Nebraska
+
+01:07:40.137 | DEBUG    |   city: Heatherfurt
+
+01:07:40.137 | DEBUG    |   zipcode: 76965
+
+01:07:40.258 | DEBUG    | Status code correct: 200
+
+01:07:40.258 | DEBUG    | ResponseCode correct: 201
+
+01:07:40.258 | DEBUG    | Response message correct: "User created!"

@@ -1,0 +1,67 @@
+01:06:53.838 | DEBUG    | Email filled in
+
+01:06:53.861 | DEBUG    | Password filled in
+
+01:06:53.865 | DEBUG    | Login button is presented
+
+01:06:54.863 | DEBUG    | Login button is clicked
+
+01:06:54.877 | DEBUG    | Username is correct Logged in as Catherine
+
+01:06:55.746 | DEBUG    | Product Blue Top added, quantity 1
+
+01:06:56.572 | DEBUG    | Product Blue Top added, quantity 2
+
+01:06:57.628 | DEBUG    | Product Blue Top added, quantity 3
+
+01:06:58.142 | DEBUG    | Proceed to checkout button clicked
+
+01:06:58.153 | DEBUG    | Name is correct in the delivery information: Mr. Catherine Rodriguez
+
+01:06:58.161 | DEBUG    | Company name is correct in the delivery information: Caldwell, Ayala and Mathis
+
+01:06:58.169 | DEBUG    | Address 1 is correct in the delivery information: 84580 Aguilar Passage Apt. 177
+
+01:06:58.177 | DEBUG    | Address 2 is correct in the delivery information: Apt. 714
+
+01:06:58.185 | DEBUG    | City is correct in the delivery information: Barbaraton Ohio 52749
+
+01:06:58.195 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+01:06:58.203 | DEBUG    | Phone is correct in the delivery information: +1-838-253-7713x5490
+
+01:06:58.211 | DEBUG    | Name is correct in the billing information: Mr. Catherine Rodriguez
+
+01:06:58.219 | DEBUG    | Company name is correct in the billing information: Caldwell, Ayala and Mathis
+
+01:06:58.226 | DEBUG    | Address 1 is correct in the billing information: 84580 Aguilar Passage Apt. 177
+
+01:06:58.234 | DEBUG    | Address 2 is correct in the billing information: Apt. 714
+
+01:06:58.242 | DEBUG    | City is correct in the billing information: Barbaraton Ohio 52749
+
+01:06:58.249 | DEBUG    | Country is correct in the billing information: New Zealand
+
+01:06:58.257 | DEBUG    | Phone is correct in the billing information: +1-838-253-7713x5490
+
+01:06:58.264 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+01:06:58.275 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:06:58.280 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+01:06:58.292 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+01:06:58.305 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+01:06:58.348 | DEBUG    | Comment filled in with: Congress likely executive toward whatever. Support read believe pay company.
+
+01:06:58.510 | DEBUG    | Place order button clicked
+
+01:06:58.541 | DEBUG    | Name on card filled in with: ****
+
+01:06:58.571 | DEBUG    | Card number filled in with: ****7859
+
+01:06:59.983 | DEBUG    | Pay and confirm button clicked
+
+01:07:00.003 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

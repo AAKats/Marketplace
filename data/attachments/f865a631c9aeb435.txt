@@ -1,0 +1,97 @@
+01:07:21.417 | DEBUG    | New user Signup title is presented
+
+01:07:21.427 | DEBUG    | New user Signup title text is correct
+
+01:07:21.431 | DEBUG    | Signup email field is presented
+
+01:07:21.438 | DEBUG    | Signup name field is presented
+
+01:07:21.497 | DEBUG    | Email signup field filled
+
+01:07:21.536 | DEBUG    | Name signup field filled
+
+01:07:21.713 | DEBUG    | Signup button is clicked
+
+01:07:21.724 | DEBUG    | Account information title is presented
+
+01:07:21.729 | DEBUG    | Account information title text is correct
+
+01:07:21.747 | DEBUG    | Mr radiobutton is presented
+
+01:07:21.750 | DEBUG    | Mrs radiobutton is presented
+
+01:07:21.775 | DEBUG    | Selected MRS title
+
+01:07:21.780 | DEBUG    | Password field is presented
+
+01:07:21.807 | DEBUG    | Password is filled in
+
+01:07:21.812 | DEBUG    | Day of birth list is presented
+
+01:07:21.843 | DEBUG    | Day of birth selected
+
+01:07:21.847 | DEBUG    | Month of birth list is presented
+
+01:07:21.873 | DEBUG    | Month of birth selected
+
+01:07:21.878 | DEBUG    | Year of birth list is presented
+
+01:07:21.904 | DEBUG    | Year of birth selected
+
+01:07:21.930 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+01:07:21.958 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+01:07:21.971 | DEBUG    | First name field is presented
+
+01:07:21.990 | DEBUG    | First name is filled in
+
+01:07:21.995 | DEBUG    | Last name field is presented
+
+01:07:22.017 | DEBUG    | Last name is filled in
+
+01:07:22.023 | DEBUG    | Company field is presented
+
+01:07:22.045 | DEBUG    | Company is filled in
+
+01:07:22.049 | DEBUG    | Address 1 field is presented
+
+01:07:22.075 | DEBUG    | Address 1 is filled in
+
+01:07:22.080 | DEBUG    | Address 2 field is presented
+
+01:07:22.102 | DEBUG    | Address 2 is filled in
+
+01:07:22.137 | DEBUG    | State field is presented
+
+01:07:22.162 | DEBUG    | State is filled in
+
+01:07:22.168 | DEBUG    | City field is presented
+
+01:07:22.193 | DEBUG    | City is filled in
+
+01:07:22.199 | DEBUG    | Zipcode field is presented
+
+01:07:22.222 | DEBUG    | Zipcode is filled in
+
+01:07:22.227 | DEBUG    | Mobile number field is presented
+
+01:07:22.256 | DEBUG    | Mobile number is filled in
+
+01:07:23.244 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:07:23.259 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:07:23.259 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:07:23.263 | DEBUG    | Continue button is presented
+
+01:07:23.833 | DEBUG    | Username is correct Logged in as Sean
+
+01:07:24.041 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:07:24.041 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:07:24.041 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:07:24.722 | DEBUG    | Continue button clicked

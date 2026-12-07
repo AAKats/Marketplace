@@ -1,0 +1,75 @@
+01:07:40.509 | DEBUG    | New user details:
+
+01:07:40.509 | DEBUG    |   name: Michael
+
+01:07:40.509 | DEBUG    |   email: 6d4d8b95_briannafreeman@example.net
+
+01:07:40.509 | DEBUG    |   title: Mrs
+
+01:07:40.509 | DEBUG    |   birth_day: 5
+
+01:07:40.509 | DEBUG    |   birth_month: 3
+
+01:07:40.509 | DEBUG    |   birth_year: 1967
+
+01:07:40.509 | DEBUG    |   firstname: Michael
+
+01:07:40.509 | DEBUG    |   lastname: Acosta
+
+01:07:40.509 | DEBUG    |   company: Chung-Thomas
+
+01:07:40.509 | DEBUG    |   address1: 0728 Maria Summit
+
+01:07:40.509 | DEBUG    |   address2: Apt. 121
+
+01:07:40.509 | DEBUG    |   country: New Zealand
+
+01:07:40.509 | DEBUG    |   state: Utah
+
+01:07:40.509 | DEBUG    |   city: Mcclurehaven
+
+01:07:40.509 | DEBUG    |   zipcode: 12003
+
+01:07:40.620 | DEBUG    | Status code correct: 200
+
+01:07:40.620 | DEBUG    | ResponseCode correct: 201
+
+01:07:40.620 | DEBUG    | Response message correct: "User created!"
+
+01:07:40.620 | DEBUG    | Updated user details:
+
+01:07:40.620 | DEBUG    |   name: Michael
+
+01:07:40.620 | DEBUG    |   email: 6d4d8b95_briannafreeman@example.net
+
+01:07:40.620 | DEBUG    |   title: Mrs
+
+01:07:40.620 | DEBUG    |   birth_day: 5
+
+01:07:40.620 | DEBUG    |   birth_month: 3
+
+01:07:40.620 | DEBUG    |   birth_year: 1967
+
+01:07:40.620 | DEBUG    |   firstname: Michael
+
+01:07:40.620 | DEBUG    |   lastname: Acosta
+
+01:07:40.620 | DEBUG    |   company: Chung-Thomas
+
+01:07:40.620 | DEBUG    |   address1: 0728 Maria Summit
+
+01:07:40.620 | DEBUG    |   address2: Apt. 121
+
+01:07:40.620 | DEBUG    |   country: New Zealand
+
+01:07:40.620 | DEBUG    |   state: Utah
+
+01:07:40.620 | DEBUG    |   city: Mcclurehaven
+
+01:07:40.622 | DEBUG    |   zipcode: 12003
+
+01:07:40.744 | DEBUG    | Status code correct: 200
+
+01:07:40.744 | DEBUG    | ResponseCode correct: 200
+
+01:07:40.744 | DEBUG    | Response message correct: "User updated!"

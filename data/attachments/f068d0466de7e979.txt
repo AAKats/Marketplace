@@ -1,0 +1,49 @@
+01:05:49.500 | DEBUG    | Search field is presented
+
+01:05:49.534 | DEBUG    | Search field is filled in with: "Blue Cotton Indie Mickey Dress"
+
+01:05:49.541 | DEBUG    | Search button is presented
+
+01:05:49.957 | DEBUG    | Search button is clicked
+
+01:05:49.971 | DEBUG    | Title is presented
+
+01:05:49.971 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+01:05:49.974 | DEBUG    | 1 products found
+
+01:05:49.978 | DEBUG    | "Blue Cotton Indie Mickey Dress" product found, and contains "Blue Cotton Indie Mickey Dress"
+
+01:05:51.056 | DEBUG    | Product Blue Cotton Indie Mickey Dress added, quantity 1
+
+01:05:51.419 | DEBUG    | Product: Blue Cotton Indie Mickey Dress found in cart: Blue Cotton Indie Mickey Dress
+
+01:05:51.433 | DEBUG    | Product Blue Cotton Indie Mickey Dress price in cart: 1530 matches added price: 1530
+
+01:05:51.448 | DEBUG    | Product Blue Cotton Indie Mickey Dress quantity in cart: 1 matches added quantity: 1
+
+01:05:51.462 | DEBUG    | Product Blue Cotton Indie Mickey Dress total in cart: 1530 matches expected total: 1530
+
+01:05:51.708 | DEBUG    | Login email field is presented
+
+01:05:51.712 | DEBUG    | Password field is presented
+
+01:05:51.738 | DEBUG    | Email filled in
+
+01:05:51.761 | DEBUG    | Password filled in
+
+01:05:51.765 | DEBUG    | Login button is presented
+
+01:05:51.790 | DEBUG    | Login button is clicked
+
+01:05:53.505 | DEBUG    | Product: Blue Cotton Indie Mickey Dress found in cart: Blue Cotton Indie Mickey Dress
+
+01:05:53.518 | DEBUG    | Product Blue Cotton Indie Mickey Dress price in cart: 1530 matches added price: 1530
+
+01:05:53.531 | DEBUG    | Product Blue Cotton Indie Mickey Dress quantity in cart: 1 matches added quantity: 1
+
+01:05:53.543 | DEBUG    | Product Blue Cotton Indie Mickey Dress total in cart: 1530 matches expected total: 1530
+
+01:05:58.132 | DEBUG    | All products deleted
+
+01:05:58.137 | DEBUG    | Empty cart text correct: Cart is empty!

@@ -1,0 +1,5 @@
+01:07:39.883 | DEBUG    | Status code correct: 200
+
+01:07:39.883 | DEBUG    | ResponseCode correct: 400
+
+01:07:39.883 | DEBUG    | Response message correct: "Bad request, email or password parameter is missing in POST request."

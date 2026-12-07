@@ -1,0 +1,165 @@
+01:07:28.595 | DEBUG    | New user Signup title is presented
+
+01:07:28.604 | DEBUG    | New user Signup title text is correct
+
+01:07:28.608 | DEBUG    | Signup email field is presented
+
+01:07:28.612 | DEBUG    | Signup name field is presented
+
+01:07:28.640 | DEBUG    | Email signup field filled
+
+01:07:28.662 | DEBUG    | Name signup field filled
+
+01:07:28.689 | DEBUG    | Signup button is clicked
+
+01:07:29.214 | DEBUG    | Account information title is presented
+
+01:07:29.219 | DEBUG    | Account information title text is correct
+
+01:07:29.235 | DEBUG    | Mr radiobutton is presented
+
+01:07:29.238 | DEBUG    | Mrs radiobutton is presented
+
+01:07:29.262 | DEBUG    | Selected MR title
+
+01:07:29.267 | DEBUG    | Password field is presented
+
+01:07:29.291 | DEBUG    | Password is filled in
+
+01:07:29.296 | DEBUG    | Day of birth list is presented
+
+01:07:29.324 | DEBUG    | Day of birth selected
+
+01:07:29.328 | DEBUG    | Month of birth list is presented
+
+01:07:29.352 | DEBUG    | Month of birth selected
+
+01:07:29.357 | DEBUG    | Year of birth list is presented
+
+01:07:29.380 | DEBUG    | Year of birth selected
+
+01:07:29.407 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+01:07:29.431 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+01:07:29.437 | DEBUG    | First name field is presented
+
+01:07:29.457 | DEBUG    | First name is filled in
+
+01:07:29.461 | DEBUG    | Last name field is presented
+
+01:07:29.482 | DEBUG    | Last name is filled in
+
+01:07:29.487 | DEBUG    | Company field is presented
+
+01:07:29.513 | DEBUG    | Company is filled in
+
+01:07:29.517 | DEBUG    | Address 1 field is presented
+
+01:07:29.544 | DEBUG    | Address 1 is filled in
+
+01:07:29.549 | DEBUG    | Address 2 field is presented
+
+01:07:29.571 | DEBUG    | Address 2 is filled in
+
+01:07:29.601 | DEBUG    | State field is presented
+
+01:07:29.623 | DEBUG    | State is filled in
+
+01:07:29.627 | DEBUG    | City field is presented
+
+01:07:29.649 | DEBUG    | City is filled in
+
+01:07:29.655 | DEBUG    | Zipcode field is presented
+
+01:07:29.674 | DEBUG    | Zipcode is filled in
+
+01:07:29.679 | DEBUG    | Mobile number field is presented
+
+01:07:29.704 | DEBUG    | Mobile number is filled in
+
+01:07:30.535 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:07:30.548 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:07:30.548 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:07:30.552 | DEBUG    | Continue button is presented
+
+01:07:31.388 | DEBUG    | Username is correct Logged in as Joshua
+
+01:07:33.065 | DEBUG    | Product Blue Top added, quantity 1
+
+01:07:33.905 | DEBUG    | Product Blue Top added, quantity 2
+
+01:07:34.742 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:07:35.871 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:07:36.520 | DEBUG    | Proceed to checkout button clicked
+
+01:07:36.530 | DEBUG    | Name is correct in the delivery information: Mr. Joshua Diaz
+
+01:07:36.539 | DEBUG    | Company name is correct in the delivery information: Walters, Holder and Morrison
+
+01:07:36.549 | DEBUG    | Address 1 is correct in the delivery information: 148 Graham Tunnel Suite 037
+
+01:07:36.558 | DEBUG    | Address 2 is correct in the delivery information: Apt. 968
+
+01:07:36.566 | DEBUG    | City is correct in the delivery information: Michaelborough California 19114
+
+01:07:36.575 | DEBUG    | Country is correct in the delivery information: United States
+
+01:07:36.583 | DEBUG    | Phone is correct in the delivery information: +1-321-378-0177x78462
+
+01:07:36.592 | DEBUG    | Name is correct in the billing information: Mr. Joshua Diaz
+
+01:07:36.600 | DEBUG    | Company name is correct in the billing information: Walters, Holder and Morrison
+
+01:07:36.609 | DEBUG    | Address 1 is correct in the billing information: 148 Graham Tunnel Suite 037
+
+01:07:36.617 | DEBUG    | Address 2 is correct in the billing information: Apt. 968
+
+01:07:36.625 | DEBUG    | City is correct in the billing information: Michaelborough California 19114
+
+01:07:36.634 | DEBUG    | Country is correct in the billing information: United States
+
+01:07:36.642 | DEBUG    | Phone is correct in the billing information: +1-321-378-0177x78462
+
+01:07:36.649 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+01:07:36.662 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:07:36.668 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:07:36.676 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+01:07:36.676 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+01:07:36.690 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:07:36.698 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:07:36.713 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:07:36.721 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:07:36.770 | DEBUG    | Comment filled in with: Her sound hour participant interest study. Camera ground seven deep evening.
+
+01:07:37.004 | DEBUG    | Place order button clicked
+
+01:07:37.037 | DEBUG    | Name on card filled in with: ****
+
+01:07:37.066 | DEBUG    | Card number filled in with: ****8359
+
+01:07:37.183 | DEBUG    | Pay and confirm button clicked
+
+01:07:38.514 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+01:07:38.712 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:07:38.712 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:07:38.712 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:07:39.366 | DEBUG    | Continue button clicked

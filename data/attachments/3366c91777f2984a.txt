@@ -1,0 +1,11 @@
+01:07:01.609 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+01:07:01.642 | DEBUG    | Review name field filled in with "Justin Baker"
+
+01:07:01.674 | DEBUG    | Review email field filled in with "1c5be6cc_dkelley@example.org"
+
+01:07:01.722 | DEBUG    | Review message field filled in with "Because that water on light author daughter. Attorney turn between build modern trade."
+
+01:07:01.755 | DEBUG    | Submit review button clicked
+
+01:07:01.771 | DEBUG    | Success review message is displayed

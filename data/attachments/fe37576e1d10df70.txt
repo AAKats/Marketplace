@@ -1,0 +1,85 @@
+01:07:40.750 | DEBUG    | New user details:
+
+01:07:40.750 | DEBUG    |   name: Steven
+
+01:07:40.750 | DEBUG    |   email: 1873480a_jbrewer@example.org
+
+01:07:40.750 | DEBUG    |   title: Mr
+
+01:07:40.750 | DEBUG    |   birth_day: 25
+
+01:07:40.750 | DEBUG    |   birth_month: 7
+
+01:07:40.750 | DEBUG    |   birth_year: 1993
+
+01:07:40.750 | DEBUG    |   firstname: Steven
+
+01:07:40.750 | DEBUG    |   lastname: Patel
+
+01:07:40.750 | DEBUG    |   company: Davis-Morris
+
+01:07:40.750 | DEBUG    |   address1: 1573 Willis Square
+
+01:07:40.750 | DEBUG    |   address2: Apt. 366
+
+01:07:40.750 | DEBUG    |   country: United States
+
+01:07:40.750 | DEBUG    |   state: Kentucky
+
+01:07:40.750 | DEBUG    |   city: Campbellshire
+
+01:07:40.750 | DEBUG    |   zipcode: 75947
+
+01:07:40.870 | DEBUG    | Status code correct: 200
+
+01:07:40.870 | DEBUG    | ResponseCode correct: 201
+
+01:07:40.870 | DEBUG    | Response message correct: "User created!"
+
+01:07:40.975 | DEBUG    | Status code correct: 200
+
+01:07:40.975 | DEBUG    | ResponseCode correct: 200
+
+01:07:40.975 | DEBUG    | Response contains key: "user"
+
+01:07:40.975 | DEBUG    | User details not empty: 16 fields
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "id"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "name"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "email"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "title"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "birth_day"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "birth_month"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "birth_year"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "first_name"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "last_name"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "company"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "address1"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "address2"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "country"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "state"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "city"
+
+01:07:40.976 | DEBUG    | User detail with name = 3360029 contains field: "zipcode"
+
+01:07:40.976 | DEBUG    | Status code correct: 200
+
+01:07:40.976 | DEBUG    | ResponseCode correct: 200
+
+01:07:40.976 | DEBUG    | ResponseCode correct: 200
+
+01:07:40.976 | DEBUG    | Payload field "email" correct: "1873480a_jbrewer@example.org"

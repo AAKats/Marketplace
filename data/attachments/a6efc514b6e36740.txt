@@ -1,0 +1,17 @@
+01:06:31.950 | DEBUG    | Login title is presented
+
+01:06:31.959 | DEBUG    | Login title text is correct
+
+01:06:31.963 | DEBUG    | Login email field is presented
+
+01:06:31.966 | DEBUG    | Password field is presented
+
+01:06:31.997 | DEBUG    | Email filled in
+
+01:06:32.022 | DEBUG    | Password filled in
+
+01:06:32.027 | DEBUG    | Login button is presented
+
+01:06:32.054 | DEBUG    | Login button is clicked
+
+01:06:33.391 | DEBUG    | Username is correct Logged in as Catherine

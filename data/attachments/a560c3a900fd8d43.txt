@@ -1,0 +1,5 @@
+01:07:40.131 | DEBUG    | Status code correct: 200
+
+01:07:40.131 | DEBUG    | ResponseCode correct: 404
+
+01:07:40.131 | DEBUG    | Response message correct: "User not found!"
