@@ -1,0 +1,39 @@
+06:29:11.998 | DEBUG    | Main title is presented
+
+06:29:12.015 | DEBUG    | Main title is correct: CONTACT US
+
+06:29:12.020 | DEBUG    | Second title is presented
+
+06:29:12.033 | DEBUG    | Second title is correct: GET IN TOUCH
+
+06:29:12.039 | DEBUG    | Name field is presented
+
+06:29:12.067 | DEBUG    | Name field filled in with: John
+
+06:29:12.073 | DEBUG    | Email field is presented
+
+06:29:12.106 | DEBUG    | Email field filled in with: dc07c291_ryan66@example.com
+
+06:29:12.112 | DEBUG    | Subject field is presented
+
+06:29:12.137 | DEBUG    | Subject field filled in with: Trip.
+
+06:29:12.143 | DEBUG    | Message field is presented
+
+06:29:12.194 | DEBUG    | Message field filled in with: Close phone participant sure class. Small detail western choice medical.
+
+06:29:12.200 | DEBUG    | Upload field is presented
+
+06:29:12.220 | DEBUG    | File uploaded
+
+06:29:12.225 | DEBUG    | Submit button is presented
+
+06:29:12.284 | DEBUG    | Alert is presented
+
+06:29:12.316 | DEBUG    | Success message is presented
+
+06:29:12.316 | DEBUG    | Success message is correct
+
+06:29:12.321 | DEBUG    | Home button is presented
+
+06:29:15.851 | DEBUG    | Home button is clicked
