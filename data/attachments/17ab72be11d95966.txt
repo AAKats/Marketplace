@@ -1,0 +1,97 @@
+04:05:53.847 | DEBUG    | New user Signup title is presented
+
+04:05:53.857 | DEBUG    | New user Signup title text is correct
+
+04:05:53.862 | DEBUG    | Signup email field is presented
+
+04:05:53.867 | DEBUG    | Signup name field is presented
+
+04:05:53.906 | DEBUG    | Email signup field filled
+
+04:05:53.933 | DEBUG    | Name signup field filled
+
+04:05:54.116 | DEBUG    | Signup button is clicked
+
+04:05:54.128 | DEBUG    | Account information title is presented
+
+04:05:54.135 | DEBUG    | Account information title text is correct
+
+04:05:54.156 | DEBUG    | Mr radiobutton is presented
+
+04:05:54.161 | DEBUG    | Mrs radiobutton is presented
+
+04:05:54.193 | DEBUG    | Selected MRS title
+
+04:05:54.199 | DEBUG    | Password field is presented
+
+04:05:54.231 | DEBUG    | Password is filled in
+
+04:05:54.236 | DEBUG    | Day of birth list is presented
+
+04:05:54.274 | DEBUG    | Day of birth selected
+
+04:05:54.280 | DEBUG    | Month of birth list is presented
+
+04:05:54.310 | DEBUG    | Month of birth selected
+
+04:05:54.316 | DEBUG    | Year of birth list is presented
+
+04:05:54.346 | DEBUG    | Year of birth selected
+
+04:05:54.346 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+04:05:54.379 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+04:05:54.385 | DEBUG    | First name field is presented
+
+04:05:54.412 | DEBUG    | First name is filled in
+
+04:05:54.418 | DEBUG    | Last name field is presented
+
+04:05:54.453 | DEBUG    | Last name is filled in
+
+04:05:54.460 | DEBUG    | Company field is presented
+
+04:05:54.495 | DEBUG    | Company is filled in
+
+04:05:54.501 | DEBUG    | Address 1 field is presented
+
+04:05:54.533 | DEBUG    | Address 1 is filled in
+
+04:05:54.539 | DEBUG    | Address 2 field is presented
+
+04:05:54.568 | DEBUG    | Address 2 is filled in
+
+04:05:54.609 | DEBUG    | State field is presented
+
+04:05:54.635 | DEBUG    | State is filled in
+
+04:05:54.642 | DEBUG    | City field is presented
+
+04:05:54.671 | DEBUG    | City is filled in
+
+04:05:54.678 | DEBUG    | Zipcode field is presented
+
+04:05:54.704 | DEBUG    | Zipcode is filled in
+
+04:05:54.711 | DEBUG    | Mobile number field is presented
+
+04:05:54.743 | DEBUG    | Mobile number is filled in
+
+04:05:55.443 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+04:05:55.459 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+04:05:55.459 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+04:05:55.464 | DEBUG    | Continue button is presented
+
+04:05:55.904 | DEBUG    | Username is correct Logged in as Jenny
+
+04:05:56.094 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+04:05:56.094 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+04:05:56.094 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+04:05:56.777 | DEBUG    | Continue button clicked

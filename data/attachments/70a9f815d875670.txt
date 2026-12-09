@@ -1,5 +1,0 @@
-06:32:12.774 | DEBUG    | Status code correct: 200
-
-06:32:12.774 | DEBUG    | ResponseCode correct: 405
-
-06:32:12.774 | DEBUG    | Response message correct: "This request method is not supported."

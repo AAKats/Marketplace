@@ -1,0 +1,19 @@
+04:05:38.689 | DEBUG    | Search field is presented
+
+04:05:38.721 | DEBUG    | Search field is filled in with: "Sleeveless"
+
+04:05:38.728 | DEBUG    | Search button is presented
+
+04:05:38.995 | DEBUG    | Search button is clicked
+
+04:05:39.011 | DEBUG    | Title is presented
+
+04:05:39.011 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+04:05:39.016 | DEBUG    | 3 products found
+
+04:05:39.021 | DEBUG    | "Sleeveless Dress" product found, and contains "Sleeveless"
+
+04:05:39.025 | DEBUG    | "Sleeveless Unicorn Patch Gown - Pink" product found, and contains "Sleeveless"
+
+04:05:39.028 | DEBUG    | "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi" product found, and contains "Sleeveless"

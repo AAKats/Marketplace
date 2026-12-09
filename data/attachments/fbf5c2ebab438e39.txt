@@ -1,0 +1,169 @@
+04:03:56.327 | DEBUG    | Product Blue Top added, quantity 1
+
+04:03:57.187 | DEBUG    | Product Blue Top added, quantity 2
+
+04:03:58.051 | DEBUG    | Product Men Tshirt added, quantity 1
+
+04:03:59.112 | DEBUG    | Product Men Tshirt added, quantity 2
+
+04:03:59.413 | DEBUG    | Proceed to checkout button clicked
+
+04:03:59.604 | DEBUG    | Register via modal button clicked
+
+04:03:59.613 | DEBUG    | New user Signup title is presented
+
+04:03:59.621 | DEBUG    | New user Signup title text is correct
+
+04:03:59.625 | DEBUG    | Signup email field is presented
+
+04:03:59.630 | DEBUG    | Signup name field is presented
+
+04:03:59.670 | DEBUG    | Email signup field filled
+
+04:03:59.698 | DEBUG    | Name signup field filled
+
+04:03:59.734 | DEBUG    | Signup button is clicked
+
+04:04:00.264 | DEBUG    | Account information title is presented
+
+04:04:00.271 | DEBUG    | Account information title text is correct
+
+04:04:00.291 | DEBUG    | Mr radiobutton is presented
+
+04:04:00.295 | DEBUG    | Mrs radiobutton is presented
+
+04:04:00.328 | DEBUG    | Selected MR title
+
+04:04:00.333 | DEBUG    | Password field is presented
+
+04:04:00.361 | DEBUG    | Password is filled in
+
+04:04:00.369 | DEBUG    | Day of birth list is presented
+
+04:04:00.410 | DEBUG    | Day of birth selected
+
+04:04:00.418 | DEBUG    | Month of birth list is presented
+
+04:04:00.451 | DEBUG    | Month of birth selected
+
+04:04:00.457 | DEBUG    | Year of birth list is presented
+
+04:04:00.490 | DEBUG    | Year of birth selected
+
+04:04:00.491 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+04:04:00.526 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+04:04:00.533 | DEBUG    | First name field is presented
+
+04:04:00.560 | DEBUG    | First name is filled in
+
+04:04:00.568 | DEBUG    | Last name field is presented
+
+04:04:00.598 | DEBUG    | Last name is filled in
+
+04:04:00.603 | DEBUG    | Company field is presented
+
+04:04:00.637 | DEBUG    | Company is filled in
+
+04:04:00.643 | DEBUG    | Address 1 field is presented
+
+04:04:00.683 | DEBUG    | Address 1 is filled in
+
+04:04:00.689 | DEBUG    | Address 2 field is presented
+
+04:04:00.719 | DEBUG    | Address 2 is filled in
+
+04:04:00.760 | DEBUG    | State field is presented
+
+04:04:00.790 | DEBUG    | State is filled in
+
+04:04:00.797 | DEBUG    | City field is presented
+
+04:04:00.831 | DEBUG    | City is filled in
+
+04:04:00.837 | DEBUG    | Zipcode field is presented
+
+04:04:00.865 | DEBUG    | Zipcode is filled in
+
+04:04:00.871 | DEBUG    | Mobile number field is presented
+
+04:04:00.903 | DEBUG    | Mobile number is filled in
+
+04:04:01.668 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+04:04:01.688 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+04:04:01.688 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+04:04:01.693 | DEBUG    | Continue button is presented
+
+04:04:02.199 | DEBUG    | Username is correct Logged in as Ashley
+
+04:04:02.961 | DEBUG    | Proceed to checkout button clicked
+
+04:04:02.976 | DEBUG    | Name is correct in the delivery information: Mr. Ashley Cole
+
+04:04:02.988 | DEBUG    | Company name is correct in the delivery information: Price-Johnson
+
+04:04:03.000 | DEBUG    | Address 1 is correct in the delivery information: 253 Lisa Forges Apt. 070
+
+04:04:03.011 | DEBUG    | Address 2 is correct in the delivery information: Suite 429
+
+04:04:03.022 | DEBUG    | City is correct in the delivery information: New Brianside Mississippi 22489
+
+04:04:03.033 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+04:04:03.044 | DEBUG    | Phone is correct in the delivery information: (566)267-4706
+
+04:04:03.055 | DEBUG    | Name is correct in the billing information: Mr. Ashley Cole
+
+04:04:03.066 | DEBUG    | Company name is correct in the billing information: Price-Johnson
+
+04:04:03.077 | DEBUG    | Address 1 is correct in the billing information: 253 Lisa Forges Apt. 070
+
+04:04:03.088 | DEBUG    | Address 2 is correct in the billing information: Suite 429
+
+04:04:03.100 | DEBUG    | City is correct in the billing information: New Brianside Mississippi 22489
+
+04:04:03.111 | DEBUG    | Country is correct in the billing information: New Zealand
+
+04:04:03.122 | DEBUG    | Phone is correct in the billing information: (566)267-4706
+
+04:04:03.132 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+04:04:03.149 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+04:04:03.156 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+04:04:03.167 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+04:04:03.167 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+04:04:03.186 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+04:04:03.196 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+04:04:03.215 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+04:04:03.226 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+04:04:03.284 | DEBUG    | Comment filled in with: Until fish effect money term. Can level suddenly serious wind.
+
+04:04:03.483 | DEBUG    | Place order button clicked
+
+04:04:03.522 | DEBUG    | Name on card filled in with: ****
+
+04:04:03.558 | DEBUG    | Card number filled in with: ****0531
+
+04:04:04.974 | DEBUG    | Pay and confirm button clicked
+
+04:04:05.001 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+04:04:05.206 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+04:04:05.206 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+04:04:05.206 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+04:04:05.690 | DEBUG    | Continue button clicked

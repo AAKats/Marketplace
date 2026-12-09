@@ -1,0 +1,165 @@
+04:05:59.945 | DEBUG    | New user Signup title is presented
+
+04:05:59.955 | DEBUG    | New user Signup title text is correct
+
+04:05:59.960 | DEBUG    | Signup email field is presented
+
+04:05:59.964 | DEBUG    | Signup name field is presented
+
+04:06:00.004 | DEBUG    | Email signup field filled
+
+04:06:00.032 | DEBUG    | Name signup field filled
+
+04:06:00.235 | DEBUG    | Signup button is clicked
+
+04:06:00.247 | DEBUG    | Account information title is presented
+
+04:06:00.254 | DEBUG    | Account information title text is correct
+
+04:06:00.276 | DEBUG    | Mr radiobutton is presented
+
+04:06:00.281 | DEBUG    | Mrs radiobutton is presented
+
+04:06:00.312 | DEBUG    | Selected MR title
+
+04:06:00.318 | DEBUG    | Password field is presented
+
+04:06:00.351 | DEBUG    | Password is filled in
+
+04:06:00.357 | DEBUG    | Day of birth list is presented
+
+04:06:00.394 | DEBUG    | Day of birth selected
+
+04:06:00.400 | DEBUG    | Month of birth list is presented
+
+04:06:00.431 | DEBUG    | Month of birth selected
+
+04:06:00.437 | DEBUG    | Year of birth list is presented
+
+04:06:00.469 | DEBUG    | Year of birth selected
+
+04:06:00.469 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+04:06:00.502 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+04:06:00.508 | DEBUG    | First name field is presented
+
+04:06:00.534 | DEBUG    | First name is filled in
+
+04:06:00.540 | DEBUG    | Last name field is presented
+
+04:06:00.566 | DEBUG    | Last name is filled in
+
+04:06:00.572 | DEBUG    | Company field is presented
+
+04:06:00.600 | DEBUG    | Company is filled in
+
+04:06:00.606 | DEBUG    | Address 1 field is presented
+
+04:06:00.639 | DEBUG    | Address 1 is filled in
+
+04:06:00.647 | DEBUG    | Address 2 field is presented
+
+04:06:00.674 | DEBUG    | Address 2 is filled in
+
+04:06:00.713 | DEBUG    | State field is presented
+
+04:06:00.740 | DEBUG    | State is filled in
+
+04:06:00.746 | DEBUG    | City field is presented
+
+04:06:00.773 | DEBUG    | City is filled in
+
+04:06:00.779 | DEBUG    | Zipcode field is presented
+
+04:06:00.804 | DEBUG    | Zipcode is filled in
+
+04:06:00.811 | DEBUG    | Mobile number field is presented
+
+04:06:00.841 | DEBUG    | Mobile number is filled in
+
+04:06:01.512 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+04:06:01.528 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+04:06:01.529 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+04:06:01.533 | DEBUG    | Continue button is presented
+
+04:06:02.115 | DEBUG    | Username is correct Logged in as Calvin
+
+04:06:03.556 | DEBUG    | Product Blue Top added, quantity 1
+
+04:06:04.413 | DEBUG    | Product Blue Top added, quantity 2
+
+04:06:05.280 | DEBUG    | Product Men Tshirt added, quantity 1
+
+04:06:06.360 | DEBUG    | Product Men Tshirt added, quantity 2
+
+04:06:06.909 | DEBUG    | Proceed to checkout button clicked
+
+04:06:06.921 | DEBUG    | Name is correct in the delivery information: Mr. Calvin Adams
+
+04:06:06.933 | DEBUG    | Company name is correct in the delivery information: Warner LLC
+
+04:06:06.943 | DEBUG    | Address 1 is correct in the delivery information: 77551 Williams Greens
+
+04:06:06.953 | DEBUG    | Address 2 is correct in the delivery information: Apt. 658
+
+04:06:06.963 | DEBUG    | City is correct in the delivery information: New Lauren Georgia 95643
+
+04:06:06.974 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+04:06:06.984 | DEBUG    | Phone is correct in the delivery information: 591-652-2446x98688
+
+04:06:06.996 | DEBUG    | Name is correct in the billing information: Mr. Calvin Adams
+
+04:06:07.006 | DEBUG    | Company name is correct in the billing information: Warner LLC
+
+04:06:07.016 | DEBUG    | Address 1 is correct in the billing information: 77551 Williams Greens
+
+04:06:07.026 | DEBUG    | Address 2 is correct in the billing information: Apt. 658
+
+04:06:07.036 | DEBUG    | City is correct in the billing information: New Lauren Georgia 95643
+
+04:06:07.046 | DEBUG    | Country is correct in the billing information: New Zealand
+
+04:06:07.056 | DEBUG    | Phone is correct in the billing information: 591-652-2446x98688
+
+04:06:07.065 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+04:06:07.080 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+04:06:07.086 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+04:06:07.096 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+04:06:07.096 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+04:06:07.113 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+04:06:07.122 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+04:06:07.139 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+04:06:07.149 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+04:06:07.207 | DEBUG    | Comment filled in with: Music son away always chair base. Company take your new list evidence coach.
+
+04:06:07.375 | DEBUG    | Place order button clicked
+
+04:06:07.415 | DEBUG    | Name on card filled in with: ****
+
+04:06:07.449 | DEBUG    | Card number filled in with: ****2791
+
+04:06:07.589 | DEBUG    | Pay and confirm button clicked
+
+04:06:08.903 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+04:06:09.109 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+04:06:09.109 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+04:06:09.109 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+04:06:09.568 | DEBUG    | Continue button clicked

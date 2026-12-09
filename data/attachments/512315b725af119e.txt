@@ -1,0 +1,163 @@
+04:04:26.563 | DEBUG    | New user Signup title is presented
+
+04:04:26.573 | DEBUG    | New user Signup title text is correct
+
+04:04:26.579 | DEBUG    | Signup email field is presented
+
+04:04:26.583 | DEBUG    | Signup name field is presented
+
+04:04:26.625 | DEBUG    | Email signup field filled
+
+04:04:26.653 | DEBUG    | Name signup field filled
+
+04:04:26.949 | DEBUG    | Signup button is clicked
+
+04:04:26.966 | DEBUG    | Account information title is presented
+
+04:04:26.973 | DEBUG    | Account information title text is correct
+
+04:04:26.994 | DEBUG    | Mr radiobutton is presented
+
+04:04:26.999 | DEBUG    | Mrs radiobutton is presented
+
+04:04:27.032 | DEBUG    | Selected MRS title
+
+04:04:27.038 | DEBUG    | Password field is presented
+
+04:04:27.072 | DEBUG    | Password is filled in
+
+04:04:27.080 | DEBUG    | Day of birth list is presented
+
+04:04:27.118 | DEBUG    | Day of birth selected
+
+04:04:27.124 | DEBUG    | Month of birth list is presented
+
+04:04:27.157 | DEBUG    | Month of birth selected
+
+04:04:27.164 | DEBUG    | Year of birth list is presented
+
+04:04:27.196 | DEBUG    | Year of birth selected
+
+04:04:27.230 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+04:04:27.264 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+04:04:27.270 | DEBUG    | First name field is presented
+
+04:04:27.297 | DEBUG    | First name is filled in
+
+04:04:27.302 | DEBUG    | Last name field is presented
+
+04:04:27.330 | DEBUG    | Last name is filled in
+
+04:04:27.335 | DEBUG    | Company field is presented
+
+04:04:27.364 | DEBUG    | Company is filled in
+
+04:04:27.370 | DEBUG    | Address 1 field is presented
+
+04:04:27.405 | DEBUG    | Address 1 is filled in
+
+04:04:27.412 | DEBUG    | Address 2 field is presented
+
+04:04:27.439 | DEBUG    | Address 2 is filled in
+
+04:04:27.465 | DEBUG    | State field is presented
+
+04:04:27.493 | DEBUG    | State is filled in
+
+04:04:27.500 | DEBUG    | City field is presented
+
+04:04:27.532 | DEBUG    | City is filled in
+
+04:04:27.538 | DEBUG    | Zipcode field is presented
+
+04:04:27.565 | DEBUG    | Zipcode is filled in
+
+04:04:27.571 | DEBUG    | Mobile number field is presented
+
+04:04:27.600 | DEBUG    | Mobile number is filled in
+
+04:04:28.419 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+04:04:28.436 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+04:04:28.436 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+04:04:28.440 | DEBUG    | Continue button is presented
+
+04:04:29.022 | DEBUG    | Username is correct Logged in as Alexis
+
+04:04:29.909 | DEBUG    | Product Blue Top added, quantity 1
+
+04:04:30.768 | DEBUG    | Product Blue Top added, quantity 2
+
+04:04:31.633 | DEBUG    | Product Men Tshirt added, quantity 1
+
+04:04:32.483 | DEBUG    | Product Men Tshirt added, quantity 2
+
+04:04:33.350 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+04:04:34.436 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+04:04:34.705 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+04:04:34.705 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+04:04:34.705 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+04:04:34.720 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+04:04:34.728 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+04:04:34.735 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+04:04:34.752 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+04:04:34.761 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+04:04:34.772 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+04:04:34.789 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+04:04:34.799 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+04:04:34.809 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+04:04:35.076 | DEBUG    | Proceed to checkout button clicked
+
+04:04:35.089 | DEBUG    | Name is correct in the delivery information: Mrs. Alexis Allen
+
+04:04:35.102 | DEBUG    | Company name is correct in the delivery information: Mills-Wilson
+
+04:04:35.113 | DEBUG    | Address 1 is correct in the delivery information: 692 Denise Land Apt. 539
+
+04:04:35.124 | DEBUG    | Address 2 is correct in the delivery information: Suite 061
+
+04:04:35.134 | DEBUG    | City is correct in the delivery information: West Rebeccabury California 20177
+
+04:04:35.144 | DEBUG    | Country is correct in the delivery information: India
+
+04:04:35.155 | DEBUG    | Phone is correct in the delivery information: 873.236.4037
+
+04:04:35.165 | DEBUG    | Name is correct in the billing information: Mrs. Alexis Allen
+
+04:04:35.177 | DEBUG    | Company name is correct in the billing information: Mills-Wilson
+
+04:04:35.188 | DEBUG    | Address 1 is correct in the billing information: 692 Denise Land Apt. 539
+
+04:04:35.198 | DEBUG    | Address 2 is correct in the billing information: Suite 061
+
+04:04:35.209 | DEBUG    | City is correct in the billing information: West Rebeccabury California 20177
+
+04:04:35.220 | DEBUG    | Country is correct in the billing information: India
+
+04:04:35.231 | DEBUG    | Phone is correct in the billing information: 873.236.4037
+
+04:04:35.445 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+04:04:35.445 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+04:04:35.445 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+04:04:35.984 | DEBUG    | Continue button clicked
