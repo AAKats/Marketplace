@@ -1,5 +1,0 @@
-04:06:10.253 | DEBUG    | Status code correct: 200
-
-04:06:10.254 | DEBUG    | ResponseCode correct: 404
-
-04:06:10.254 | DEBUG    | Response message correct: "User not found!"

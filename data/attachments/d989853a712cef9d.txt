@@ -1,0 +1,165 @@
+08:12:14.963 | DEBUG    | New user Signup title is presented
+
+08:12:14.972 | DEBUG    | New user Signup title text is correct
+
+08:12:14.978 | DEBUG    | Signup email field is presented
+
+08:12:14.982 | DEBUG    | Signup name field is presented
+
+08:12:15.020 | DEBUG    | Email signup field filled
+
+08:12:15.048 | DEBUG    | Name signup field filled
+
+08:12:15.229 | DEBUG    | Signup button is clicked
+
+08:12:15.240 | DEBUG    | Account information title is presented
+
+08:12:15.249 | DEBUG    | Account information title text is correct
+
+08:12:15.269 | DEBUG    | Mr radiobutton is presented
+
+08:12:15.273 | DEBUG    | Mrs radiobutton is presented
+
+08:12:15.304 | DEBUG    | Selected MRS title
+
+08:12:15.309 | DEBUG    | Password field is presented
+
+08:12:15.340 | DEBUG    | Password is filled in
+
+08:12:15.346 | DEBUG    | Day of birth list is presented
+
+08:12:15.383 | DEBUG    | Day of birth selected
+
+08:12:15.388 | DEBUG    | Month of birth list is presented
+
+08:12:15.419 | DEBUG    | Month of birth selected
+
+08:12:15.424 | DEBUG    | Year of birth list is presented
+
+08:12:15.455 | DEBUG    | Year of birth selected
+
+08:12:15.455 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+08:12:15.489 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+08:12:15.495 | DEBUG    | First name field is presented
+
+08:12:15.520 | DEBUG    | First name is filled in
+
+08:12:15.526 | DEBUG    | Last name field is presented
+
+08:12:15.552 | DEBUG    | Last name is filled in
+
+08:12:15.557 | DEBUG    | Company field is presented
+
+08:12:15.585 | DEBUG    | Company is filled in
+
+08:12:15.590 | DEBUG    | Address 1 field is presented
+
+08:12:15.625 | DEBUG    | Address 1 is filled in
+
+08:12:15.631 | DEBUG    | Address 2 field is presented
+
+08:12:15.657 | DEBUG    | Address 2 is filled in
+
+08:12:15.695 | DEBUG    | State field is presented
+
+08:12:15.719 | DEBUG    | State is filled in
+
+08:12:15.725 | DEBUG    | City field is presented
+
+08:12:15.752 | DEBUG    | City is filled in
+
+08:12:15.757 | DEBUG    | Zipcode field is presented
+
+08:12:15.783 | DEBUG    | Zipcode is filled in
+
+08:12:15.788 | DEBUG    | Mobile number field is presented
+
+08:12:15.816 | DEBUG    | Mobile number is filled in
+
+08:12:16.747 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:12:16.764 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:12:16.764 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:12:16.768 | DEBUG    | Continue button is presented
+
+08:12:17.494 | DEBUG    | Username is correct Logged in as Stacey
+
+08:12:19.105 | DEBUG    | Product Blue Top added, quantity 1
+
+08:12:19.945 | DEBUG    | Product Blue Top added, quantity 2
+
+08:12:20.796 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:12:21.918 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:12:23.216 | DEBUG    | Proceed to checkout button clicked
+
+08:12:23.229 | DEBUG    | Name is correct in the delivery information: Mrs. Stacey Sanders
+
+08:12:23.239 | DEBUG    | Company name is correct in the delivery information: White-Horton
+
+08:12:23.249 | DEBUG    | Address 1 is correct in the delivery information: 72013 Stephens Camp Apt. 539
+
+08:12:23.259 | DEBUG    | Address 2 is correct in the delivery information: Suite 217
+
+08:12:23.270 | DEBUG    | City is correct in the delivery information: East David Idaho 21673
+
+08:12:23.280 | DEBUG    | Country is correct in the delivery information: United States
+
+08:12:23.290 | DEBUG    | Phone is correct in the delivery information: 477-680-5901
+
+08:12:23.301 | DEBUG    | Name is correct in the billing information: Mrs. Stacey Sanders
+
+08:12:23.311 | DEBUG    | Company name is correct in the billing information: White-Horton
+
+08:12:23.321 | DEBUG    | Address 1 is correct in the billing information: 72013 Stephens Camp Apt. 539
+
+08:12:23.331 | DEBUG    | Address 2 is correct in the billing information: Suite 217
+
+08:12:23.341 | DEBUG    | City is correct in the billing information: East David Idaho 21673
+
+08:12:23.352 | DEBUG    | Country is correct in the billing information: United States
+
+08:12:23.361 | DEBUG    | Phone is correct in the billing information: 477-680-5901
+
+08:12:23.369 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+08:12:23.384 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:12:23.391 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:12:23.400 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+08:12:23.400 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+08:12:23.417 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:12:23.426 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:12:23.443 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:12:23.453 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:12:23.523 | DEBUG    | Comment filled in with: Center million player feel. Record cut head at. Choose huge child laugh attack relate important.
+
+08:12:23.723 | DEBUG    | Place order button clicked
+
+08:12:23.764 | DEBUG    | Name on card filled in with: ****
+
+08:12:23.802 | DEBUG    | Card number filled in with: ****3026
+
+08:12:25.251 | DEBUG    | Pay and confirm button clicked
+
+08:12:25.277 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+08:12:25.507 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:12:25.507 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:12:25.507 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:12:26.603 | DEBUG    | Continue button clicked

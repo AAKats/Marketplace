@@ -1,0 +1,39 @@
+08:11:03.908 | DEBUG    | Main title is presented
+
+08:11:03.925 | DEBUG    | Main title is correct: CONTACT US
+
+08:11:03.931 | DEBUG    | Second title is presented
+
+08:11:03.943 | DEBUG    | Second title is correct: GET IN TOUCH
+
+08:11:03.949 | DEBUG    | Name field is presented
+
+08:11:03.978 | DEBUG    | Name field filled in with: Nicole
+
+08:11:03.985 | DEBUG    | Email field is presented
+
+08:11:04.020 | DEBUG    | Email field filled in with: 1624f643_bcarpenter@example.com
+
+08:11:04.026 | DEBUG    | Subject field is presented
+
+08:11:04.052 | DEBUG    | Subject field filled in with: Magazine.
+
+08:11:04.059 | DEBUG    | Message field is presented
+
+08:11:04.114 | DEBUG    | Message field filled in with: Candidate one again defense maybe capital. Painting cut billion difference wish.
+
+08:11:04.120 | DEBUG    | Upload field is presented
+
+08:11:04.140 | DEBUG    | File uploaded
+
+08:11:04.145 | DEBUG    | Submit button is presented
+
+08:11:04.216 | DEBUG    | Alert is presented
+
+08:11:04.251 | DEBUG    | Success message is presented
+
+08:11:04.251 | DEBUG    | Success message is correct
+
+08:11:04.255 | DEBUG    | Home button is presented
+
+08:11:04.988 | DEBUG    | Home button is clicked

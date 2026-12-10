@@ -1,0 +1,17 @@
+08:11:06.216 | DEBUG    | Login title is presented
+
+08:11:06.225 | DEBUG    | Login title text is correct
+
+08:11:06.230 | DEBUG    | Login email field is presented
+
+08:11:06.235 | DEBUG    | Password field is presented
+
+08:11:06.274 | DEBUG    | Email filled in
+
+08:11:06.303 | DEBUG    | Password filled in
+
+08:11:06.308 | DEBUG    | Login button is presented
+
+08:11:07.788 | DEBUG    | Login button is clicked
+
+08:11:07.804 | DEBUG    | Username is correct Logged in as Steven

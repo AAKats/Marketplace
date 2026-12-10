@@ -1,0 +1,49 @@
+08:10:13.323 | DEBUG    | Search field is presented
+
+08:10:13.360 | DEBUG    | Search field is filled in with: "Grunt Blue Slim Fit Jeans"
+
+08:10:13.365 | DEBUG    | Search button is presented
+
+08:10:13.994 | DEBUG    | Search button is clicked
+
+08:10:14.009 | DEBUG    | Title is presented
+
+08:10:14.009 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+08:10:14.012 | DEBUG    | 1 products found
+
+08:10:14.016 | DEBUG    | "Grunt Blue Slim Fit Jeans" product found, and contains "Grunt Blue Slim Fit Jeans"
+
+08:10:15.392 | DEBUG    | Product Grunt Blue Slim Fit Jeans added, quantity 1
+
+08:10:15.717 | DEBUG    | Product: Grunt Blue Slim Fit Jeans found in cart: Grunt Blue Slim Fit Jeans
+
+08:10:15.733 | DEBUG    | Product Grunt Blue Slim Fit Jeans price in cart: 1400 matches added price: 1400
+
+08:10:15.749 | DEBUG    | Product Grunt Blue Slim Fit Jeans quantity in cart: 1 matches added quantity: 1
+
+08:10:15.766 | DEBUG    | Product Grunt Blue Slim Fit Jeans total in cart: 1400 matches expected total: 1400
+
+08:10:16.009 | DEBUG    | Login email field is presented
+
+08:10:16.014 | DEBUG    | Password field is presented
+
+08:10:16.051 | DEBUG    | Email filled in
+
+08:10:16.077 | DEBUG    | Password filled in
+
+08:10:16.083 | DEBUG    | Login button is presented
+
+08:10:16.112 | DEBUG    | Login button is clicked
+
+08:10:19.283 | DEBUG    | Product: Grunt Blue Slim Fit Jeans found in cart: Grunt Blue Slim Fit Jeans
+
+08:10:19.295 | DEBUG    | Product Grunt Blue Slim Fit Jeans price in cart: 1400 matches added price: 1400
+
+08:10:19.311 | DEBUG    | Product Grunt Blue Slim Fit Jeans quantity in cart: 1 matches added quantity: 1
+
+08:10:19.326 | DEBUG    | Product Grunt Blue Slim Fit Jeans total in cart: 1400 matches expected total: 1400
+
+08:10:23.928 | DEBUG    | All products deleted
+
+08:10:23.935 | DEBUG    | Empty cart text correct: Cart is empty!

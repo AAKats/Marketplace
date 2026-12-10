@@ -1,0 +1,37 @@
+08:12:27.698 | DEBUG    | New user details:
+
+08:12:27.698 | DEBUG    |   name: Julie
+
+08:12:27.698 | DEBUG    |   email: cd7a0f04_thomascorey@example.org
+
+08:12:27.698 | DEBUG    |   title: Mrs
+
+08:12:27.698 | DEBUG    |   birth_day: 12
+
+08:12:27.698 | DEBUG    |   birth_month: 8
+
+08:12:27.698 | DEBUG    |   birth_year: 1989
+
+08:12:27.698 | DEBUG    |   firstname: Julie
+
+08:12:27.698 | DEBUG    |   lastname: Anderson
+
+08:12:27.698 | DEBUG    |   company: Miller-Barry
+
+08:12:27.698 | DEBUG    |   address1: 9600 Moore Coves
+
+08:12:27.698 | DEBUG    |   address2: Suite 222
+
+08:12:27.698 | DEBUG    |   country: Singapore
+
+08:12:27.698 | DEBUG    |   state: Oregon
+
+08:12:27.698 | DEBUG    |   city: Troyhaven
+
+08:12:27.698 | DEBUG    |   zipcode: 14477
+
+08:12:28.278 | DEBUG    | Status code correct: 200
+
+08:12:28.278 | DEBUG    | ResponseCode correct: 201
+
+08:12:28.278 | DEBUG    | Response message correct: "User created!"

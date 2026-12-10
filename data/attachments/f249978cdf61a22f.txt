@@ -1,0 +1,67 @@
+08:11:29.172 | DEBUG    | Email filled in
+
+08:11:29.201 | DEBUG    | Password filled in
+
+08:11:29.206 | DEBUG    | Login button is presented
+
+08:11:31.503 | DEBUG    | Login button is clicked
+
+08:11:31.519 | DEBUG    | Username is correct Logged in as Steven
+
+08:11:32.408 | DEBUG    | Product Blue Top added, quantity 1
+
+08:11:33.260 | DEBUG    | Product Blue Top added, quantity 2
+
+08:11:34.479 | DEBUG    | Product Blue Top added, quantity 3
+
+08:11:35.287 | DEBUG    | Proceed to checkout button clicked
+
+08:11:35.300 | DEBUG    | Name is correct in the delivery information: Mr. Steven Friedman
+
+08:11:35.309 | DEBUG    | Company name is correct in the delivery information: Greene-Proctor
+
+08:11:35.319 | DEBUG    | Address 1 is correct in the delivery information: 8771 Diana Cove
+
+08:11:35.330 | DEBUG    | Address 2 is correct in the delivery information: Suite 708
+
+08:11:35.339 | DEBUG    | City is correct in the delivery information: Ryanside Utah 59271
+
+08:11:35.350 | DEBUG    | Country is correct in the delivery information: Singapore
+
+08:11:35.360 | DEBUG    | Phone is correct in the delivery information: (844)489-0538x76158
+
+08:11:35.370 | DEBUG    | Name is correct in the billing information: Mr. Steven Friedman
+
+08:11:35.380 | DEBUG    | Company name is correct in the billing information: Greene-Proctor
+
+08:11:35.389 | DEBUG    | Address 1 is correct in the billing information: 8771 Diana Cove
+
+08:11:35.399 | DEBUG    | Address 2 is correct in the billing information: Suite 708
+
+08:11:35.409 | DEBUG    | City is correct in the billing information: Ryanside Utah 59271
+
+08:11:35.419 | DEBUG    | Country is correct in the billing information: Singapore
+
+08:11:35.428 | DEBUG    | Phone is correct in the billing information: (844)489-0538x76158
+
+08:11:35.436 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:11:35.451 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:11:35.457 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+08:11:35.474 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+08:11:35.491 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+08:11:35.534 | DEBUG    | Comment filled in with: Something wait head little imagine cold.
+
+08:11:35.799 | DEBUG    | Place order button clicked
+
+08:11:35.837 | DEBUG    | Name on card filled in with: ****
+
+08:11:35.872 | DEBUG    | Card number filled in with: ****6682
+
+08:11:38.020 | DEBUG    | Pay and confirm button clicked
+
+08:11:38.045 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
