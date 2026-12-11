@@ -1,0 +1,11 @@
+09:46:13.277 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+09:46:13.318 | DEBUG    | Review name field filled in with "Laura Smith"
+
+09:46:13.358 | DEBUG    | Review email field filled in with "12f2e929_richard46@example.org"
+
+09:46:13.406 | DEBUG    | Review message field filled in with "Matter let onto play. Those dog of consider mention air."
+
+09:46:13.443 | DEBUG    | Submit review button clicked
+
+09:46:13.461 | DEBUG    | Success review message is displayed

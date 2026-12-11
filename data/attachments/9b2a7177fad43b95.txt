@@ -1,0 +1,165 @@
+09:47:54.425 | DEBUG    | New user Signup title is presented
+
+09:47:54.436 | DEBUG    | New user Signup title text is correct
+
+09:47:54.440 | DEBUG    | Signup email field is presented
+
+09:47:54.445 | DEBUG    | Signup name field is presented
+
+09:47:54.482 | DEBUG    | Email signup field filled
+
+09:47:54.509 | DEBUG    | Name signup field filled
+
+09:47:56.115 | DEBUG    | Signup button is clicked
+
+09:47:56.126 | DEBUG    | Account information title is presented
+
+09:47:56.133 | DEBUG    | Account information title text is correct
+
+09:47:56.152 | DEBUG    | Mr radiobutton is presented
+
+09:47:56.156 | DEBUG    | Mrs radiobutton is presented
+
+09:47:56.186 | DEBUG    | Selected MR title
+
+09:47:56.191 | DEBUG    | Password field is presented
+
+09:47:56.221 | DEBUG    | Password is filled in
+
+09:47:56.226 | DEBUG    | Day of birth list is presented
+
+09:47:56.263 | DEBUG    | Day of birth selected
+
+09:47:56.268 | DEBUG    | Month of birth list is presented
+
+09:47:56.296 | DEBUG    | Month of birth selected
+
+09:47:56.301 | DEBUG    | Year of birth list is presented
+
+09:47:56.331 | DEBUG    | Year of birth selected
+
+09:47:56.361 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+09:47:56.361 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+09:47:56.367 | DEBUG    | First name field is presented
+
+09:47:56.394 | DEBUG    | First name is filled in
+
+09:47:56.401 | DEBUG    | Last name field is presented
+
+09:47:56.426 | DEBUG    | Last name is filled in
+
+09:47:56.432 | DEBUG    | Company field is presented
+
+09:47:56.459 | DEBUG    | Company is filled in
+
+09:47:56.465 | DEBUG    | Address 1 field is presented
+
+09:47:56.491 | DEBUG    | Address 1 is filled in
+
+09:47:56.498 | DEBUG    | Address 2 field is presented
+
+09:47:56.523 | DEBUG    | Address 2 is filled in
+
+09:47:56.560 | DEBUG    | State field is presented
+
+09:47:56.587 | DEBUG    | State is filled in
+
+09:47:56.592 | DEBUG    | City field is presented
+
+09:47:56.621 | DEBUG    | City is filled in
+
+09:47:56.626 | DEBUG    | Zipcode field is presented
+
+09:47:56.651 | DEBUG    | Zipcode is filled in
+
+09:47:56.656 | DEBUG    | Mobile number field is presented
+
+09:47:56.685 | DEBUG    | Mobile number is filled in
+
+09:48:00.515 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+09:48:00.531 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+09:48:00.531 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+09:48:00.535 | DEBUG    | Continue button is presented
+
+09:48:03.421 | DEBUG    | Username is correct Logged in as Melissa
+
+09:48:07.984 | DEBUG    | Product Blue Top added, quantity 1
+
+09:48:08.824 | DEBUG    | Product Blue Top added, quantity 2
+
+09:48:09.682 | DEBUG    | Product Men Tshirt added, quantity 1
+
+09:48:12.673 | DEBUG    | Product Men Tshirt added, quantity 2
+
+09:48:15.993 | DEBUG    | Proceed to checkout button clicked
+
+09:48:16.006 | DEBUG    | Name is correct in the delivery information: Mr. Melissa Ryan
+
+09:48:16.017 | DEBUG    | Company name is correct in the delivery information: Berg-Williams
+
+09:48:16.028 | DEBUG    | Address 1 is correct in the delivery information: 040 Lisa Walk
+
+09:48:16.038 | DEBUG    | Address 2 is correct in the delivery information: Apt. 537
+
+09:48:16.048 | DEBUG    | City is correct in the delivery information: Port Jamesborough Utah 80621
+
+09:48:16.059 | DEBUG    | Country is correct in the delivery information: Israel
+
+09:48:16.068 | DEBUG    | Phone is correct in the delivery information: +1-703-925-1431
+
+09:48:16.081 | DEBUG    | Name is correct in the billing information: Mr. Melissa Ryan
+
+09:48:16.091 | DEBUG    | Company name is correct in the billing information: Berg-Williams
+
+09:48:16.101 | DEBUG    | Address 1 is correct in the billing information: 040 Lisa Walk
+
+09:48:16.110 | DEBUG    | Address 2 is correct in the billing information: Apt. 537
+
+09:48:16.121 | DEBUG    | City is correct in the billing information: Port Jamesborough Utah 80621
+
+09:48:16.132 | DEBUG    | Country is correct in the billing information: Israel
+
+09:48:16.143 | DEBUG    | Phone is correct in the billing information: +1-703-925-1431
+
+09:48:16.152 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+09:48:16.166 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+09:48:16.173 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+09:48:16.183 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+09:48:16.183 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+09:48:16.200 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+09:48:16.210 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+09:48:16.228 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+09:48:16.237 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+09:48:16.294 | DEBUG    | Comment filled in with: Agent worker song race finally. Run director study office service top consider.
+
+09:48:16.813 | DEBUG    | Place order button clicked
+
+09:48:16.848 | DEBUG    | Name on card filled in with: ****
+
+09:48:16.881 | DEBUG    | Card number filled in with: ****6485
+
+09:48:17.005 | DEBUG    | Pay and confirm button clicked
+
+09:48:19.943 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+09:48:20.926 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+09:48:20.927 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+09:48:20.927 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+09:48:23.783 | DEBUG    | Continue button clicked

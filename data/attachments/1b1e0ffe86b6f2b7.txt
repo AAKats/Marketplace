@@ -1,7 +1,0 @@
-08:08:30.044 | DEBUG    | Text is correct: SUBSCRIPTION
-
-08:08:30.301 | DEBUG    | Email filled in with "1b11cf4c_lorioneal@example.net"
-
-08:08:30.436 | DEBUG    | Subscribe button is clicked
-
-08:08:30.459 | DEBUG    | Text is correct: You have been successfully subscribed!
