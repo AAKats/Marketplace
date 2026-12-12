@@ -1,0 +1,97 @@
+10:07:00.411 | DEBUG    | New user Signup title is presented
+
+10:07:00.424 | DEBUG    | New user Signup title text is correct
+
+10:07:00.430 | DEBUG    | Signup email field is presented
+
+10:07:00.436 | DEBUG    | Signup name field is presented
+
+10:07:00.491 | DEBUG    | Email signup field filled
+
+10:07:00.527 | DEBUG    | Name signup field filled
+
+10:07:00.570 | DEBUG    | Signup button is clicked
+
+10:07:01.110 | DEBUG    | Account information title is presented
+
+10:07:01.119 | DEBUG    | Account information title text is correct
+
+10:07:01.148 | DEBUG    | Mr radiobutton is presented
+
+10:07:01.155 | DEBUG    | Mrs radiobutton is presented
+
+10:07:01.197 | DEBUG    | Selected MRS title
+
+10:07:01.204 | DEBUG    | Password field is presented
+
+10:07:01.246 | DEBUG    | Password is filled in
+
+10:07:01.254 | DEBUG    | Day of birth list is presented
+
+10:07:01.304 | DEBUG    | Day of birth selected
+
+10:07:01.311 | DEBUG    | Month of birth list is presented
+
+10:07:01.354 | DEBUG    | Month of birth selected
+
+10:07:01.362 | DEBUG    | Year of birth list is presented
+
+10:07:01.404 | DEBUG    | Year of birth selected
+
+10:07:01.404 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+10:07:01.404 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+10:07:01.411 | DEBUG    | First name field is presented
+
+10:07:01.447 | DEBUG    | First name is filled in
+
+10:07:01.457 | DEBUG    | Last name field is presented
+
+10:07:01.493 | DEBUG    | Last name is filled in
+
+10:07:01.502 | DEBUG    | Company field is presented
+
+10:07:01.542 | DEBUG    | Company is filled in
+
+10:07:01.549 | DEBUG    | Address 1 field is presented
+
+10:07:01.591 | DEBUG    | Address 1 is filled in
+
+10:07:01.598 | DEBUG    | Address 2 field is presented
+
+10:07:01.636 | DEBUG    | Address 2 is filled in
+
+10:07:01.690 | DEBUG    | State field is presented
+
+10:07:01.725 | DEBUG    | State is filled in
+
+10:07:01.732 | DEBUG    | City field is presented
+
+10:07:01.771 | DEBUG    | City is filled in
+
+10:07:01.778 | DEBUG    | Zipcode field is presented
+
+10:07:01.819 | DEBUG    | Zipcode is filled in
+
+10:07:01.826 | DEBUG    | Mobile number field is presented
+
+10:07:01.868 | DEBUG    | Mobile number is filled in
+
+10:07:02.658 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+10:07:02.682 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+10:07:02.682 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+10:07:02.688 | DEBUG    | Continue button is presented
+
+10:07:03.101 | DEBUG    | Username is correct Logged in as Thomas
+
+10:07:03.314 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+10:07:03.314 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+10:07:03.314 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+10:07:03.920 | DEBUG    | Continue button clicked

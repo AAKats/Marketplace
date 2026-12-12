@@ -1,0 +1,39 @@
+10:05:47.068 | DEBUG    | Main title is presented
+
+10:05:47.094 | DEBUG    | Main title is correct: CONTACT US
+
+10:05:47.100 | DEBUG    | Second title is presented
+
+10:05:47.120 | DEBUG    | Second title is correct: GET IN TOUCH
+
+10:05:47.127 | DEBUG    | Name field is presented
+
+10:05:47.169 | DEBUG    | Name field filled in with: Joshua
+
+10:05:47.177 | DEBUG    | Email field is presented
+
+10:05:47.223 | DEBUG    | Email field filled in with: 68f001d6_sherry20@example.net
+
+10:05:47.231 | DEBUG    | Subject field is presented
+
+10:05:47.267 | DEBUG    | Subject field filled in with: Customer.
+
+10:05:47.276 | DEBUG    | Message field is presented
+
+10:05:47.342 | DEBUG    | Message field filled in with: Sense Republican fill send. Section way drug discover space range.
+
+10:05:47.349 | DEBUG    | Upload field is presented
+
+10:05:47.372 | DEBUG    | File uploaded
+
+10:05:47.379 | DEBUG    | Submit button is presented
+
+10:05:47.564 | DEBUG    | Alert is presented
+
+10:05:47.671 | DEBUG    | Success message is presented
+
+10:05:47.671 | DEBUG    | Success message is correct
+
+10:05:47.678 | DEBUG    | Home button is presented
+
+10:05:49.451 | DEBUG    | Home button is clicked

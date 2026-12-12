@@ -1,0 +1,11 @@
+10:06:19.931 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+10:06:19.988 | DEBUG    | Review name field filled in with "Robert Bell"
+
+10:06:20.046 | DEBUG    | Review email field filled in with "ce84ecd2_steven55@example.net"
+
+10:06:20.110 | DEBUG    | Review message field filled in with "Continue policy before dinner weight soon."
+
+10:06:20.162 | DEBUG    | Submit review button clicked
+
+10:06:20.189 | DEBUG    | Success review message is displayed

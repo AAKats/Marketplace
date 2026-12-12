@@ -1,0 +1,169 @@
+10:04:30.108 | DEBUG    | Product Blue Top added, quantity 1
+
+10:04:30.992 | DEBUG    | Product Blue Top added, quantity 2
+
+10:04:31.892 | DEBUG    | Product Men Tshirt added, quantity 1
+
+10:04:33.148 | DEBUG    | Product Men Tshirt added, quantity 2
+
+10:04:33.427 | DEBUG    | Proceed to checkout button clicked
+
+10:04:33.625 | DEBUG    | Register via modal button clicked
+
+10:04:33.636 | DEBUG    | New user Signup title is presented
+
+10:04:33.646 | DEBUG    | New user Signup title text is correct
+
+10:04:33.652 | DEBUG    | Signup email field is presented
+
+10:04:33.659 | DEBUG    | Signup name field is presented
+
+10:04:33.710 | DEBUG    | Email signup field filled
+
+10:04:33.744 | DEBUG    | Name signup field filled
+
+10:04:33.788 | DEBUG    | Signup button is clicked
+
+10:04:34.234 | DEBUG    | Account information title is presented
+
+10:04:34.244 | DEBUG    | Account information title text is correct
+
+10:04:34.273 | DEBUG    | Mr radiobutton is presented
+
+10:04:34.279 | DEBUG    | Mrs radiobutton is presented
+
+10:04:34.532 | DEBUG    | Selected MRS title
+
+10:04:34.540 | DEBUG    | Password field is presented
+
+10:04:34.601 | DEBUG    | Password is filled in
+
+10:04:34.610 | DEBUG    | Day of birth list is presented
+
+10:04:34.660 | DEBUG    | Day of birth selected
+
+10:04:34.667 | DEBUG    | Month of birth list is presented
+
+10:04:34.709 | DEBUG    | Month of birth selected
+
+10:04:34.716 | DEBUG    | Year of birth list is presented
+
+10:04:34.758 | DEBUG    | Year of birth selected
+
+10:04:34.801 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+10:04:34.801 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+10:04:34.883 | DEBUG    | First name field is presented
+
+10:04:34.916 | DEBUG    | First name is filled in
+
+10:04:34.924 | DEBUG    | Last name field is presented
+
+10:04:34.961 | DEBUG    | Last name is filled in
+
+10:04:34.968 | DEBUG    | Company field is presented
+
+10:04:35.017 | DEBUG    | Company is filled in
+
+10:04:35.024 | DEBUG    | Address 1 field is presented
+
+10:04:35.069 | DEBUG    | Address 1 is filled in
+
+10:04:35.076 | DEBUG    | Address 2 field is presented
+
+10:04:35.113 | DEBUG    | Address 2 is filled in
+
+10:04:35.146 | DEBUG    | State field is presented
+
+10:04:35.182 | DEBUG    | State is filled in
+
+10:04:35.191 | DEBUG    | City field is presented
+
+10:04:35.231 | DEBUG    | City is filled in
+
+10:04:35.238 | DEBUG    | Zipcode field is presented
+
+10:04:35.275 | DEBUG    | Zipcode is filled in
+
+10:04:35.282 | DEBUG    | Mobile number field is presented
+
+10:04:35.328 | DEBUG    | Mobile number is filled in
+
+10:04:37.643 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+10:04:37.671 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+10:04:37.671 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+10:04:37.677 | DEBUG    | Continue button is presented
+
+10:04:39.577 | DEBUG    | Username is correct Logged in as James
+
+10:04:41.798 | DEBUG    | Proceed to checkout button clicked
+
+10:04:41.817 | DEBUG    | Name is correct in the delivery information: Mrs. James Reed
+
+10:04:41.833 | DEBUG    | Company name is correct in the delivery information: Williams, Booker and Willis
+
+10:04:41.848 | DEBUG    | Address 1 is correct in the delivery information: 37957 Phillips Port
+
+10:04:41.863 | DEBUG    | Address 2 is correct in the delivery information: Apt. 131
+
+10:04:41.878 | DEBUG    | City is correct in the delivery information: South Anthony New York 70304
+
+10:04:41.893 | DEBUG    | Country is correct in the delivery information: India
+
+10:04:41.909 | DEBUG    | Phone is correct in the delivery information: 772-577-3599x325
+
+10:04:41.924 | DEBUG    | Name is correct in the billing information: Mrs. James Reed
+
+10:04:41.939 | DEBUG    | Company name is correct in the billing information: Williams, Booker and Willis
+
+10:04:41.954 | DEBUG    | Address 1 is correct in the billing information: 37957 Phillips Port
+
+10:04:41.969 | DEBUG    | Address 2 is correct in the billing information: Apt. 131
+
+10:04:41.984 | DEBUG    | City is correct in the billing information: South Anthony New York 70304
+
+10:04:41.999 | DEBUG    | Country is correct in the billing information: India
+
+10:04:42.014 | DEBUG    | Phone is correct in the billing information: 772-577-3599x325
+
+10:04:42.026 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+10:04:42.047 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+10:04:42.058 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+10:04:42.071 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+10:04:42.071 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+10:04:42.095 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+10:04:42.108 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+10:04:42.131 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+10:04:42.145 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+10:04:42.198 | DEBUG    | Comment filled in with: Into poor thousand begin.
+
+10:04:42.734 | DEBUG    | Place order button clicked
+
+10:04:42.783 | DEBUG    | Name on card filled in with: ****
+
+10:04:42.831 | DEBUG    | Card number filled in with: ****0486
+
+10:04:44.879 | DEBUG    | Pay and confirm button clicked
+
+10:04:44.918 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+10:04:45.106 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+10:04:45.106 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+10:04:45.106 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+10:04:45.463 | DEBUG    | Continue button clicked

@@ -1,0 +1,165 @@
+10:07:06.944 | DEBUG    | New user Signup title is presented
+
+10:07:06.957 | DEBUG    | New user Signup title text is correct
+
+10:07:06.963 | DEBUG    | Signup email field is presented
+
+10:07:06.970 | DEBUG    | Signup name field is presented
+
+10:07:07.021 | DEBUG    | Email signup field filled
+
+10:07:07.056 | DEBUG    | Name signup field filled
+
+10:07:07.223 | DEBUG    | Signup button is clicked
+
+10:07:07.240 | DEBUG    | Account information title is presented
+
+10:07:07.250 | DEBUG    | Account information title text is correct
+
+10:07:07.278 | DEBUG    | Mr radiobutton is presented
+
+10:07:07.286 | DEBUG    | Mrs radiobutton is presented
+
+10:07:07.326 | DEBUG    | Selected MRS title
+
+10:07:07.334 | DEBUG    | Password field is presented
+
+10:07:07.374 | DEBUG    | Password is filled in
+
+10:07:07.381 | DEBUG    | Day of birth list is presented
+
+10:07:07.436 | DEBUG    | Day of birth selected
+
+10:07:07.443 | DEBUG    | Month of birth list is presented
+
+10:07:07.486 | DEBUG    | Month of birth selected
+
+10:07:07.493 | DEBUG    | Year of birth list is presented
+
+10:07:07.532 | DEBUG    | Year of birth selected
+
+10:07:07.533 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+10:07:07.574 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+10:07:07.581 | DEBUG    | First name field is presented
+
+10:07:07.618 | DEBUG    | First name is filled in
+
+10:07:07.625 | DEBUG    | Last name field is presented
+
+10:07:07.661 | DEBUG    | Last name is filled in
+
+10:07:07.670 | DEBUG    | Company field is presented
+
+10:07:07.708 | DEBUG    | Company is filled in
+
+10:07:07.715 | DEBUG    | Address 1 field is presented
+
+10:07:07.757 | DEBUG    | Address 1 is filled in
+
+10:07:07.764 | DEBUG    | Address 2 field is presented
+
+10:07:07.802 | DEBUG    | Address 2 is filled in
+
+10:07:07.854 | DEBUG    | State field is presented
+
+10:07:07.891 | DEBUG    | State is filled in
+
+10:07:07.898 | DEBUG    | City field is presented
+
+10:07:07.936 | DEBUG    | City is filled in
+
+10:07:07.943 | DEBUG    | Zipcode field is presented
+
+10:07:07.978 | DEBUG    | Zipcode is filled in
+
+10:07:07.986 | DEBUG    | Mobile number field is presented
+
+10:07:08.028 | DEBUG    | Mobile number is filled in
+
+10:07:08.637 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+10:07:08.659 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+10:07:08.659 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+10:07:08.666 | DEBUG    | Continue button is presented
+
+10:07:09.018 | DEBUG    | Username is correct Logged in as David
+
+10:07:10.528 | DEBUG    | Product Blue Top added, quantity 1
+
+10:07:11.414 | DEBUG    | Product Blue Top added, quantity 2
+
+10:07:12.296 | DEBUG    | Product Men Tshirt added, quantity 1
+
+10:07:13.442 | DEBUG    | Product Men Tshirt added, quantity 2
+
+10:07:13.875 | DEBUG    | Proceed to checkout button clicked
+
+10:07:13.892 | DEBUG    | Name is correct in the delivery information: Mrs. David Huerta
+
+10:07:13.908 | DEBUG    | Company name is correct in the delivery information: Hawkins PLC
+
+10:07:13.923 | DEBUG    | Address 1 is correct in the delivery information: 81104 Kim Extensions
+
+10:07:13.938 | DEBUG    | Address 2 is correct in the delivery information: Apt. 987
+
+10:07:13.953 | DEBUG    | City is correct in the delivery information: Danastad New Mexico 82895
+
+10:07:13.968 | DEBUG    | Country is correct in the delivery information: United States
+
+10:07:13.983 | DEBUG    | Phone is correct in the delivery information: 001-829-554-9356x9551
+
+10:07:14.000 | DEBUG    | Name is correct in the billing information: Mrs. David Huerta
+
+10:07:14.014 | DEBUG    | Company name is correct in the billing information: Hawkins PLC
+
+10:07:14.029 | DEBUG    | Address 1 is correct in the billing information: 81104 Kim Extensions
+
+10:07:14.044 | DEBUG    | Address 2 is correct in the billing information: Apt. 987
+
+10:07:14.059 | DEBUG    | City is correct in the billing information: Danastad New Mexico 82895
+
+10:07:14.074 | DEBUG    | Country is correct in the billing information: United States
+
+10:07:14.089 | DEBUG    | Phone is correct in the billing information: 001-829-554-9356x9551
+
+10:07:14.101 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+10:07:14.124 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+10:07:14.133 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+10:07:14.147 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+10:07:14.147 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+10:07:14.172 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+10:07:14.185 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+10:07:14.209 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+10:07:14.223 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+10:07:14.296 | DEBUG    | Comment filled in with: Security rise media here design ten. Audience report single might hit admit.
+
+10:07:14.463 | DEBUG    | Place order button clicked
+
+10:07:14.511 | DEBUG    | Name on card filled in with: ****
+
+10:07:14.562 | DEBUG    | Card number filled in with: ****8128
+
+10:07:15.957 | DEBUG    | Pay and confirm button clicked
+
+10:07:15.998 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+10:07:16.205 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+10:07:16.205 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+10:07:16.205 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+10:07:16.599 | DEBUG    | Continue button clicked

@@ -1,0 +1,49 @@
+10:04:59.121 | DEBUG    | Search field is presented
+
+10:04:59.174 | DEBUG    | Search field is filled in with: "Printed Off Shoulder Top - White"
+
+10:04:59.182 | DEBUG    | Search button is presented
+
+10:04:59.862 | DEBUG    | Search button is clicked
+
+10:04:59.880 | DEBUG    | Title is presented
+
+10:04:59.880 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+10:04:59.885 | DEBUG    | 1 products found
+
+10:04:59.890 | DEBUG    | "Printed Off Shoulder Top - White" product found, and contains "Printed Off Shoulder Top - White"
+
+10:05:00.959 | DEBUG    | Product Printed Off Shoulder Top - White added, quantity 1
+
+10:05:01.204 | DEBUG    | Product: Printed Off Shoulder Top - White found in cart: Printed Off Shoulder Top - White
+
+10:05:01.225 | DEBUG    | Product Printed Off Shoulder Top - White price in cart: 315 matches added price: 315
+
+10:05:01.250 | DEBUG    | Product Printed Off Shoulder Top - White quantity in cart: 1 matches added quantity: 1
+
+10:05:01.274 | DEBUG    | Product Printed Off Shoulder Top - White total in cart: 315 matches expected total: 315
+
+10:05:01.443 | DEBUG    | Login email field is presented
+
+10:05:01.451 | DEBUG    | Password field is presented
+
+10:05:01.494 | DEBUG    | Email filled in
+
+10:05:01.531 | DEBUG    | Password filled in
+
+10:05:01.539 | DEBUG    | Login button is presented
+
+10:05:01.578 | DEBUG    | Login button is clicked
+
+10:05:04.083 | DEBUG    | Product: Printed Off Shoulder Top - White found in cart: Printed Off Shoulder Top - White
+
+10:05:04.100 | DEBUG    | Product Printed Off Shoulder Top - White price in cart: 315 matches added price: 315
+
+10:05:04.122 | DEBUG    | Product Printed Off Shoulder Top - White quantity in cart: 1 matches added quantity: 1
+
+10:05:04.145 | DEBUG    | Product Printed Off Shoulder Top - White total in cart: 315 matches expected total: 315
+
+10:05:08.776 | DEBUG    | All products deleted
+
+10:05:08.786 | DEBUG    | Empty cart text correct: Cart is empty!

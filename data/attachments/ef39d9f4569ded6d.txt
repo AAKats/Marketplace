@@ -1,0 +1,75 @@
+10:07:17.457 | DEBUG    | New user details:
+
+10:07:17.457 | DEBUG    |   name: Sean
+
+10:07:17.457 | DEBUG    |   email: e51322b1_lindsaymedina@example.org
+
+10:07:17.457 | DEBUG    |   title: Mr
+
+10:07:17.457 | DEBUG    |   birth_day: 13
+
+10:07:17.457 | DEBUG    |   birth_month: 12
+
+10:07:17.457 | DEBUG    |   birth_year: 1969
+
+10:07:17.457 | DEBUG    |   firstname: Sean
+
+10:07:17.457 | DEBUG    |   lastname: Davis
+
+10:07:17.457 | DEBUG    |   company: Bailey, Carr and Miller
+
+10:07:17.457 | DEBUG    |   address1: 862 Karen Turnpike
+
+10:07:17.457 | DEBUG    |   address2: Suite 471
+
+10:07:17.457 | DEBUG    |   country: India
+
+10:07:17.457 | DEBUG    |   state: New Hampshire
+
+10:07:17.457 | DEBUG    |   city: Davidstad
+
+10:07:17.457 | DEBUG    |   zipcode: 91407
+
+10:07:17.538 | DEBUG    | Status code correct: 200
+
+10:07:17.538 | DEBUG    | ResponseCode correct: 201
+
+10:07:17.538 | DEBUG    | Response message correct: "User created!"
+
+10:07:17.539 | DEBUG    | Updated user details:
+
+10:07:17.539 | DEBUG    |   name: Sean
+
+10:07:17.539 | DEBUG    |   email: e51322b1_lindsaymedina@example.org
+
+10:07:17.539 | DEBUG    |   title: Mr
+
+10:07:17.539 | DEBUG    |   birth_day: 13
+
+10:07:17.539 | DEBUG    |   birth_month: 12
+
+10:07:17.539 | DEBUG    |   birth_year: 1969
+
+10:07:17.539 | DEBUG    |   firstname: Sean
+
+10:07:17.539 | DEBUG    |   lastname: Davis
+
+10:07:17.539 | DEBUG    |   company: Bailey, Carr and Miller
+
+10:07:17.539 | DEBUG    |   address1: 862 Karen Turnpike
+
+10:07:17.539 | DEBUG    |   address2: Suite 471
+
+10:07:17.539 | DEBUG    |   country: India
+
+10:07:17.539 | DEBUG    |   state: New Hampshire
+
+10:07:17.539 | DEBUG    |   city: Davidstad
+
+10:07:17.541 | DEBUG    |   zipcode: 91407
+
+10:07:17.634 | DEBUG    | Status code correct: 200
+
+10:07:17.634 | DEBUG    | ResponseCode correct: 200
+
+10:07:17.634 | DEBUG    | Response message correct: "User updated!"

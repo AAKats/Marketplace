@@ -1,0 +1,163 @@
+10:05:10.051 | DEBUG    | New user Signup title is presented
+
+10:05:10.064 | DEBUG    | New user Signup title text is correct
+
+10:05:10.070 | DEBUG    | Signup email field is presented
+
+10:05:10.077 | DEBUG    | Signup name field is presented
+
+10:05:10.128 | DEBUG    | Email signup field filled
+
+10:05:10.163 | DEBUG    | Name signup field filled
+
+10:05:10.356 | DEBUG    | Signup button is clicked
+
+10:05:10.380 | DEBUG    | Account information title is presented
+
+10:05:10.390 | DEBUG    | Account information title text is correct
+
+10:05:10.420 | DEBUG    | Mr radiobutton is presented
+
+10:05:10.426 | DEBUG    | Mrs radiobutton is presented
+
+10:05:10.468 | DEBUG    | Selected MRS title
+
+10:05:10.476 | DEBUG    | Password field is presented
+
+10:05:10.517 | DEBUG    | Password is filled in
+
+10:05:10.526 | DEBUG    | Day of birth list is presented
+
+10:05:10.576 | DEBUG    | Day of birth selected
+
+10:05:10.584 | DEBUG    | Month of birth list is presented
+
+10:05:10.627 | DEBUG    | Month of birth selected
+
+10:05:10.634 | DEBUG    | Year of birth list is presented
+
+10:05:10.677 | DEBUG    | Year of birth selected
+
+10:05:10.677 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+10:05:10.677 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+10:05:10.684 | DEBUG    | First name field is presented
+
+10:05:10.718 | DEBUG    | First name is filled in
+
+10:05:10.727 | DEBUG    | Last name field is presented
+
+10:05:10.764 | DEBUG    | Last name is filled in
+
+10:05:10.772 | DEBUG    | Company field is presented
+
+10:05:10.811 | DEBUG    | Company is filled in
+
+10:05:10.818 | DEBUG    | Address 1 field is presented
+
+10:05:10.862 | DEBUG    | Address 1 is filled in
+
+10:05:10.870 | DEBUG    | Address 2 field is presented
+
+10:05:10.906 | DEBUG    | Address 2 is filled in
+
+10:05:10.955 | DEBUG    | State field is presented
+
+10:05:10.995 | DEBUG    | State is filled in
+
+10:05:11.001 | DEBUG    | City field is presented
+
+10:05:11.041 | DEBUG    | City is filled in
+
+10:05:11.048 | DEBUG    | Zipcode field is presented
+
+10:05:11.082 | DEBUG    | Zipcode is filled in
+
+10:05:11.090 | DEBUG    | Mobile number field is presented
+
+10:05:11.132 | DEBUG    | Mobile number is filled in
+
+10:05:12.100 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+10:05:12.122 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+10:05:12.122 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+10:05:12.128 | DEBUG    | Continue button is presented
+
+10:05:12.807 | DEBUG    | Username is correct Logged in as Jamie
+
+10:05:13.735 | DEBUG    | Product Blue Top added, quantity 1
+
+10:05:14.623 | DEBUG    | Product Blue Top added, quantity 2
+
+10:05:15.523 | DEBUG    | Product Men Tshirt added, quantity 1
+
+10:05:16.406 | DEBUG    | Product Men Tshirt added, quantity 2
+
+10:05:17.307 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+10:05:18.434 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+10:05:19.155 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+10:05:19.155 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+10:05:19.155 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+10:05:19.176 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+10:05:19.185 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+10:05:19.195 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+10:05:19.221 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+10:05:19.238 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+10:05:19.252 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+10:05:19.279 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+10:05:19.294 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+10:05:19.309 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+10:05:19.539 | DEBUG    | Proceed to checkout button clicked
+
+10:05:19.557 | DEBUG    | Name is correct in the delivery information: Mrs. Jamie Obrien
+
+10:05:19.574 | DEBUG    | Company name is correct in the delivery information: Heath-Chandler
+
+10:05:19.590 | DEBUG    | Address 1 is correct in the delivery information: 9233 Hamilton Parkways
+
+10:05:19.606 | DEBUG    | Address 2 is correct in the delivery information: Suite 685
+
+10:05:19.621 | DEBUG    | City is correct in the delivery information: South Charles South Carolina 70046
+
+10:05:19.636 | DEBUG    | Country is correct in the delivery information: Israel
+
+10:05:19.651 | DEBUG    | Phone is correct in the delivery information: 639.397.7379x594
+
+10:05:19.666 | DEBUG    | Name is correct in the billing information: Mrs. Jamie Obrien
+
+10:05:19.680 | DEBUG    | Company name is correct in the billing information: Heath-Chandler
+
+10:05:19.695 | DEBUG    | Address 1 is correct in the billing information: 9233 Hamilton Parkways
+
+10:05:19.711 | DEBUG    | Address 2 is correct in the billing information: Suite 685
+
+10:05:19.726 | DEBUG    | City is correct in the billing information: South Charles South Carolina 70046
+
+10:05:19.741 | DEBUG    | Country is correct in the billing information: Israel
+
+10:05:19.756 | DEBUG    | Phone is correct in the billing information: 639.397.7379x594
+
+10:05:20.142 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+10:05:20.143 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+10:05:20.143 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+10:05:21.076 | DEBUG    | Continue button clicked

@@ -1,9 +1,0 @@
-09:47:06.527 | DEBUG    | (6)
-polo brand selected
-
-09:47:06.547 | DEBUG    | Category title is correct: "BRAND - POLO PRODUCTS"
-
-09:47:08.171 | DEBUG    | (5)
-h&m brand selected
-
-09:47:08.187 | DEBUG    | Category title is correct: "BRAND - H&M PRODUCTS"

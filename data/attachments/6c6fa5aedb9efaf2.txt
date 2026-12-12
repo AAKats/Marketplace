@@ -1,0 +1,17 @@
+10:05:51.181 | DEBUG    | Login title is presented
+
+10:05:51.194 | DEBUG    | Login title text is correct
+
+10:05:51.201 | DEBUG    | Login email field is presented
+
+10:05:51.207 | DEBUG    | Password field is presented
+
+10:05:51.257 | DEBUG    | Email filled in
+
+10:05:51.293 | DEBUG    | Password filled in
+
+10:05:51.300 | DEBUG    | Login button is presented
+
+10:05:51.340 | DEBUG    | Login button is clicked
+
+10:05:52.293 | DEBUG    | Username is correct Logged in as Claudia

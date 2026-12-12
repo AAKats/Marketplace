@@ -1,0 +1,13 @@
+10:04:26.179 | DEBUG    | Product "Lace Top For Women" (ID: 42) opened
+
+10:04:26.258 | DEBUG    | Quantity = 9 selected
+
+10:04:26.307 | DEBUG    | Product was added to cart
+
+10:04:27.187 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+10:04:27.200 | DEBUG    | Product: Lace Top For Women found in cart: Lace Top For Women
+
+10:04:27.221 | DEBUG    | Product Lace Top For Women price in cart: 1400 matches added price: 1400
+
+10:04:27.248 | DEBUG    | Product Lace Top For Women quantity in cart: 9 matches added quantity: 9

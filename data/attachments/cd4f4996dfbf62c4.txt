@@ -1,0 +1,67 @@
+10:06:12.099 | DEBUG    | Email filled in
+
+10:06:12.139 | DEBUG    | Password filled in
+
+10:06:12.146 | DEBUG    | Login button is presented
+
+10:06:13.311 | DEBUG    | Login button is clicked
+
+10:06:13.335 | DEBUG    | Username is correct Logged in as Claudia
+
+10:06:14.267 | DEBUG    | Product Blue Top added, quantity 1
+
+10:06:15.154 | DEBUG    | Product Blue Top added, quantity 2
+
+10:06:16.182 | DEBUG    | Product Blue Top added, quantity 3
+
+10:06:16.586 | DEBUG    | Proceed to checkout button clicked
+
+10:06:16.602 | DEBUG    | Name is correct in the delivery information: Mr. Claudia Lutz
+
+10:06:16.616 | DEBUG    | Company name is correct in the delivery information: Bryan LLC
+
+10:06:16.631 | DEBUG    | Address 1 is correct in the delivery information: 281 Scott Villages
+
+10:06:16.646 | DEBUG    | Address 2 is correct in the delivery information: Apt. 623
+
+10:06:16.661 | DEBUG    | City is correct in the delivery information: Davidhaven Mississippi 37071
+
+10:06:16.676 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+10:06:16.691 | DEBUG    | Phone is correct in the delivery information: (632)532-7283
+
+10:06:16.705 | DEBUG    | Name is correct in the billing information: Mr. Claudia Lutz
+
+10:06:16.720 | DEBUG    | Company name is correct in the billing information: Bryan LLC
+
+10:06:16.735 | DEBUG    | Address 1 is correct in the billing information: 281 Scott Villages
+
+10:06:16.750 | DEBUG    | Address 2 is correct in the billing information: Apt. 623
+
+10:06:16.765 | DEBUG    | City is correct in the billing information: Davidhaven Mississippi 37071
+
+10:06:16.780 | DEBUG    | Country is correct in the billing information: New Zealand
+
+10:06:16.794 | DEBUG    | Phone is correct in the billing information: (632)532-7283
+
+10:06:16.806 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+10:06:16.826 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+10:06:16.836 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+10:06:16.859 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+10:06:16.882 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+10:06:16.942 | DEBUG    | Comment filled in with: Best statement realize old. Worry which skin.
+
+10:06:17.111 | DEBUG    | Place order button clicked
+
+10:06:17.159 | DEBUG    | Name on card filled in with: ****
+
+10:06:17.206 | DEBUG    | Card number filled in with: ****4108
+
+10:06:18.637 | DEBUG    | Pay and confirm button clicked
+
+10:06:18.673 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
