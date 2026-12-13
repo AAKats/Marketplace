@@ -1,0 +1,49 @@
+07:56:38.158 | DEBUG    | Search field is presented
+
+07:56:38.204 | DEBUG    | Search field is filled in with: "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi"
+
+07:56:38.209 | DEBUG    | Search button is presented
+
+07:56:39.083 | DEBUG    | Search button is clicked
+
+07:56:39.095 | DEBUG    | Title is presented
+
+07:56:39.095 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+07:56:39.099 | DEBUG    | 1 products found
+
+07:56:39.104 | DEBUG    | "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi" product found, and contains "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi"
+
+07:56:40.771 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi added, quantity 1
+
+07:56:41.288 | DEBUG    | Product: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi found in cart: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi
+
+07:56:41.302 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi price in cart: 1100 matches added price: 1100
+
+07:56:41.318 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi quantity in cart: 1 matches added quantity: 1
+
+07:56:41.333 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi total in cart: 1100 matches expected total: 1100
+
+07:56:41.507 | DEBUG    | Login email field is presented
+
+07:56:41.511 | DEBUG    | Password field is presented
+
+07:56:41.541 | DEBUG    | Email filled in
+
+07:56:41.568 | DEBUG    | Password filled in
+
+07:56:41.573 | DEBUG    | Login button is presented
+
+07:56:43.285 | DEBUG    | Login button is clicked
+
+07:56:43.554 | DEBUG    | Product: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi found in cart: Sleeveless Unicorn Print Fit & Flare Net Dress - Multi
+
+07:56:43.569 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi price in cart: 1100 matches added price: 1100
+
+07:56:43.583 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi quantity in cart: 1 matches added quantity: 1
+
+07:56:43.598 | DEBUG    | Product Sleeveless Unicorn Print Fit & Flare Net Dress - Multi total in cart: 1100 matches expected total: 1100
+
+07:56:48.195 | DEBUG    | All products deleted
+
+07:56:48.201 | DEBUG    | Empty cart text correct: Cart is empty!

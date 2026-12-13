@@ -1,0 +1,67 @@
+07:57:40.740 | DEBUG    | Email filled in
+
+07:57:40.767 | DEBUG    | Password filled in
+
+07:57:40.772 | DEBUG    | Login button is presented
+
+07:57:40.802 | DEBUG    | Login button is clicked
+
+07:57:42.006 | DEBUG    | Username is correct Logged in as Sean
+
+07:57:42.889 | DEBUG    | Product Blue Top added, quantity 1
+
+07:57:43.724 | DEBUG    | Product Blue Top added, quantity 2
+
+07:57:44.798 | DEBUG    | Product Blue Top added, quantity 3
+
+07:57:45.328 | DEBUG    | Proceed to checkout button clicked
+
+07:57:45.341 | DEBUG    | Name is correct in the delivery information: Mr. Sean Smith
+
+07:57:45.352 | DEBUG    | Company name is correct in the delivery information: Moore, Booth and Robinson
+
+07:57:45.362 | DEBUG    | Address 1 is correct in the delivery information: 385 Shawn Ferry
+
+07:57:45.372 | DEBUG    | Address 2 is correct in the delivery information: Apt. 310
+
+07:57:45.382 | DEBUG    | City is correct in the delivery information: Lake Gregoryshire Indiana 81630
+
+07:57:45.394 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+07:57:45.404 | DEBUG    | Phone is correct in the delivery information: +1-711-865-6321x045
+
+07:57:45.414 | DEBUG    | Name is correct in the billing information: Mr. Sean Smith
+
+07:57:45.424 | DEBUG    | Company name is correct in the billing information: Moore, Booth and Robinson
+
+07:57:45.434 | DEBUG    | Address 1 is correct in the billing information: 385 Shawn Ferry
+
+07:57:45.443 | DEBUG    | Address 2 is correct in the billing information: Apt. 310
+
+07:57:45.452 | DEBUG    | City is correct in the billing information: Lake Gregoryshire Indiana 81630
+
+07:57:45.462 | DEBUG    | Country is correct in the billing information: New Zealand
+
+07:57:45.471 | DEBUG    | Phone is correct in the billing information: +1-711-865-6321x045
+
+07:57:45.478 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+07:57:45.491 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+07:57:45.497 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+07:57:45.512 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+07:57:45.527 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+07:57:45.575 | DEBUG    | Comment filled in with: Everything may hundred for. Time benefit situation do.
+
+07:57:45.752 | DEBUG    | Place order button clicked
+
+07:57:45.790 | DEBUG    | Name on card filled in with: ****
+
+07:57:45.824 | DEBUG    | Card number filled in with: ****4276
+
+07:57:47.412 | DEBUG    | Pay and confirm button clicked
+
+07:57:47.436 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

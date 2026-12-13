@@ -1,0 +1,166 @@
+07:58:15.333 | DEBUG    | New user Signup title is presented
+
+07:58:15.342 | DEBUG    | New user Signup title text is correct
+
+07:58:15.347 | DEBUG    | Signup email field is presented
+
+07:58:15.351 | DEBUG    | Signup name field is presented
+
+07:58:15.388 | DEBUG    | Email signup field filled
+
+07:58:15.414 | DEBUG    | Name signup field filled
+
+07:58:15.578 | DEBUG    | Signup button is clicked
+
+07:58:15.596 | DEBUG    | Account information title is presented
+
+07:58:15.603 | DEBUG    | Account information title text is correct
+
+07:58:15.624 | DEBUG    | Mr radiobutton is presented
+
+07:58:15.629 | DEBUG    | Mrs radiobutton is presented
+
+07:58:15.660 | DEBUG    | Selected MRS title
+
+07:58:15.665 | DEBUG    | Password field is presented
+
+07:58:15.698 | DEBUG    | Password is filled in
+
+07:58:15.704 | DEBUG    | Day of birth list is presented
+
+07:58:15.742 | DEBUG    | Day of birth selected
+
+07:58:15.749 | DEBUG    | Month of birth list is presented
+
+07:58:15.780 | DEBUG    | Month of birth selected
+
+07:58:15.785 | DEBUG    | Year of birth list is presented
+
+07:58:15.818 | DEBUG    | Year of birth selected
+
+07:58:15.852 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+07:58:15.852 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+07:58:15.857 | DEBUG    | First name field is presented
+
+07:58:15.883 | DEBUG    | First name is filled in
+
+07:58:15.889 | DEBUG    | Last name field is presented
+
+07:58:15.917 | DEBUG    | Last name is filled in
+
+07:58:15.923 | DEBUG    | Company field is presented
+
+07:58:15.951 | DEBUG    | Company is filled in
+
+07:58:15.957 | DEBUG    | Address 1 field is presented
+
+07:58:15.987 | DEBUG    | Address 1 is filled in
+
+07:58:15.995 | DEBUG    | Address 2 field is presented
+
+07:58:16.022 | DEBUG    | Address 2 is filled in
+
+07:58:16.063 | DEBUG    | State field is presented
+
+07:58:16.089 | DEBUG    | State is filled in
+
+07:58:16.097 | DEBUG    | City field is presented
+
+07:58:16.122 | DEBUG    | City is filled in
+
+07:58:16.130 | DEBUG    | Zipcode field is presented
+
+07:58:16.155 | DEBUG    | Zipcode is filled in
+
+07:58:16.162 | DEBUG    | Mobile number field is presented
+
+07:58:16.192 | DEBUG    | Mobile number is filled in
+
+07:58:16.911 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+07:58:16.927 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+07:58:16.927 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+07:58:16.931 | DEBUG    | Continue button is presented
+
+07:58:17.616 | DEBUG    | Username is correct Logged in as Donald
+
+07:58:19.005 | DEBUG    | Product Blue Top added, quantity 1
+
+07:58:19.866 | DEBUG    | Product Blue Top added, quantity 2
+
+07:58:20.731 | DEBUG    | Product Men Tshirt added, quantity 1
+
+07:58:21.897 | DEBUG    | Product Men Tshirt added, quantity 2
+
+07:58:22.445 | DEBUG    | Proceed to checkout button clicked
+
+07:58:22.458 | DEBUG    | Name is correct in the delivery information: Mrs. Donald Alvarado
+
+07:58:22.470 | DEBUG    | Company name is correct in the delivery information: Kirk PLC
+
+07:58:22.482 | DEBUG    | Address 1 is correct in the delivery information: 52490 Kelly Camp
+
+07:58:22.494 | DEBUG    | Address 2 is correct in the delivery information: Suite 813
+
+07:58:22.506 | DEBUG    | City is correct in the delivery information: Hillfort Florida 01014
+
+07:58:22.518 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+07:58:22.529 | DEBUG    | Phone is correct in the delivery information: 001-214-994-8708x49486
+
+07:58:22.540 | DEBUG    | Name is correct in the billing information: Mrs. Donald Alvarado
+
+07:58:22.552 | DEBUG    | Company name is correct in the billing information: Kirk PLC
+
+07:58:22.564 | DEBUG    | Address 1 is correct in the billing information: 52490 Kelly Camp
+
+07:58:22.574 | DEBUG    | Address 2 is correct in the billing information: Suite 813
+
+07:58:22.585 | DEBUG    | City is correct in the billing information: Hillfort Florida 01014
+
+07:58:22.597 | DEBUG    | Country is correct in the billing information: New Zealand
+
+07:58:22.612 | DEBUG    | Phone is correct in the billing information: 001-214-994-8708x49486
+
+07:58:22.621 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+07:58:22.637 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+07:58:22.645 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+07:58:22.655 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+07:58:22.655 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+07:58:22.672 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+07:58:22.682 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+07:58:22.700 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+07:58:22.710 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+07:58:22.770 | DEBUG    | Comment filled in with: Raise child able west movie research. Reflect mention act song.
+Million film concern step.
+
+07:58:22.941 | DEBUG    | Place order button clicked
+
+07:58:22.984 | DEBUG    | Name on card filled in with: ****
+
+07:58:23.017 | DEBUG    | Card number filled in with: ****2647
+
+07:58:24.429 | DEBUG    | Pay and confirm button clicked
+
+07:58:24.462 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+07:58:24.657 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+07:58:24.657 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+07:58:24.657 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+07:58:25.164 | DEBUG    | Continue button clicked

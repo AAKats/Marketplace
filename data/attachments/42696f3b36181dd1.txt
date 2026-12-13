@@ -1,0 +1,13 @@
+07:56:09.593 | DEBUG    | Product "Grunt Blue Slim Fit Jeans" (ID: 37) opened
+
+07:56:09.649 | DEBUG    | Quantity = 9 selected
+
+07:56:09.683 | DEBUG    | Product was added to cart
+
+07:56:10.470 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+07:56:10.480 | DEBUG    | Product: Grunt Blue Slim Fit Jeans found in cart: Grunt Blue Slim Fit Jeans
+
+07:56:10.494 | DEBUG    | Product Grunt Blue Slim Fit Jeans price in cart: 1400 matches added price: 1400
+
+07:56:10.510 | DEBUG    | Product Grunt Blue Slim Fit Jeans quantity in cart: 9 matches added quantity: 9

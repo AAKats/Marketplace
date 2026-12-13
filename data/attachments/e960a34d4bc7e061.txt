@@ -1,0 +1,75 @@
+07:58:26.032 | DEBUG    | New user details:
+
+07:58:26.032 | DEBUG    |   name: Ryan
+
+07:58:26.032 | DEBUG    |   email: 8350e05a_kelleymelinda@example.com
+
+07:58:26.032 | DEBUG    |   title: Mr
+
+07:58:26.032 | DEBUG    |   birth_day: 24
+
+07:58:26.032 | DEBUG    |   birth_month: 6
+
+07:58:26.032 | DEBUG    |   birth_year: 1998
+
+07:58:26.032 | DEBUG    |   firstname: Ryan
+
+07:58:26.032 | DEBUG    |   lastname: Frost
+
+07:58:26.032 | DEBUG    |   company: King, Lucas and Bennett
+
+07:58:26.032 | DEBUG    |   address1: 19558 Jonathan Mission
+
+07:58:26.032 | DEBUG    |   address2: Suite 029
+
+07:58:26.032 | DEBUG    |   country: India
+
+07:58:26.032 | DEBUG    |   state: Alaska
+
+07:58:26.032 | DEBUG    |   city: Williamsshire
+
+07:58:26.032 | DEBUG    |   zipcode: 97154
+
+07:58:26.172 | DEBUG    | Status code correct: 200
+
+07:58:26.172 | DEBUG    | ResponseCode correct: 201
+
+07:58:26.172 | DEBUG    | Response message correct: "User created!"
+
+07:58:26.172 | DEBUG    | Updated user details:
+
+07:58:26.172 | DEBUG    |   name: Ryan
+
+07:58:26.172 | DEBUG    |   email: 8350e05a_kelleymelinda@example.com
+
+07:58:26.172 | DEBUG    |   title: Mr
+
+07:58:26.172 | DEBUG    |   birth_day: 24
+
+07:58:26.172 | DEBUG    |   birth_month: 6
+
+07:58:26.172 | DEBUG    |   birth_year: 1998
+
+07:58:26.172 | DEBUG    |   firstname: Ryan
+
+07:58:26.172 | DEBUG    |   lastname: Frost
+
+07:58:26.172 | DEBUG    |   company: King, Lucas and Bennett
+
+07:58:26.172 | DEBUG    |   address1: 19558 Jonathan Mission
+
+07:58:26.172 | DEBUG    |   address2: Suite 029
+
+07:58:26.172 | DEBUG    |   country: India
+
+07:58:26.172 | DEBUG    |   state: Alaska
+
+07:58:26.172 | DEBUG    |   city: Williamsshire
+
+07:58:26.174 | DEBUG    |   zipcode: 97154
+
+07:58:26.275 | DEBUG    | Status code correct: 200
+
+07:58:26.275 | DEBUG    | ResponseCode correct: 200
+
+07:58:26.275 | DEBUG    | Response message correct: "User updated!"

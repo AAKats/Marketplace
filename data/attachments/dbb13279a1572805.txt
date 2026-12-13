@@ -1,0 +1,11 @@
+07:57:49.493 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+07:57:49.533 | DEBUG    | Review name field filled in with "Laura Oneill"
+
+07:57:49.573 | DEBUG    | Review email field filled in with "6b9a1d6e_martinpowell@example.com"
+
+07:57:49.630 | DEBUG    | Review message field filled in with "Reality minute current others order. Quickly role difference whom cell best record two."
+
+07:57:49.668 | DEBUG    | Submit review button clicked
+
+07:57:49.689 | DEBUG    | Success review message is displayed

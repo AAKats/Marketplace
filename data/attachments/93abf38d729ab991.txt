@@ -1,0 +1,43 @@
+07:58:25.775 | DEBUG    | New user details:
+
+07:58:25.776 | DEBUG    |   name: Whitney
+
+07:58:25.776 | DEBUG    |   email: f99c681e_wmorris@example.net
+
+07:58:25.776 | DEBUG    |   title: Mrs
+
+07:58:25.776 | DEBUG    |   birth_day: 9
+
+07:58:25.776 | DEBUG    |   birth_month: 1
+
+07:58:25.776 | DEBUG    |   birth_year: 1965
+
+07:58:25.776 | DEBUG    |   firstname: Whitney
+
+07:58:25.776 | DEBUG    |   lastname: Jones
+
+07:58:25.776 | DEBUG    |   company: Norris-Miller
+
+07:58:25.776 | DEBUG    |   address1: 862 Scott Corner Apt. 016
+
+07:58:25.776 | DEBUG    |   address2: Suite 719
+
+07:58:25.776 | DEBUG    |   country: Israel
+
+07:58:25.776 | DEBUG    |   state: Delaware
+
+07:58:25.776 | DEBUG    |   city: Michelleberg
+
+07:58:25.776 | DEBUG    |   zipcode: 20230
+
+07:58:25.888 | DEBUG    | Status code correct: 200
+
+07:58:25.888 | DEBUG    | ResponseCode correct: 201
+
+07:58:25.888 | DEBUG    | Response message correct: "User created!"
+
+07:58:26.025 | DEBUG    | Status code correct: 200
+
+07:58:26.025 | DEBUG    | ResponseCode correct: 200
+
+07:58:26.025 | DEBUG    | Response message correct: "Account deleted!"
