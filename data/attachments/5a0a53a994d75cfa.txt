@@ -1,0 +1,9 @@
+08:39:32.774 | DEBUG    | (6)
+polo brand selected
+
+08:39:32.796 | DEBUG    | Category title is correct: "BRAND - POLO PRODUCTS"
+
+08:39:33.691 | DEBUG    | (5)
+h&m brand selected
+
+08:39:33.713 | DEBUG    | Category title is correct: "BRAND - H&M PRODUCTS"

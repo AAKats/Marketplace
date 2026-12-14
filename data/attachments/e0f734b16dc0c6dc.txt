@@ -1,0 +1,17 @@
+08:37:52.035 | DEBUG    | Login title is presented
+
+08:37:52.047 | DEBUG    | Login title text is correct
+
+08:37:52.053 | DEBUG    | Login email field is presented
+
+08:37:52.061 | DEBUG    | Password field is presented
+
+08:37:52.106 | DEBUG    | Email filled in
+
+08:37:52.142 | DEBUG    | Password filled in
+
+08:37:52.148 | DEBUG    | Login button is presented
+
+08:37:52.185 | DEBUG    | Login button is clicked
+
+08:37:57.201 | DEBUG    | Username is correct Logged in as Scott

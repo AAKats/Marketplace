@@ -1,0 +1,67 @@
+08:38:22.772 | DEBUG    | Email filled in
+
+08:38:22.808 | DEBUG    | Password filled in
+
+08:38:22.815 | DEBUG    | Login button is presented
+
+08:38:22.851 | DEBUG    | Login button is clicked
+
+08:38:28.153 | DEBUG    | Username is correct Logged in as Scott
+
+08:38:29.594 | DEBUG    | Product Blue Top added, quantity 1
+
+08:38:31.479 | DEBUG    | Product Blue Top added, quantity 2
+
+08:38:33.280 | DEBUG    | Product Blue Top added, quantity 3
+
+08:38:34.768 | DEBUG    | Proceed to checkout button clicked
+
+08:38:34.786 | DEBUG    | Name is correct in the delivery information: Mrs. Scott Mccarty
+
+08:38:34.799 | DEBUG    | Company name is correct in the delivery information: Garcia Inc
+
+08:38:34.814 | DEBUG    | Address 1 is correct in the delivery information: 43992 Green Falls
+
+08:38:34.828 | DEBUG    | Address 2 is correct in the delivery information: Suite 113
+
+08:38:34.840 | DEBUG    | City is correct in the delivery information: Johnfurt South Carolina 98587
+
+08:38:34.853 | DEBUG    | Country is correct in the delivery information: India
+
+08:38:34.866 | DEBUG    | Phone is correct in the delivery information: 001-631-316-0948x55028
+
+08:38:34.880 | DEBUG    | Name is correct in the billing information: Mrs. Scott Mccarty
+
+08:38:34.893 | DEBUG    | Company name is correct in the billing information: Garcia Inc
+
+08:38:34.906 | DEBUG    | Address 1 is correct in the billing information: 43992 Green Falls
+
+08:38:34.919 | DEBUG    | Address 2 is correct in the billing information: Suite 113
+
+08:38:34.932 | DEBUG    | City is correct in the billing information: Johnfurt South Carolina 98587
+
+08:38:34.946 | DEBUG    | Country is correct in the billing information: India
+
+08:38:34.958 | DEBUG    | Phone is correct in the billing information: 001-631-316-0948x55028
+
+08:38:34.969 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:38:34.987 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:38:34.995 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+08:38:35.016 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+08:38:35.037 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+08:38:35.115 | DEBUG    | Comment filled in with: Else room feeling with. General cut defense of measure not. Standard player move left card put.
+
+08:38:35.511 | DEBUG    | Place order button clicked
+
+08:38:35.558 | DEBUG    | Name on card filled in with: ****
+
+08:38:35.599 | DEBUG    | Card number filled in with: ****2182
+
+08:38:38.610 | DEBUG    | Pay and confirm button clicked
+
+08:38:38.642 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

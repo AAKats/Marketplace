@@ -1,0 +1,149 @@
+08:40:11.609 | DEBUG    | New user Signup title is presented
+
+08:40:11.622 | DEBUG    | New user Signup title text is correct
+
+08:40:11.628 | DEBUG    | Signup email field is presented
+
+08:40:11.634 | DEBUG    | Signup name field is presented
+
+08:40:11.681 | DEBUG    | Email signup field filled
+
+08:40:11.714 | DEBUG    | Name signup field filled
+
+08:40:12.404 | DEBUG    | Signup button is clicked
+
+08:40:12.419 | DEBUG    | Account information title is presented
+
+08:40:12.428 | DEBUG    | Account information title text is correct
+
+08:40:12.455 | DEBUG    | Mr radiobutton is presented
+
+08:40:12.460 | DEBUG    | Mrs radiobutton is presented
+
+08:40:12.499 | DEBUG    | Selected MRS title
+
+08:40:12.507 | DEBUG    | Password field is presented
+
+08:40:12.546 | DEBUG    | Password is filled in
+
+08:40:12.554 | DEBUG    | Day of birth list is presented
+
+08:40:12.599 | DEBUG    | Day of birth selected
+
+08:40:12.607 | DEBUG    | Month of birth list is presented
+
+08:40:12.646 | DEBUG    | Month of birth selected
+
+08:40:12.652 | DEBUG    | Year of birth list is presented
+
+08:40:12.691 | DEBUG    | Year of birth selected
+
+08:40:12.732 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+08:40:12.773 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+08:40:12.780 | DEBUG    | First name field is presented
+
+08:40:12.811 | DEBUG    | First name is filled in
+
+08:40:12.817 | DEBUG    | Last name field is presented
+
+08:40:12.851 | DEBUG    | Last name is filled in
+
+08:40:12.859 | DEBUG    | Company field is presented
+
+08:40:12.896 | DEBUG    | Company is filled in
+
+08:40:12.904 | DEBUG    | Address 1 field is presented
+
+08:40:12.948 | DEBUG    | Address 1 is filled in
+
+08:40:12.956 | DEBUG    | Address 2 field is presented
+
+08:40:12.991 | DEBUG    | Address 2 is filled in
+
+08:40:13.022 | DEBUG    | State field is presented
+
+08:40:13.055 | DEBUG    | State is filled in
+
+08:40:13.061 | DEBUG    | City field is presented
+
+08:40:13.099 | DEBUG    | City is filled in
+
+08:40:13.107 | DEBUG    | Zipcode field is presented
+
+08:40:13.139 | DEBUG    | Zipcode is filled in
+
+08:40:13.146 | DEBUG    | Mobile number field is presented
+
+08:40:13.180 | DEBUG    | Mobile number is filled in
+
+08:40:16.827 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:40:16.848 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:40:16.848 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:40:16.853 | DEBUG    | Continue button is presented
+
+08:40:18.804 | DEBUG    | Username is correct Logged in as Debbie
+
+08:40:21.918 | DEBUG    | Product Blue Top added, quantity 1
+
+08:40:23.812 | DEBUG    | Product Blue Top added, quantity 2
+
+08:40:24.727 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:40:28.781 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:40:32.992 | DEBUG    | Proceed to checkout button clicked
+
+08:40:33.009 | DEBUG    | Name is correct in the delivery information: Mrs. Debbie Crane
+
+08:40:33.024 | DEBUG    | Company name is correct in the delivery information: Aguirre-Singleton
+
+08:40:33.040 | DEBUG    | Address 1 is correct in the delivery information: 74073 Aaron Branch Suite 138
+
+08:40:33.054 | DEBUG    | Address 2 is correct in the delivery information: Apt. 186
+
+08:40:33.067 | DEBUG    | City is correct in the delivery information: North Davidstad Texas 78381
+
+08:40:33.081 | DEBUG    | Country is correct in the delivery information: India
+
+08:40:33.094 | DEBUG    | Phone is correct in the delivery information: 6366603601
+
+08:40:33.107 | DEBUG    | Name is correct in the billing information: Mrs. Debbie Crane
+
+08:40:33.121 | DEBUG    | Company name is correct in the billing information: Aguirre-Singleton
+
+08:40:33.135 | DEBUG    | Address 1 is correct in the billing information: 74073 Aaron Branch Suite 138
+
+08:40:33.148 | DEBUG    | Address 2 is correct in the billing information: Apt. 186
+
+08:40:33.161 | DEBUG    | City is correct in the billing information: North Davidstad Texas 78381
+
+08:40:33.174 | DEBUG    | Country is correct in the billing information: India
+
+08:40:33.187 | DEBUG    | Phone is correct in the billing information: 6366603601
+
+08:40:33.197 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+08:40:33.216 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:40:33.225 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:40:33.237 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+08:40:33.237 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+08:40:33.259 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:40:33.271 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:40:33.292 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:40:33.304 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:40:33.364 | DEBUG    | Comment filled in with: Near week particularly industry. Skin only figure audience.
+
+08:40:33.565 | DEBUG    | Place order button clicked

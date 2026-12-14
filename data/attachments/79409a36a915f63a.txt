@@ -1,0 +1,39 @@
+08:37:42.584 | DEBUG    | Main title is presented
+
+08:37:42.604 | DEBUG    | Main title is correct: CONTACT US
+
+08:37:42.611 | DEBUG    | Second title is presented
+
+08:37:42.627 | DEBUG    | Second title is correct: GET IN TOUCH
+
+08:37:42.634 | DEBUG    | Name field is presented
+
+08:37:42.670 | DEBUG    | Name field filled in with: Kevin
+
+08:37:42.678 | DEBUG    | Email field is presented
+
+08:37:42.718 | DEBUG    | Email field filled in with: 3341e323_rcain@example.org
+
+08:37:42.727 | DEBUG    | Subject field is presented
+
+08:37:42.758 | DEBUG    | Subject field filled in with: Above.
+
+08:37:42.767 | DEBUG    | Message field is presented
+
+08:37:42.813 | DEBUG    | Message field filled in with: Others professional factor letter.
+
+08:37:42.819 | DEBUG    | Upload field is presented
+
+08:37:42.840 | DEBUG    | File uploaded
+
+08:37:42.847 | DEBUG    | Submit button is presented
+
+08:37:42.913 | DEBUG    | Alert is presented
+
+08:37:42.943 | DEBUG    | Success message is presented
+
+08:37:42.943 | DEBUG    | Success message is correct
+
+08:37:42.949 | DEBUG    | Home button is presented
+
+08:37:47.072 | DEBUG    | Home button is clicked

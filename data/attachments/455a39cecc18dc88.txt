@@ -1,0 +1,5 @@
+08:35:46.143 | DEBUG    | Product Blue Top added, quantity 1
+
+08:35:48.037 | DEBUG    | Product Blue Top added, quantity 2
+
+08:35:49.943 | DEBUG    | Product Men Tshirt added, quantity 1

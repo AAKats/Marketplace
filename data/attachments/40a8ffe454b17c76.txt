@@ -1,0 +1,43 @@
+08:40:57.197 | DEBUG    | New user details:
+
+08:40:57.197 | DEBUG    |   name: Kathryn
+
+08:40:57.197 | DEBUG    |   email: 901edd42_amandaware@example.net
+
+08:40:57.197 | DEBUG    |   title: Mr
+
+08:40:57.197 | DEBUG    |   birth_day: 17
+
+08:40:57.197 | DEBUG    |   birth_month: 3
+
+08:40:57.197 | DEBUG    |   birth_year: 1910
+
+08:40:57.197 | DEBUG    |   firstname: Kathryn
+
+08:40:57.197 | DEBUG    |   lastname: Miller
+
+08:40:57.197 | DEBUG    |   company: Anderson-Barnett
+
+08:40:57.197 | DEBUG    |   address1: 272 Wilkerson Lakes Suite 436
+
+08:40:57.197 | DEBUG    |   address2: Suite 477
+
+08:40:57.197 | DEBUG    |   country: Singapore
+
+08:40:57.197 | DEBUG    |   state: Maine
+
+08:40:57.197 | DEBUG    |   city: South Benjaminland
+
+08:40:57.197 | DEBUG    |   zipcode: 23443
+
+08:40:57.771 | DEBUG    | Status code correct: 200
+
+08:40:57.772 | DEBUG    | ResponseCode correct: 201
+
+08:40:57.772 | DEBUG    | Response message correct: "User created!"
+
+08:40:58.575 | DEBUG    | Status code correct: 200
+
+08:40:58.575 | DEBUG    | ResponseCode correct: 200
+
+08:40:58.575 | DEBUG    | Response message correct: "Account deleted!"
