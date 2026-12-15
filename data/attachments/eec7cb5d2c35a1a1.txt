@@ -1,0 +1,85 @@
+14:41:16.412 | DEBUG    | New user details:
+
+14:41:16.412 | DEBUG    |   name: Adam
+
+14:41:16.412 | DEBUG    |   email: 5d936a20_mcphersondakota@example.net
+
+14:41:16.412 | DEBUG    |   title: Mr
+
+14:41:16.412 | DEBUG    |   birth_day: 3
+
+14:41:16.412 | DEBUG    |   birth_month: 3
+
+14:41:16.412 | DEBUG    |   birth_year: 1982
+
+14:41:16.412 | DEBUG    |   firstname: Adam
+
+14:41:16.412 | DEBUG    |   lastname: Keller
+
+14:41:16.412 | DEBUG    |   company: Tate, Myers and Swanson
+
+14:41:16.412 | DEBUG    |   address1: 2203 Thomas Prairie Apt. 003
+
+14:41:16.412 | DEBUG    |   address2: Apt. 121
+
+14:41:16.412 | DEBUG    |   country: New Zealand
+
+14:41:16.412 | DEBUG    |   state: Tennessee
+
+14:41:16.412 | DEBUG    |   city: West Gregorymouth
+
+14:41:16.412 | DEBUG    |   zipcode: 51777
+
+14:41:16.565 | DEBUG    | Status code correct: 200
+
+14:41:16.565 | DEBUG    | ResponseCode correct: 201
+
+14:41:16.565 | DEBUG    | Response message correct: "User created!"
+
+14:41:16.709 | DEBUG    | Status code correct: 200
+
+14:41:16.709 | DEBUG    | ResponseCode correct: 200
+
+14:41:16.709 | DEBUG    | Response contains key: "user"
+
+14:41:16.709 | DEBUG    | User details not empty: 16 fields
+
+14:41:16.709 | DEBUG    | User detail with name = 3407950 contains field: "id"
+
+14:41:16.709 | DEBUG    | User detail with name = 3407950 contains field: "name"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "email"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "title"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "birth_day"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "birth_month"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "birth_year"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "first_name"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "last_name"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "company"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "address1"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "address2"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "country"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "state"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "city"
+
+14:41:16.710 | DEBUG    | User detail with name = 3407950 contains field: "zipcode"
+
+14:41:16.710 | DEBUG    | Status code correct: 200
+
+14:41:16.710 | DEBUG    | ResponseCode correct: 200
+
+14:41:16.710 | DEBUG    | ResponseCode correct: 200
+
+14:41:16.710 | DEBUG    | Payload field "email" correct: "5d936a20_mcphersondakota@example.net"

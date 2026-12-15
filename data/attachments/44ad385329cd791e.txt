@@ -1,0 +1,13 @@
+14:38:10.419 | DEBUG    | Product "Blue Cotton Indie Mickey Dress" (ID: 21) opened
+
+14:38:10.481 | DEBUG    | Quantity = 5 selected
+
+14:38:10.521 | DEBUG    | Product was added to cart
+
+14:38:11.399 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+14:38:11.410 | DEBUG    | Product: Blue Cotton Indie Mickey Dress found in cart: Blue Cotton Indie Mickey Dress
+
+14:38:11.427 | DEBUG    | Product Blue Cotton Indie Mickey Dress price in cart: 1530 matches added price: 1530
+
+14:38:11.449 | DEBUG    | Product Blue Cotton Indie Mickey Dress quantity in cart: 5 matches added quantity: 5

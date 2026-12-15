@@ -1,0 +1,17 @@
+14:39:41.065 | DEBUG    | Login title is presented
+
+14:39:41.075 | DEBUG    | Login title text is correct
+
+14:39:41.080 | DEBUG    | Login email field is presented
+
+14:39:41.086 | DEBUG    | Password field is presented
+
+14:39:41.123 | DEBUG    | Email filled in
+
+14:39:41.152 | DEBUG    | Password filled in
+
+14:39:41.158 | DEBUG    | Login button is presented
+
+14:39:46.932 | DEBUG    | Login button is clicked
+
+14:39:46.947 | DEBUG    | Username is correct Logged in as Benjamin
