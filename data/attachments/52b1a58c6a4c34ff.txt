@@ -1,0 +1,13 @@
+08:56:08.505 | DEBUG    | Product "Madame Top For Women" (ID: 7) opened
+
+08:56:08.555 | DEBUG    | Quantity = 9 selected
+
+08:56:08.589 | DEBUG    | Product was added to cart
+
+08:56:09.399 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:56:09.407 | DEBUG    | Product: Madame Top For Women found in cart: Madame Top For Women
+
+08:56:09.422 | DEBUG    | Product Madame Top For Women price in cart: 1000 matches added price: 1000
+
+08:56:09.438 | DEBUG    | Product Madame Top For Women quantity in cart: 9 matches added quantity: 9

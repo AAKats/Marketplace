@@ -1,0 +1,7 @@
+08:58:00.816 | DEBUG    | Text is correct: SUBSCRIPTION
+
+08:58:00.862 | DEBUG    | Email filled in with "ce627c56_karenwhite@example.org"
+
+08:58:00.902 | DEBUG    | Subscribe button is clicked
+
+08:58:00.920 | DEBUG    | Text is correct: You have been successfully subscribed!

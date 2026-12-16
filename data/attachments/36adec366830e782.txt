@@ -1,0 +1,165 @@
+08:58:29.125 | DEBUG    | New user Signup title is presented
+
+08:58:29.134 | DEBUG    | New user Signup title text is correct
+
+08:58:29.139 | DEBUG    | Signup email field is presented
+
+08:58:29.143 | DEBUG    | Signup name field is presented
+
+08:58:29.178 | DEBUG    | Email signup field filled
+
+08:58:29.205 | DEBUG    | Name signup field filled
+
+08:58:29.728 | DEBUG    | Signup button is clicked
+
+08:58:29.740 | DEBUG    | Account information title is presented
+
+08:58:29.747 | DEBUG    | Account information title text is correct
+
+08:58:29.767 | DEBUG    | Mr radiobutton is presented
+
+08:58:29.771 | DEBUG    | Mrs radiobutton is presented
+
+08:58:29.800 | DEBUG    | Selected MRS title
+
+08:58:29.805 | DEBUG    | Password field is presented
+
+08:58:29.836 | DEBUG    | Password is filled in
+
+08:58:29.841 | DEBUG    | Day of birth list is presented
+
+08:58:29.876 | DEBUG    | Day of birth selected
+
+08:58:29.882 | DEBUG    | Month of birth list is presented
+
+08:58:29.911 | DEBUG    | Month of birth selected
+
+08:58:29.917 | DEBUG    | Year of birth list is presented
+
+08:58:29.945 | DEBUG    | Year of birth selected
+
+08:58:29.945 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+08:58:29.945 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+08:58:29.951 | DEBUG    | First name field is presented
+
+08:58:29.979 | DEBUG    | First name is filled in
+
+08:58:29.987 | DEBUG    | Last name field is presented
+
+08:58:30.014 | DEBUG    | Last name is filled in
+
+08:58:30.020 | DEBUG    | Company field is presented
+
+08:58:30.051 | DEBUG    | Company is filled in
+
+08:58:30.056 | DEBUG    | Address 1 field is presented
+
+08:58:30.084 | DEBUG    | Address 1 is filled in
+
+08:58:30.089 | DEBUG    | Address 2 field is presented
+
+08:58:30.114 | DEBUG    | Address 2 is filled in
+
+08:58:30.148 | DEBUG    | State field is presented
+
+08:58:30.174 | DEBUG    | State is filled in
+
+08:58:30.180 | DEBUG    | City field is presented
+
+08:58:30.206 | DEBUG    | City is filled in
+
+08:58:30.211 | DEBUG    | Zipcode field is presented
+
+08:58:30.235 | DEBUG    | Zipcode is filled in
+
+08:58:30.240 | DEBUG    | Mobile number field is presented
+
+08:58:30.270 | DEBUG    | Mobile number is filled in
+
+08:58:32.436 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:58:32.451 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:58:32.451 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:32.455 | DEBUG    | Continue button is presented
+
+08:58:33.494 | DEBUG    | Username is correct Logged in as Christopher
+
+08:58:34.904 | DEBUG    | Product Blue Top added, quantity 1
+
+08:58:35.745 | DEBUG    | Product Blue Top added, quantity 2
+
+08:58:37.109 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:58:38.802 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:58:41.083 | DEBUG    | Proceed to checkout button clicked
+
+08:58:41.096 | DEBUG    | Name is correct in the delivery information: Mrs. Christopher Lee
+
+08:58:41.108 | DEBUG    | Company name is correct in the delivery information: Roberson, Sims and Hogan
+
+08:58:41.119 | DEBUG    | Address 1 is correct in the delivery information: 268 Parks Fords
+
+08:58:41.131 | DEBUG    | Address 2 is correct in the delivery information: Suite 173
+
+08:58:41.142 | DEBUG    | City is correct in the delivery information: South Alison New Jersey 59370
+
+08:58:41.152 | DEBUG    | Country is correct in the delivery information: Australia
+
+08:58:41.163 | DEBUG    | Phone is correct in the delivery information: (760)398-2122x973
+
+08:58:41.173 | DEBUG    | Name is correct in the billing information: Mrs. Christopher Lee
+
+08:58:41.186 | DEBUG    | Company name is correct in the billing information: Roberson, Sims and Hogan
+
+08:58:41.197 | DEBUG    | Address 1 is correct in the billing information: 268 Parks Fords
+
+08:58:41.207 | DEBUG    | Address 2 is correct in the billing information: Suite 173
+
+08:58:41.217 | DEBUG    | City is correct in the billing information: South Alison New Jersey 59370
+
+08:58:41.228 | DEBUG    | Country is correct in the billing information: Australia
+
+08:58:41.238 | DEBUG    | Phone is correct in the billing information: (760)398-2122x973
+
+08:58:41.246 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+08:58:41.261 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:58:41.268 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:58:41.277 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+08:58:41.277 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+08:58:41.294 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:58:41.303 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:58:41.340 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:58:41.350 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:58:41.411 | DEBUG    | Comment filled in with: Four explain budget loss. Daughter evening defense enough inside that low. Democrat yes range.
+
+08:58:41.723 | DEBUG    | Place order button clicked
+
+08:58:41.762 | DEBUG    | Name on card filled in with: ****
+
+08:58:41.797 | DEBUG    | Card number filled in with: ****4946
+
+08:58:41.930 | DEBUG    | Pay and confirm button clicked
+
+08:58:43.597 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+08:58:43.820 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:58:43.820 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:58:43.820 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:44.437 | DEBUG    | Continue button clicked

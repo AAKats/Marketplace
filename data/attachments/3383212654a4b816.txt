@@ -1,0 +1,97 @@
+08:58:18.601 | DEBUG    | New user Signup title is presented
+
+08:58:18.610 | DEBUG    | New user Signup title text is correct
+
+08:58:18.616 | DEBUG    | Signup email field is presented
+
+08:58:18.621 | DEBUG    | Signup name field is presented
+
+08:58:18.659 | DEBUG    | Email signup field filled
+
+08:58:18.687 | DEBUG    | Name signup field filled
+
+08:58:18.720 | DEBUG    | Signup button is clicked
+
+08:58:19.250 | DEBUG    | Account information title is presented
+
+08:58:19.256 | DEBUG    | Account information title text is correct
+
+08:58:19.276 | DEBUG    | Mr radiobutton is presented
+
+08:58:19.280 | DEBUG    | Mrs radiobutton is presented
+
+08:58:19.311 | DEBUG    | Selected MRS title
+
+08:58:19.317 | DEBUG    | Password field is presented
+
+08:58:19.343 | DEBUG    | Password is filled in
+
+08:58:19.350 | DEBUG    | Day of birth list is presented
+
+08:58:19.387 | DEBUG    | Day of birth selected
+
+08:58:19.392 | DEBUG    | Month of birth list is presented
+
+08:58:19.421 | DEBUG    | Month of birth selected
+
+08:58:19.426 | DEBUG    | Year of birth list is presented
+
+08:58:19.455 | DEBUG    | Year of birth selected
+
+08:58:19.455 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+08:58:19.487 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+08:58:19.502 | DEBUG    | First name field is presented
+
+08:58:19.525 | DEBUG    | First name is filled in
+
+08:58:19.530 | DEBUG    | Last name field is presented
+
+08:58:19.556 | DEBUG    | Last name is filled in
+
+08:58:19.561 | DEBUG    | Company field is presented
+
+08:58:19.590 | DEBUG    | Company is filled in
+
+08:58:19.595 | DEBUG    | Address 1 field is presented
+
+08:58:19.624 | DEBUG    | Address 1 is filled in
+
+08:58:19.630 | DEBUG    | Address 2 field is presented
+
+08:58:19.655 | DEBUG    | Address 2 is filled in
+
+08:58:19.692 | DEBUG    | State field is presented
+
+08:58:19.718 | DEBUG    | State is filled in
+
+08:58:19.723 | DEBUG    | City field is presented
+
+08:58:19.746 | DEBUG    | City is filled in
+
+08:58:19.753 | DEBUG    | Zipcode field is presented
+
+08:58:19.776 | DEBUG    | Zipcode is filled in
+
+08:58:19.782 | DEBUG    | Mobile number field is presented
+
+08:58:19.807 | DEBUG    | Mobile number is filled in
+
+08:58:21.192 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:58:21.208 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:58:21.208 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:21.212 | DEBUG    | Continue button is presented
+
+08:58:21.894 | DEBUG    | Username is correct Logged in as Michael
+
+08:58:22.454 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:58:22.455 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:58:22.455 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:58:23.193 | DEBUG    | Continue button clicked

@@ -1,0 +1,11 @@
+08:57:58.539 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+08:57:58.581 | DEBUG    | Review name field filled in with "April Taylor"
+
+08:57:58.621 | DEBUG    | Review email field filled in with "baec6838_ahudson@example.com"
+
+08:57:58.680 | DEBUG    | Review message field filled in with "Evening TV ground only color Congress. Rise professor future much poor contain television."
+
+08:57:58.719 | DEBUG    | Submit review button clicked
+
+08:57:58.738 | DEBUG    | Success review message is displayed

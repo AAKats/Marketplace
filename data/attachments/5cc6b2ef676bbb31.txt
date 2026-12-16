@@ -1,0 +1,163 @@
+08:56:50.672 | DEBUG    | New user Signup title is presented
+
+08:56:50.681 | DEBUG    | New user Signup title text is correct
+
+08:56:50.685 | DEBUG    | Signup email field is presented
+
+08:56:50.690 | DEBUG    | Signup name field is presented
+
+08:56:50.727 | DEBUG    | Email signup field filled
+
+08:56:50.752 | DEBUG    | Name signup field filled
+
+08:56:50.939 | DEBUG    | Signup button is clicked
+
+08:56:50.951 | DEBUG    | Account information title is presented
+
+08:56:50.957 | DEBUG    | Account information title text is correct
+
+08:56:50.976 | DEBUG    | Mr radiobutton is presented
+
+08:56:50.981 | DEBUG    | Mrs radiobutton is presented
+
+08:56:51.009 | DEBUG    | Selected MRS title
+
+08:56:51.014 | DEBUG    | Password field is presented
+
+08:56:51.045 | DEBUG    | Password is filled in
+
+08:56:51.050 | DEBUG    | Day of birth list is presented
+
+08:56:51.086 | DEBUG    | Day of birth selected
+
+08:56:51.091 | DEBUG    | Month of birth list is presented
+
+08:56:51.120 | DEBUG    | Month of birth selected
+
+08:56:51.125 | DEBUG    | Year of birth list is presented
+
+08:56:51.153 | DEBUG    | Year of birth selected
+
+08:56:51.153 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+08:56:51.153 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+08:56:51.158 | DEBUG    | First name field is presented
+
+08:56:51.182 | DEBUG    | First name is filled in
+
+08:56:51.188 | DEBUG    | Last name field is presented
+
+08:56:51.212 | DEBUG    | Last name is filled in
+
+08:56:51.217 | DEBUG    | Company field is presented
+
+08:56:51.246 | DEBUG    | Company is filled in
+
+08:56:51.252 | DEBUG    | Address 1 field is presented
+
+08:56:51.280 | DEBUG    | Address 1 is filled in
+
+08:56:51.286 | DEBUG    | Address 2 field is presented
+
+08:56:51.309 | DEBUG    | Address 2 is filled in
+
+08:56:51.343 | DEBUG    | State field is presented
+
+08:56:51.367 | DEBUG    | State is filled in
+
+08:56:51.373 | DEBUG    | City field is presented
+
+08:56:51.397 | DEBUG    | City is filled in
+
+08:56:51.403 | DEBUG    | Zipcode field is presented
+
+08:56:51.426 | DEBUG    | Zipcode is filled in
+
+08:56:51.431 | DEBUG    | Mobile number field is presented
+
+08:56:51.457 | DEBUG    | Mobile number is filled in
+
+08:56:52.644 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:56:52.659 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:56:52.659 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:56:52.664 | DEBUG    | Continue button is presented
+
+08:56:53.587 | DEBUG    | Username is correct Logged in as Stephanie
+
+08:56:54.454 | DEBUG    | Product Blue Top added, quantity 1
+
+08:56:55.293 | DEBUG    | Product Blue Top added, quantity 2
+
+08:56:56.150 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:56:56.993 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:56:57.843 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+08:56:58.916 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+08:56:59.220 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+08:56:59.220 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+08:56:59.221 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+08:56:59.233 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:56:59.239 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:56:59.245 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+08:56:59.260 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:56:59.268 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:56:59.276 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+08:56:59.291 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:56:59.300 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:56:59.309 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+08:56:59.692 | DEBUG    | Proceed to checkout button clicked
+
+08:56:59.704 | DEBUG    | Name is correct in the delivery information: Mrs. Stephanie Mckee
+
+08:56:59.715 | DEBUG    | Company name is correct in the delivery information: Waller, Manning and Holmes
+
+08:56:59.725 | DEBUG    | Address 1 is correct in the delivery information: 842 Rogers Keys Apt. 646
+
+08:56:59.734 | DEBUG    | Address 2 is correct in the delivery information: Apt. 767
+
+08:56:59.744 | DEBUG    | City is correct in the delivery information: Breannafurt Oregon 80855
+
+08:56:59.753 | DEBUG    | Country is correct in the delivery information: United States
+
+08:56:59.762 | DEBUG    | Phone is correct in the delivery information: 606-460-0042x361
+
+08:56:59.772 | DEBUG    | Name is correct in the billing information: Mrs. Stephanie Mckee
+
+08:56:59.781 | DEBUG    | Company name is correct in the billing information: Waller, Manning and Holmes
+
+08:56:59.790 | DEBUG    | Address 1 is correct in the billing information: 842 Rogers Keys Apt. 646
+
+08:56:59.799 | DEBUG    | Address 2 is correct in the billing information: Apt. 767
+
+08:56:59.808 | DEBUG    | City is correct in the billing information: Breannafurt Oregon 80855
+
+08:56:59.817 | DEBUG    | Country is correct in the billing information: United States
+
+08:56:59.826 | DEBUG    | Phone is correct in the billing information: 606-460-0042x361
+
+08:57:00.035 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:57:00.035 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:57:00.035 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:57:00.863 | DEBUG    | Continue button clicked

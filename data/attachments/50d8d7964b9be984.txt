@@ -1,0 +1,67 @@
+08:57:49.544 | DEBUG    | Email filled in
+
+08:57:49.571 | DEBUG    | Password filled in
+
+08:57:49.576 | DEBUG    | Login button is presented
+
+08:57:49.605 | DEBUG    | Login button is clicked
+
+08:57:51.316 | DEBUG    | Username is correct Logged in as Dana
+
+08:57:52.188 | DEBUG    | Product Blue Top added, quantity 1
+
+08:57:53.028 | DEBUG    | Product Blue Top added, quantity 2
+
+08:57:54.121 | DEBUG    | Product Blue Top added, quantity 3
+
+08:57:55.034 | DEBUG    | Proceed to checkout button clicked
+
+08:57:55.045 | DEBUG    | Name is correct in the delivery information: Mr. Dana Webb
+
+08:57:55.055 | DEBUG    | Company name is correct in the delivery information: Vazquez, Garcia and King
+
+08:57:55.064 | DEBUG    | Address 1 is correct in the delivery information: 90500 Leonard Curve Apt. 746
+
+08:57:55.073 | DEBUG    | Address 2 is correct in the delivery information: Suite 452
+
+08:57:55.082 | DEBUG    | City is correct in the delivery information: South John Texas 18619
+
+08:57:55.091 | DEBUG    | Country is correct in the delivery information: Israel
+
+08:57:55.101 | DEBUG    | Phone is correct in the delivery information: 842.464.5864x161
+
+08:57:55.110 | DEBUG    | Name is correct in the billing information: Mr. Dana Webb
+
+08:57:55.120 | DEBUG    | Company name is correct in the billing information: Vazquez, Garcia and King
+
+08:57:55.129 | DEBUG    | Address 1 is correct in the billing information: 90500 Leonard Curve Apt. 746
+
+08:57:55.138 | DEBUG    | Address 2 is correct in the billing information: Suite 452
+
+08:57:55.147 | DEBUG    | City is correct in the billing information: South John Texas 18619
+
+08:57:55.157 | DEBUG    | Country is correct in the billing information: Israel
+
+08:57:55.165 | DEBUG    | Phone is correct in the billing information: 842.464.5864x161
+
+08:57:55.173 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+08:57:55.186 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:57:55.191 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+08:57:55.206 | DEBUG    | Product Blue Top quantity in cart: 3 matches added quantity: 3
+
+08:57:55.221 | DEBUG    | Product Blue Top total in cart: 1500 matches expected total: 1500
+
+08:57:55.272 | DEBUG    | Comment filled in with: Operation account friend another. Mind such nation least carry economy hope wide.
+
+08:57:55.452 | DEBUG    | Place order button clicked
+
+08:57:55.487 | DEBUG    | Name on card filled in with: ****
+
+08:57:55.521 | DEBUG    | Card number filled in with: ****3117
+
+08:57:55.649 | DEBUG    | Pay and confirm button clicked
+
+08:57:56.957 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"

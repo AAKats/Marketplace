@@ -1,0 +1,249 @@
+08:57:02.742 | DEBUG    | Product Blue Top added, quantity 1
+
+08:57:03.577 | DEBUG    | Product Blue Top added, quantity 2
+
+08:57:04.426 | DEBUG    | Product Men Tshirt added, quantity 1
+
+08:57:05.261 | DEBUG    | Product Men Tshirt added, quantity 2
+
+08:57:06.109 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+08:57:06.944 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+08:57:07.792 | DEBUG    | Product Stylish Dress added, quantity 1
+
+08:57:08.627 | DEBUG    | Product Stylish Dress added, quantity 2
+
+08:57:09.476 | DEBUG    | Product Winter Top added, quantity 1
+
+08:57:10.740 | DEBUG    | Product Winter Top added, quantity 2
+
+08:57:11.063 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:11.063 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:11.063 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:11.063 | DEBUG    | Product: Stylish Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:11.063 | DEBUG    | Product: Winter Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:11.077 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:57:11.083 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:57:11.089 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+08:57:11.095 | DEBUG    | Product Stylish Dress price in cart: 1500 matches added price: 1500
+
+08:57:11.101 | DEBUG    | Product Winter Top price in cart: 600 matches added price: 600
+
+08:57:11.117 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:57:11.126 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:57:11.137 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+08:57:11.147 | DEBUG    | Product Stylish Dress quantity in cart: 2 matches added quantity: 2
+
+08:57:11.156 | DEBUG    | Product Winter Top quantity in cart: 2 matches added quantity: 2
+
+08:57:11.172 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:57:11.181 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:57:11.190 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+08:57:11.198 | DEBUG    | Product Stylish Dress total in cart: 3000 matches expected total: 3000
+
+08:57:11.208 | DEBUG    | Product Winter Top total in cart: 1200 matches expected total: 1200
+
+08:57:11.239 | DEBUG    | Proceed to checkout button clicked
+
+08:57:11.423 | DEBUG    | Register via modal button clicked
+
+08:57:11.431 | DEBUG    | New user Signup title is presented
+
+08:57:11.438 | DEBUG    | New user Signup title text is correct
+
+08:57:11.442 | DEBUG    | Signup email field is presented
+
+08:57:11.446 | DEBUG    | Signup name field is presented
+
+08:57:11.482 | DEBUG    | Email signup field filled
+
+08:57:11.507 | DEBUG    | Name signup field filled
+
+08:57:11.537 | DEBUG    | Signup button is clicked
+
+08:57:12.065 | DEBUG    | Account information title is presented
+
+08:57:12.071 | DEBUG    | Account information title text is correct
+
+08:57:12.089 | DEBUG    | Mr radiobutton is presented
+
+08:57:12.092 | DEBUG    | Mrs radiobutton is presented
+
+08:57:12.120 | DEBUG    | Selected MR title
+
+08:57:12.125 | DEBUG    | Password field is presented
+
+08:57:12.151 | DEBUG    | Password is filled in
+
+08:57:12.156 | DEBUG    | Day of birth list is presented
+
+08:57:12.188 | DEBUG    | Day of birth selected
+
+08:57:12.192 | DEBUG    | Month of birth list is presented
+
+08:57:12.219 | DEBUG    | Month of birth selected
+
+08:57:12.224 | DEBUG    | Year of birth list is presented
+
+08:57:12.249 | DEBUG    | Year of birth selected
+
+08:57:12.279 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+08:57:12.308 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+08:57:12.312 | DEBUG    | First name field is presented
+
+08:57:12.337 | DEBUG    | First name is filled in
+
+08:57:12.342 | DEBUG    | Last name field is presented
+
+08:57:12.368 | DEBUG    | Last name is filled in
+
+08:57:12.373 | DEBUG    | Company field is presented
+
+08:57:12.398 | DEBUG    | Company is filled in
+
+08:57:12.403 | DEBUG    | Address 1 field is presented
+
+08:57:12.428 | DEBUG    | Address 1 is filled in
+
+08:57:12.434 | DEBUG    | Address 2 field is presented
+
+08:57:12.458 | DEBUG    | Address 2 is filled in
+
+08:57:12.495 | DEBUG    | State field is presented
+
+08:57:12.520 | DEBUG    | State is filled in
+
+08:57:12.525 | DEBUG    | City field is presented
+
+08:57:12.548 | DEBUG    | City is filled in
+
+08:57:12.554 | DEBUG    | Zipcode field is presented
+
+08:57:12.577 | DEBUG    | Zipcode is filled in
+
+08:57:12.581 | DEBUG    | Mobile number field is presented
+
+08:57:12.606 | DEBUG    | Mobile number is filled in
+
+08:57:13.371 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+08:57:13.389 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+08:57:13.389 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+08:57:13.393 | DEBUG    | Continue button is presented
+
+08:57:13.894 | DEBUG    | Username is correct Logged in as Margaret
+
+08:57:14.723 | DEBUG    | Proceed to checkout button clicked
+
+08:57:14.735 | DEBUG    | Name is correct in the delivery information: Mr. Margaret King
+
+08:57:14.745 | DEBUG    | Company name is correct in the delivery information: Braun and Sons
+
+08:57:14.756 | DEBUG    | Address 1 is correct in the delivery information: 64448 Lee Mountain
+
+08:57:14.765 | DEBUG    | Address 2 is correct in the delivery information: Suite 151
+
+08:57:14.775 | DEBUG    | City is correct in the delivery information: Johnside Washington 33381
+
+08:57:14.784 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+08:57:14.793 | DEBUG    | Phone is correct in the delivery information: 490-564-7313
+
+08:57:14.803 | DEBUG    | Name is correct in the billing information: Mr. Margaret King
+
+08:57:14.812 | DEBUG    | Company name is correct in the billing information: Braun and Sons
+
+08:57:14.821 | DEBUG    | Address 1 is correct in the billing information: 64448 Lee Mountain
+
+08:57:14.831 | DEBUG    | Address 2 is correct in the billing information: Suite 151
+
+08:57:14.840 | DEBUG    | City is correct in the billing information: Johnside Washington 33381
+
+08:57:14.849 | DEBUG    | Country is correct in the billing information: New Zealand
+
+08:57:14.859 | DEBUG    | Phone is correct in the billing information: 490-564-7313
+
+08:57:14.877 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:14.877 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:14.877 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:14.877 | DEBUG    | Product: Stylish Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:14.877 | DEBUG    | Product: Winter Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress, Stylish Dress, Winter Top
+
+08:57:14.889 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+08:57:14.895 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+08:57:14.901 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+08:57:14.907 | DEBUG    | Product Stylish Dress price in cart: 1500 matches added price: 1500
+
+08:57:14.912 | DEBUG    | Product Winter Top price in cart: 600 matches added price: 600
+
+08:57:14.927 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+08:57:14.935 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+08:57:14.944 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+08:57:14.953 | DEBUG    | Product Stylish Dress quantity in cart: 2 matches added quantity: 2
+
+08:57:14.962 | DEBUG    | Product Winter Top quantity in cart: 2 matches added quantity: 2
+
+08:57:14.976 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+08:57:14.986 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+08:57:14.995 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+08:57:15.004 | DEBUG    | Product Stylish Dress total in cart: 3000 matches expected total: 3000
+
+08:57:15.013 | DEBUG    | Product Winter Top total in cart: 1200 matches expected total: 1200
+
+08:57:15.061 | DEBUG    | Comment filled in with: Increase order design grow order institution. Arm institution hour name.
+
+08:57:15.270 | DEBUG    | Place order button clicked
+
+08:57:15.305 | DEBUG    | Name on card filled in with: ****
+
+08:57:15.336 | DEBUG    | Card number filled in with: ****9756
+
+08:57:15.460 | DEBUG    | Pay and confirm button clicked
+
+08:57:16.921 | DEBUG    | Download invoice button clicked
+
+08:57:16.921 | DEBUG    | File downloaded: /home/runner/work/Marketplace/Marketplace/temp/.com.google.Chrome.oRcgAM
+
+08:57:16.922 | DEBUG    | Invoice content is valid
+
+08:57:17.082 | DEBUG    | Continue button clicked
+
+08:57:17.299 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+08:57:17.299 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+08:57:17.299 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+08:57:17.712 | DEBUG    | Continue button clicked
