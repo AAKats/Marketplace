@@ -1,0 +1,169 @@
+00:50:48.885 | DEBUG    | Product Blue Top added, quantity 1
+
+00:50:49.738 | DEBUG    | Product Blue Top added, quantity 2
+
+00:50:50.592 | DEBUG    | Product Men Tshirt added, quantity 1
+
+00:50:51.675 | DEBUG    | Product Men Tshirt added, quantity 2
+
+00:50:52.514 | DEBUG    | Proceed to checkout button clicked
+
+00:50:52.680 | DEBUG    | Register via modal button clicked
+
+00:50:52.690 | DEBUG    | New user Signup title is presented
+
+00:50:52.696 | DEBUG    | New user Signup title text is correct
+
+00:50:52.701 | DEBUG    | Signup email field is presented
+
+00:50:52.705 | DEBUG    | Signup name field is presented
+
+00:50:52.745 | DEBUG    | Email signup field filled
+
+00:50:52.774 | DEBUG    | Name signup field filled
+
+00:50:52.940 | DEBUG    | Signup button is clicked
+
+00:50:52.951 | DEBUG    | Account information title is presented
+
+00:50:52.957 | DEBUG    | Account information title text is correct
+
+00:50:52.978 | DEBUG    | Mr radiobutton is presented
+
+00:50:52.982 | DEBUG    | Mrs radiobutton is presented
+
+00:50:53.024 | DEBUG    | Selected MRS title
+
+00:50:53.030 | DEBUG    | Password field is presented
+
+00:50:53.065 | DEBUG    | Password is filled in
+
+00:50:53.073 | DEBUG    | Day of birth list is presented
+
+00:50:53.109 | DEBUG    | Day of birth selected
+
+00:50:53.115 | DEBUG    | Month of birth list is presented
+
+00:50:53.146 | DEBUG    | Month of birth selected
+
+00:50:53.151 | DEBUG    | Year of birth list is presented
+
+00:50:53.180 | DEBUG    | Year of birth selected
+
+00:50:53.212 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+00:50:53.213 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+00:50:53.223 | DEBUG    | First name field is presented
+
+00:50:53.249 | DEBUG    | First name is filled in
+
+00:50:53.256 | DEBUG    | Last name field is presented
+
+00:50:53.282 | DEBUG    | Last name is filled in
+
+00:50:53.288 | DEBUG    | Company field is presented
+
+00:50:53.315 | DEBUG    | Company is filled in
+
+00:50:53.321 | DEBUG    | Address 1 field is presented
+
+00:50:53.352 | DEBUG    | Address 1 is filled in
+
+00:50:53.360 | DEBUG    | Address 2 field is presented
+
+00:50:53.388 | DEBUG    | Address 2 is filled in
+
+00:50:53.427 | DEBUG    | State field is presented
+
+00:50:53.456 | DEBUG    | State is filled in
+
+00:50:53.461 | DEBUG    | City field is presented
+
+00:50:53.492 | DEBUG    | City is filled in
+
+00:50:53.498 | DEBUG    | Zipcode field is presented
+
+00:50:53.524 | DEBUG    | Zipcode is filled in
+
+00:50:53.529 | DEBUG    | Mobile number field is presented
+
+00:50:53.562 | DEBUG    | Mobile number is filled in
+
+00:50:54.465 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+00:50:54.481 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+00:50:54.481 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+00:50:54.489 | DEBUG    | Continue button is presented
+
+00:50:55.297 | DEBUG    | Username is correct Logged in as Danielle
+
+00:50:56.591 | DEBUG    | Proceed to checkout button clicked
+
+00:50:56.604 | DEBUG    | Name is correct in the delivery information: Mrs. Danielle Tucker
+
+00:50:56.615 | DEBUG    | Company name is correct in the delivery information: Young-King
+
+00:50:56.625 | DEBUG    | Address 1 is correct in the delivery information: 4103 Davis Vista
+
+00:50:56.635 | DEBUG    | Address 2 is correct in the delivery information: Suite 998
+
+00:50:56.646 | DEBUG    | City is correct in the delivery information: North Ronaldview Nevada 99268
+
+00:50:56.656 | DEBUG    | Country is correct in the delivery information: Israel
+
+00:50:56.665 | DEBUG    | Phone is correct in the delivery information: +1-372-643-7177x1652
+
+00:50:56.676 | DEBUG    | Name is correct in the billing information: Mrs. Danielle Tucker
+
+00:50:56.687 | DEBUG    | Company name is correct in the billing information: Young-King
+
+00:50:56.697 | DEBUG    | Address 1 is correct in the billing information: 4103 Davis Vista
+
+00:50:56.708 | DEBUG    | Address 2 is correct in the billing information: Suite 998
+
+00:50:56.718 | DEBUG    | City is correct in the billing information: North Ronaldview Nevada 99268
+
+00:50:56.729 | DEBUG    | Country is correct in the billing information: Israel
+
+00:50:56.740 | DEBUG    | Phone is correct in the billing information: +1-372-643-7177x1652
+
+00:50:56.750 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+00:50:56.767 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+00:50:56.774 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+00:50:56.783 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+00:50:56.784 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+00:50:56.800 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+00:50:56.809 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+00:50:56.826 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+00:50:56.835 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+00:50:56.885 | DEBUG    | Comment filled in with: Safe system along lay charge. Bill manage discussion hope.
+
+00:50:57.035 | DEBUG    | Place order button clicked
+
+00:50:57.074 | DEBUG    | Name on card filled in with: ****
+
+00:50:57.108 | DEBUG    | Card number filled in with: ****2584
+
+00:50:58.574 | DEBUG    | Pay and confirm button clicked
+
+00:50:58.602 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+00:50:58.792 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+00:50:58.792 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+00:50:58.792 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+00:50:59.285 | DEBUG    | Continue button clicked

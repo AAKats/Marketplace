@@ -1,0 +1,165 @@
+00:52:58.728 | DEBUG    | New user Signup title is presented
+
+00:52:58.738 | DEBUG    | New user Signup title text is correct
+
+00:52:58.742 | DEBUG    | Signup email field is presented
+
+00:52:58.747 | DEBUG    | Signup name field is presented
+
+00:52:58.787 | DEBUG    | Email signup field filled
+
+00:52:58.814 | DEBUG    | Name signup field filled
+
+00:52:58.847 | DEBUG    | Signup button is clicked
+
+00:52:58.996 | DEBUG    | Account information title is presented
+
+00:52:59.004 | DEBUG    | Account information title text is correct
+
+00:52:59.024 | DEBUG    | Mr radiobutton is presented
+
+00:52:59.028 | DEBUG    | Mrs radiobutton is presented
+
+00:52:59.060 | DEBUG    | Selected MRS title
+
+00:52:59.066 | DEBUG    | Password field is presented
+
+00:52:59.093 | DEBUG    | Password is filled in
+
+00:52:59.101 | DEBUG    | Day of birth list is presented
+
+00:52:59.138 | DEBUG    | Day of birth selected
+
+00:52:59.143 | DEBUG    | Month of birth list is presented
+
+00:52:59.174 | DEBUG    | Month of birth selected
+
+00:52:59.179 | DEBUG    | Year of birth list is presented
+
+00:52:59.210 | DEBUG    | Year of birth selected
+
+00:52:59.210 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+00:52:59.210 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+00:52:59.217 | DEBUG    | First name field is presented
+
+00:52:59.245 | DEBUG    | First name is filled in
+
+00:52:59.251 | DEBUG    | Last name field is presented
+
+00:52:59.279 | DEBUG    | Last name is filled in
+
+00:52:59.286 | DEBUG    | Company field is presented
+
+00:52:59.314 | DEBUG    | Company is filled in
+
+00:52:59.320 | DEBUG    | Address 1 field is presented
+
+00:52:59.352 | DEBUG    | Address 1 is filled in
+
+00:52:59.358 | DEBUG    | Address 2 field is presented
+
+00:52:59.387 | DEBUG    | Address 2 is filled in
+
+00:52:59.427 | DEBUG    | State field is presented
+
+00:52:59.456 | DEBUG    | State is filled in
+
+00:52:59.462 | DEBUG    | City field is presented
+
+00:52:59.489 | DEBUG    | City is filled in
+
+00:52:59.494 | DEBUG    | Zipcode field is presented
+
+00:52:59.520 | DEBUG    | Zipcode is filled in
+
+00:52:59.525 | DEBUG    | Mobile number field is presented
+
+00:52:59.557 | DEBUG    | Mobile number is filled in
+
+00:53:01.904 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+00:53:01.919 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+00:53:01.919 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+00:53:01.924 | DEBUG    | Continue button is presented
+
+00:53:03.015 | DEBUG    | Username is correct Logged in as Kristin
+
+00:53:05.193 | DEBUG    | Product Blue Top added, quantity 1
+
+00:53:06.048 | DEBUG    | Product Blue Top added, quantity 2
+
+00:53:06.899 | DEBUG    | Product Men Tshirt added, quantity 1
+
+00:53:07.944 | DEBUG    | Product Men Tshirt added, quantity 2
+
+00:53:08.504 | DEBUG    | Proceed to checkout button clicked
+
+00:53:08.517 | DEBUG    | Name is correct in the delivery information: Mrs. Kristin Hayes
+
+00:53:08.528 | DEBUG    | Company name is correct in the delivery information: Meyer Inc
+
+00:53:08.538 | DEBUG    | Address 1 is correct in the delivery information: 34735 Joshua Inlet
+
+00:53:08.548 | DEBUG    | Address 2 is correct in the delivery information: Apt. 325
+
+00:53:08.559 | DEBUG    | City is correct in the delivery information: Amytown Rhode Island 45390
+
+00:53:08.569 | DEBUG    | Country is correct in the delivery information: Canada
+
+00:53:08.579 | DEBUG    | Phone is correct in the delivery information: 001-917-523-4911x2129
+
+00:53:08.590 | DEBUG    | Name is correct in the billing information: Mrs. Kristin Hayes
+
+00:53:08.600 | DEBUG    | Company name is correct in the billing information: Meyer Inc
+
+00:53:08.610 | DEBUG    | Address 1 is correct in the billing information: 34735 Joshua Inlet
+
+00:53:08.620 | DEBUG    | Address 2 is correct in the billing information: Apt. 325
+
+00:53:08.630 | DEBUG    | City is correct in the billing information: Amytown Rhode Island 45390
+
+00:53:08.640 | DEBUG    | Country is correct in the billing information: Canada
+
+00:53:08.650 | DEBUG    | Phone is correct in the billing information: 001-917-523-4911x2129
+
+00:53:08.658 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+00:53:08.672 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+00:53:08.678 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+00:53:08.688 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+00:53:08.688 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+00:53:08.706 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+00:53:08.716 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+00:53:08.733 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+00:53:08.742 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+00:53:08.807 | DEBUG    | Comment filled in with: Short start matter expect. Order various fine realize ten work. Bag bit foreign reveal.
+
+00:53:08.962 | DEBUG    | Place order button clicked
+
+00:53:09.002 | DEBUG    | Name on card filled in with: ****
+
+00:53:09.036 | DEBUG    | Card number filled in with: ****4923
+
+00:53:09.172 | DEBUG    | Pay and confirm button clicked
+
+00:53:10.480 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+00:53:10.657 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+00:53:10.658 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+00:53:10.658 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+00:53:11.087 | DEBUG    | Continue button clicked

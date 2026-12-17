@@ -1,0 +1,17 @@
+00:51:57.505 | DEBUG    | Login title is presented
+
+00:51:57.514 | DEBUG    | Login title text is correct
+
+00:51:57.519 | DEBUG    | Login email field is presented
+
+00:51:57.523 | DEBUG    | Password field is presented
+
+00:51:57.562 | DEBUG    | Email filled in
+
+00:51:57.591 | DEBUG    | Password filled in
+
+00:51:57.596 | DEBUG    | Login button is presented
+
+00:51:58.880 | DEBUG    | Login button is clicked
+
+00:51:58.896 | DEBUG    | Username is correct Logged in as Jamie
