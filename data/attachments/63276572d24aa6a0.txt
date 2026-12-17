@@ -1,0 +1,39 @@
+22:44:36.490 | DEBUG    | Main title is presented
+
+22:44:36.505 | DEBUG    | Main title is correct: CONTACT US
+
+22:44:36.509 | DEBUG    | Second title is presented
+
+22:44:36.521 | DEBUG    | Second title is correct: GET IN TOUCH
+
+22:44:36.526 | DEBUG    | Name field is presented
+
+22:44:36.551 | DEBUG    | Name field filled in with: John
+
+22:44:36.556 | DEBUG    | Email field is presented
+
+22:44:36.585 | DEBUG    | Email field filled in with: 63d9d16c_kimberlyjohnson@example.net
+
+22:44:36.590 | DEBUG    | Subject field is presented
+
+22:44:36.611 | DEBUG    | Subject field filled in with: Notice.
+
+22:44:36.616 | DEBUG    | Message field is presented
+
+22:44:36.662 | DEBUG    | Message field filled in with: Both adult half next activity. Baby plant source her before. Republican result nature line sort.
+
+22:44:36.667 | DEBUG    | Upload field is presented
+
+22:44:36.682 | DEBUG    | File uploaded
+
+22:44:36.687 | DEBUG    | Submit button is presented
+
+22:44:36.742 | DEBUG    | Alert is presented
+
+22:44:36.769 | DEBUG    | Success message is presented
+
+22:44:36.769 | DEBUG    | Success message is correct
+
+22:44:36.772 | DEBUG    | Home button is presented
+
+22:44:39.276 | DEBUG    | Home button is clicked

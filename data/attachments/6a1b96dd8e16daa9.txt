@@ -1,0 +1,17 @@
+22:44:41.898 | DEBUG    | Login title is presented
+
+22:44:41.906 | DEBUG    | Login title text is correct
+
+22:44:41.910 | DEBUG    | Login email field is presented
+
+22:44:41.913 | DEBUG    | Password field is presented
+
+22:44:41.944 | DEBUG    | Email filled in
+
+22:44:41.970 | DEBUG    | Password filled in
+
+22:44:41.975 | DEBUG    | Login button is presented
+
+22:44:46.594 | DEBUG    | Login button is clicked
+
+22:44:46.605 | DEBUG    | Username is correct Logged in as Amber

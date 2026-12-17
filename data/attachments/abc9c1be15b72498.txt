@@ -1,0 +1,163 @@
+22:44:08.413 | DEBUG    | New user Signup title is presented
+
+22:44:08.421 | DEBUG    | New user Signup title text is correct
+
+22:44:08.425 | DEBUG    | Signup email field is presented
+
+22:44:08.428 | DEBUG    | Signup name field is presented
+
+22:44:08.461 | DEBUG    | Email signup field filled
+
+22:44:08.484 | DEBUG    | Name signup field filled
+
+22:44:08.511 | DEBUG    | Signup button is clicked
+
+22:44:08.654 | DEBUG    | Account information title is presented
+
+22:44:08.660 | DEBUG    | Account information title text is correct
+
+22:44:08.677 | DEBUG    | Mr radiobutton is presented
+
+22:44:08.680 | DEBUG    | Mrs radiobutton is presented
+
+22:44:08.716 | DEBUG    | Selected MR title
+
+22:44:08.721 | DEBUG    | Password field is presented
+
+22:44:08.743 | DEBUG    | Password is filled in
+
+22:44:08.747 | DEBUG    | Day of birth list is presented
+
+22:44:08.780 | DEBUG    | Day of birth selected
+
+22:44:08.785 | DEBUG    | Month of birth list is presented
+
+22:44:08.810 | DEBUG    | Month of birth selected
+
+22:44:08.814 | DEBUG    | Year of birth list is presented
+
+22:44:08.841 | DEBUG    | Year of birth selected
+
+22:44:08.841 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+22:44:08.869 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+22:44:08.874 | DEBUG    | First name field is presented
+
+22:44:08.894 | DEBUG    | First name is filled in
+
+22:44:08.899 | DEBUG    | Last name field is presented
+
+22:44:08.922 | DEBUG    | Last name is filled in
+
+22:44:08.927 | DEBUG    | Company field is presented
+
+22:44:08.949 | DEBUG    | Company is filled in
+
+22:44:08.955 | DEBUG    | Address 1 field is presented
+
+22:44:08.981 | DEBUG    | Address 1 is filled in
+
+22:44:08.988 | DEBUG    | Address 2 field is presented
+
+22:44:09.010 | DEBUG    | Address 2 is filled in
+
+22:44:09.045 | DEBUG    | State field is presented
+
+22:44:09.070 | DEBUG    | State is filled in
+
+22:44:09.075 | DEBUG    | City field is presented
+
+22:44:09.099 | DEBUG    | City is filled in
+
+22:44:09.110 | DEBUG    | Zipcode field is presented
+
+22:44:09.131 | DEBUG    | Zipcode is filled in
+
+22:44:09.138 | DEBUG    | Mobile number field is presented
+
+22:44:09.161 | DEBUG    | Mobile number is filled in
+
+22:44:09.814 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+22:44:09.827 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+22:44:09.828 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+22:44:09.831 | DEBUG    | Continue button is presented
+
+22:44:10.395 | DEBUG    | Username is correct Logged in as Kelly
+
+22:44:11.267 | DEBUG    | Product Blue Top added, quantity 1
+
+22:44:12.108 | DEBUG    | Product Blue Top added, quantity 2
+
+22:44:12.954 | DEBUG    | Product Men Tshirt added, quantity 1
+
+22:44:13.791 | DEBUG    | Product Men Tshirt added, quantity 2
+
+22:44:14.639 | DEBUG    | Product Sleeveless Dress added, quantity 1
+
+22:44:15.660 | DEBUG    | Product Sleeveless Dress added, quantity 2
+
+22:44:15.915 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+22:44:15.915 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+22:44:15.915 | DEBUG    | Product: Sleeveless Dress found in cart: Blue Top, Men Tshirt, Sleeveless Dress
+
+22:44:15.927 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:44:15.934 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+22:44:15.939 | DEBUG    | Product Sleeveless Dress price in cart: 1000 matches added price: 1000
+
+22:44:15.954 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+22:44:15.962 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+22:44:15.970 | DEBUG    | Product Sleeveless Dress quantity in cart: 2 matches added quantity: 2
+
+22:44:15.987 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+22:44:15.995 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+22:44:16.003 | DEBUG    | Product Sleeveless Dress total in cart: 2000 matches expected total: 2000
+
+22:44:16.218 | DEBUG    | Proceed to checkout button clicked
+
+22:44:16.230 | DEBUG    | Name is correct in the delivery information: Mr. Kelly Jacobs
+
+22:44:16.240 | DEBUG    | Company name is correct in the delivery information: Lewis LLC
+
+22:44:16.249 | DEBUG    | Address 1 is correct in the delivery information: 94278 Monica Mountain
+
+22:44:16.258 | DEBUG    | Address 2 is correct in the delivery information: Apt. 234
+
+22:44:16.267 | DEBUG    | City is correct in the delivery information: East Veronicaburgh North Dakota 42737
+
+22:44:16.275 | DEBUG    | Country is correct in the delivery information: Canada
+
+22:44:16.284 | DEBUG    | Phone is correct in the delivery information: 525-478-1835
+
+22:44:16.292 | DEBUG    | Name is correct in the billing information: Mr. Kelly Jacobs
+
+22:44:16.302 | DEBUG    | Company name is correct in the billing information: Lewis LLC
+
+22:44:16.311 | DEBUG    | Address 1 is correct in the billing information: 94278 Monica Mountain
+
+22:44:16.320 | DEBUG    | Address 2 is correct in the billing information: Apt. 234
+
+22:44:16.328 | DEBUG    | City is correct in the billing information: East Veronicaburgh North Dakota 42737
+
+22:44:16.337 | DEBUG    | Country is correct in the billing information: Canada
+
+22:44:16.345 | DEBUG    | Phone is correct in the billing information: 525-478-1835
+
+22:44:16.552 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+22:44:16.552 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+22:44:16.552 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+22:44:17.181 | DEBUG    | Continue button clicked

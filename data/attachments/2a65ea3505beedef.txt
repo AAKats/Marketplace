@@ -1,0 +1,75 @@
+22:46:05.360 | DEBUG    | New user details:
+
+22:46:05.360 | DEBUG    |   name: Matthew
+
+22:46:05.360 | DEBUG    |   email: b918c985_trevornewton@example.org
+
+22:46:05.360 | DEBUG    |   title: Mrs
+
+22:46:05.360 | DEBUG    |   birth_day: 6
+
+22:46:05.360 | DEBUG    |   birth_month: 3
+
+22:46:05.360 | DEBUG    |   birth_year: 1954
+
+22:46:05.360 | DEBUG    |   firstname: Matthew
+
+22:46:05.360 | DEBUG    |   lastname: Pope
+
+22:46:05.360 | DEBUG    |   company: Butler-Rowe
+
+22:46:05.360 | DEBUG    |   address1: 23028 Jessica Extensions Apt. 395
+
+22:46:05.360 | DEBUG    |   address2: Suite 409
+
+22:46:05.360 | DEBUG    |   country: Israel
+
+22:46:05.360 | DEBUG    |   state: Washington
+
+22:46:05.360 | DEBUG    |   city: East Rebekah
+
+22:46:05.360 | DEBUG    |   zipcode: 11367
+
+22:46:05.474 | DEBUG    | Status code correct: 200
+
+22:46:05.474 | DEBUG    | ResponseCode correct: 201
+
+22:46:05.474 | DEBUG    | Response message correct: "User created!"
+
+22:46:05.474 | DEBUG    | Updated user details:
+
+22:46:05.474 | DEBUG    |   name: Matthew
+
+22:46:05.474 | DEBUG    |   email: b918c985_trevornewton@example.org
+
+22:46:05.474 | DEBUG    |   title: Mrs
+
+22:46:05.474 | DEBUG    |   birth_day: 6
+
+22:46:05.474 | DEBUG    |   birth_month: 3
+
+22:46:05.474 | DEBUG    |   birth_year: 1954
+
+22:46:05.474 | DEBUG    |   firstname: Matthew
+
+22:46:05.474 | DEBUG    |   lastname: Pope
+
+22:46:05.474 | DEBUG    |   company: Butler-Rowe
+
+22:46:05.474 | DEBUG    |   address1: 23028 Jessica Extensions Apt. 395
+
+22:46:05.474 | DEBUG    |   address2: Suite 409
+
+22:46:05.474 | DEBUG    |   country: Israel
+
+22:46:05.474 | DEBUG    |   state: Washington
+
+22:46:05.475 | DEBUG    |   city: East Rebekah
+
+22:46:05.476 | DEBUG    |   zipcode: 11367
+
+22:46:05.557 | DEBUG    | Status code correct: 200
+
+22:46:05.557 | DEBUG    | ResponseCode correct: 200
+
+22:46:05.557 | DEBUG    | Response message correct: "User updated!"

@@ -1,7 +1,0 @@
-00:52:28.710 | DEBUG    | Text is correct: SUBSCRIPTION
-
-00:52:28.761 | DEBUG    | Email filled in with "00d194d9_mckenzieashley@example.net"
-
-00:52:28.805 | DEBUG    | Subscribe button is clicked
-
-00:52:28.825 | DEBUG    | Text is correct: You have been successfully subscribed!
