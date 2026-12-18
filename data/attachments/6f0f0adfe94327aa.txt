@@ -1,0 +1,31 @@
+22:43:53.925 | DEBUG    | Status code correct: 200
+
+22:43:53.926 | DEBUG    | ResponseCode correct: 200
+
+22:43:53.926 | DEBUG    | ResponseCode correct: 200
+
+22:43:53.926 | DEBUG    | Response contains key: "products"
+
+22:43:53.926 | DEBUG    | Products list length correct: 6
+
+22:43:53.926 | DEBUG    | Product with id = 2 contains field: "id"
+
+22:43:53.926 | DEBUG    | Product with id = 2 contains field: "name"
+
+22:43:53.926 | DEBUG    | Product with id = 2 contains field: "price"
+
+22:43:53.926 | DEBUG    | Product with id = 2 contains field: "brand"
+
+22:43:53.926 | DEBUG    | Product with id = 2 contains field: "category"
+
+22:43:53.926 | DEBUG    | Product name: "Men Tshirt" contains search term: tshirt
+
+22:43:53.927 | DEBUG    | Product with id = 28 contains field: "id"
+
+22:43:53.927 | DEBUG    | Product with id = 28 contains field: "name"
+
+22:43:53.927 | DEBUG    | Product with id = 28 contains field: "price"
+
+22:43:53.927 | DEBUG    | Product with id = 28 contains field: "brand"
+
+22:43:53.927 | DEBUG    | Product with id = 28 contains field: "category"

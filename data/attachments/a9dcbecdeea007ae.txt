@@ -1,0 +1,75 @@
+22:44:36.007 | DEBUG    | New user details:
+
+22:44:36.007 | DEBUG    |   name: Katrina
+
+22:44:36.007 | DEBUG    |   email: 6e64ab3e_mccoybridget@example.org
+
+22:44:36.007 | DEBUG    |   title: Mr
+
+22:44:36.007 | DEBUG    |   birth_day: 28
+
+22:44:36.007 | DEBUG    |   birth_month: 1
+
+22:44:36.007 | DEBUG    |   birth_year: 1906
+
+22:44:36.007 | DEBUG    |   firstname: Katrina
+
+22:44:36.007 | DEBUG    |   lastname: Baker
+
+22:44:36.007 | DEBUG    |   company: Wilkins, Hamilton and Price
+
+22:44:36.008 | DEBUG    |   address1: 967 Arthur Prairie Suite 917
+
+22:44:36.008 | DEBUG    |   address2: Suite 803
+
+22:44:36.008 | DEBUG    |   country: Israel
+
+22:44:36.008 | DEBUG    |   state: Kansas
+
+22:44:36.008 | DEBUG    |   city: Port Taylorview
+
+22:44:36.008 | DEBUG    |   zipcode: 81397
+
+22:44:36.136 | DEBUG    | Status code correct: 200
+
+22:44:36.137 | DEBUG    | ResponseCode correct: 201
+
+22:44:36.137 | DEBUG    | Response message correct: "User created!"
+
+22:44:36.137 | DEBUG    | Updated user details:
+
+22:44:36.137 | DEBUG    |   name: Katrina
+
+22:44:36.137 | DEBUG    |   email: 6e64ab3e_mccoybridget@example.org
+
+22:44:36.137 | DEBUG    |   title: Mr
+
+22:44:36.137 | DEBUG    |   birth_day: 28
+
+22:44:36.137 | DEBUG    |   birth_month: 1
+
+22:44:36.137 | DEBUG    |   birth_year: 1906
+
+22:44:36.137 | DEBUG    |   firstname: Katrina
+
+22:44:36.137 | DEBUG    |   lastname: Baker
+
+22:44:36.137 | DEBUG    |   company: Wilkins, Hamilton and Price
+
+22:44:36.137 | DEBUG    |   address1: 967 Arthur Prairie Suite 917
+
+22:44:36.137 | DEBUG    |   address2: Suite 803
+
+22:44:36.137 | DEBUG    |   country: Israel
+
+22:44:36.137 | DEBUG    |   state: Kansas
+
+22:44:36.137 | DEBUG    |   city: Port Taylorview
+
+22:44:36.139 | DEBUG    |   zipcode: 81397
+
+22:44:36.296 | DEBUG    | Status code correct: 200
+
+22:44:36.296 | DEBUG    | ResponseCode correct: 200
+
+22:44:36.296 | DEBUG    | Response message correct: "User updated!"

@@ -1,0 +1,37 @@
+22:44:35.518 | DEBUG    | New user details:
+
+22:44:35.518 | DEBUG    |   name: Christopher
+
+22:44:35.518 | DEBUG    |   email: 98210706_gonzalezjulian@example.org
+
+22:44:35.518 | DEBUG    |   title: Mrs
+
+22:44:35.518 | DEBUG    |   birth_day: 10
+
+22:44:35.519 | DEBUG    |   birth_month: 9
+
+22:44:35.519 | DEBUG    |   birth_year: 2020
+
+22:44:35.519 | DEBUG    |   firstname: Christopher
+
+22:44:35.519 | DEBUG    |   lastname: Scott
+
+22:44:35.519 | DEBUG    |   company: Church-Cain
+
+22:44:35.519 | DEBUG    |   address1: 47449 Baker Brook Suite 905
+
+22:44:35.519 | DEBUG    |   address2: Suite 397
+
+22:44:35.519 | DEBUG    |   country: United States
+
+22:44:35.519 | DEBUG    |   state: Michigan
+
+22:44:35.519 | DEBUG    |   city: Barreraborough
+
+22:44:35.519 | DEBUG    |   zipcode: 96237
+
+22:44:35.698 | DEBUG    | Status code correct: 200
+
+22:44:35.698 | DEBUG    | ResponseCode correct: 201
+
+22:44:35.698 | DEBUG    | Response message correct: "User created!"

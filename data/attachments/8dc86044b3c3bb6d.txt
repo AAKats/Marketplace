@@ -1,0 +1,165 @@
+22:44:22.034 | DEBUG    | New user Signup title is presented
+
+22:44:22.046 | DEBUG    | New user Signup title text is correct
+
+22:44:22.052 | DEBUG    | Signup email field is presented
+
+22:44:22.059 | DEBUG    | Signup name field is presented
+
+22:44:22.111 | DEBUG    | Email signup field filled
+
+22:44:22.147 | DEBUG    | Name signup field filled
+
+22:44:22.188 | DEBUG    | Signup button is clicked
+
+22:44:22.389 | DEBUG    | Account information title is presented
+
+22:44:22.398 | DEBUG    | Account information title text is correct
+
+22:44:22.423 | DEBUG    | Mr radiobutton is presented
+
+22:44:22.429 | DEBUG    | Mrs radiobutton is presented
+
+22:44:22.469 | DEBUG    | Selected MR title
+
+22:44:22.476 | DEBUG    | Password field is presented
+
+22:44:22.514 | DEBUG    | Password is filled in
+
+22:44:22.521 | DEBUG    | Day of birth list is presented
+
+22:44:22.570 | DEBUG    | Day of birth selected
+
+22:44:22.577 | DEBUG    | Month of birth list is presented
+
+22:44:22.615 | DEBUG    | Month of birth selected
+
+22:44:22.621 | DEBUG    | Year of birth list is presented
+
+22:44:22.659 | DEBUG    | Year of birth selected
+
+22:44:22.660 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+22:44:22.660 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+22:44:22.666 | DEBUG    | First name field is presented
+
+22:44:22.701 | DEBUG    | First name is filled in
+
+22:44:22.708 | DEBUG    | Last name field is presented
+
+22:44:22.743 | DEBUG    | Last name is filled in
+
+22:44:22.749 | DEBUG    | Company field is presented
+
+22:44:22.794 | DEBUG    | Company is filled in
+
+22:44:22.801 | DEBUG    | Address 1 field is presented
+
+22:44:22.848 | DEBUG    | Address 1 is filled in
+
+22:44:22.854 | DEBUG    | Address 2 field is presented
+
+22:44:22.890 | DEBUG    | Address 2 is filled in
+
+22:44:22.936 | DEBUG    | State field is presented
+
+22:44:22.971 | DEBUG    | State is filled in
+
+22:44:22.978 | DEBUG    | City field is presented
+
+22:44:23.015 | DEBUG    | City is filled in
+
+22:44:23.022 | DEBUG    | Zipcode field is presented
+
+22:44:23.054 | DEBUG    | Zipcode is filled in
+
+22:44:23.061 | DEBUG    | Mobile number field is presented
+
+22:44:23.102 | DEBUG    | Mobile number is filled in
+
+22:44:23.767 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+22:44:23.788 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+22:44:23.788 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+22:44:23.794 | DEBUG    | Continue button is presented
+
+22:44:24.534 | DEBUG    | Username is correct Logged in as Phillip
+
+22:44:26.745 | DEBUG    | Product Blue Top added, quantity 1
+
+22:44:27.614 | DEBUG    | Product Blue Top added, quantity 2
+
+22:44:28.501 | DEBUG    | Product Men Tshirt added, quantity 1
+
+22:44:30.196 | DEBUG    | Product Men Tshirt added, quantity 2
+
+22:44:31.060 | DEBUG    | Proceed to checkout button clicked
+
+22:44:31.075 | DEBUG    | Name is correct in the delivery information: Mr. Phillip Smith
+
+22:44:31.088 | DEBUG    | Company name is correct in the delivery information: Hickman, Forbes and Smith
+
+22:44:31.101 | DEBUG    | Address 1 is correct in the delivery information: 314 Campbell Stravenue Apt. 937
+
+22:44:31.114 | DEBUG    | Address 2 is correct in the delivery information: Suite 992
+
+22:44:31.127 | DEBUG    | City is correct in the delivery information: Adrienneland New York 89689
+
+22:44:31.140 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+22:44:31.153 | DEBUG    | Phone is correct in the delivery information: 001-583-801-1601x699
+
+22:44:31.166 | DEBUG    | Name is correct in the billing information: Mr. Phillip Smith
+
+22:44:31.178 | DEBUG    | Company name is correct in the billing information: Hickman, Forbes and Smith
+
+22:44:31.191 | DEBUG    | Address 1 is correct in the billing information: 314 Campbell Stravenue Apt. 937
+
+22:44:31.204 | DEBUG    | Address 2 is correct in the billing information: Suite 992
+
+22:44:31.216 | DEBUG    | City is correct in the billing information: Adrienneland New York 89689
+
+22:44:31.229 | DEBUG    | Country is correct in the billing information: New Zealand
+
+22:44:31.241 | DEBUG    | Phone is correct in the billing information: 001-583-801-1601x699
+
+22:44:31.252 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+22:44:31.271 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:44:31.279 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+22:44:31.291 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+22:44:31.291 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+22:44:31.314 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+22:44:31.327 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+22:44:31.349 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+22:44:31.362 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+22:44:31.429 | DEBUG    | Comment filled in with: Military moment push continue. Ball single including woman.
+
+22:44:31.722 | DEBUG    | Place order button clicked
+
+22:44:31.770 | DEBUG    | Name on card filled in with: ****
+
+22:44:31.816 | DEBUG    | Card number filled in with: ****9460
+
+22:44:31.989 | DEBUG    | Pay and confirm button clicked
+
+22:44:33.445 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+22:44:33.697 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+22:44:33.697 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+22:44:33.697 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+22:44:34.203 | DEBUG    | Continue button clicked

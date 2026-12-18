@@ -1,0 +1,17 @@
+22:43:18.780 | DEBUG    | Login title is presented
+
+22:43:18.791 | DEBUG    | Login title text is correct
+
+22:43:18.797 | DEBUG    | Login email field is presented
+
+22:43:18.802 | DEBUG    | Password field is presented
+
+22:43:18.851 | DEBUG    | Email filled in
+
+22:43:18.889 | DEBUG    | Password filled in
+
+22:43:18.896 | DEBUG    | Login button is presented
+
+22:43:18.934 | DEBUG    | Login button is clicked
+
+22:43:20.532 | DEBUG    | Username is correct Logged in as Karen

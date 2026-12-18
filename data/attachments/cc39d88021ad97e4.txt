@@ -1,0 +1,49 @@
+22:42:32.040 | DEBUG    | Search field is presented
+
+22:42:32.078 | DEBUG    | Search field is filled in with: "Blue Top"
+
+22:42:32.086 | DEBUG    | Search button is presented
+
+22:42:32.492 | DEBUG    | Search button is clicked
+
+22:42:32.509 | DEBUG    | Title is presented
+
+22:42:32.509 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+22:42:32.513 | DEBUG    | 1 products found
+
+22:42:32.518 | DEBUG    | "Blue Top" product found, and contains "Blue Top"
+
+22:42:33.811 | DEBUG    | Product Blue Top added, quantity 1
+
+22:42:34.242 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+22:42:34.261 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:42:34.283 | DEBUG    | Product Blue Top quantity in cart: 1 matches added quantity: 1
+
+22:42:34.305 | DEBUG    | Product Blue Top total in cart: 500 matches expected total: 500
+
+22:42:34.539 | DEBUG    | Login email field is presented
+
+22:42:34.545 | DEBUG    | Password field is presented
+
+22:42:34.590 | DEBUG    | Email filled in
+
+22:42:34.626 | DEBUG    | Password filled in
+
+22:42:34.634 | DEBUG    | Login button is presented
+
+22:42:34.670 | DEBUG    | Login button is clicked
+
+22:42:36.504 | DEBUG    | Product: Blue Top found in cart: Blue Top
+
+22:42:36.520 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:42:36.540 | DEBUG    | Product Blue Top quantity in cart: 1 matches added quantity: 1
+
+22:42:36.559 | DEBUG    | Product Blue Top total in cart: 500 matches expected total: 500
+
+22:42:41.183 | DEBUG    | All products deleted
+
+22:42:41.192 | DEBUG    | Empty cart text correct: Cart is empty!

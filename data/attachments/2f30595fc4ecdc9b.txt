@@ -1,0 +1,39 @@
+22:43:15.108 | DEBUG    | Main title is presented
+
+22:43:15.129 | DEBUG    | Main title is correct: CONTACT US
+
+22:43:15.135 | DEBUG    | Second title is presented
+
+22:43:15.152 | DEBUG    | Second title is correct: GET IN TOUCH
+
+22:43:15.159 | DEBUG    | Name field is presented
+
+22:43:15.198 | DEBUG    | Name field filled in with: Cynthia
+
+22:43:15.205 | DEBUG    | Email field is presented
+
+22:43:15.254 | DEBUG    | Email field filled in with: 6744f868_zacharyrussell@example.com
+
+22:43:15.262 | DEBUG    | Subject field is presented
+
+22:43:15.298 | DEBUG    | Subject field filled in with: How price.
+
+22:43:15.305 | DEBUG    | Message field is presented
+
+22:43:15.387 | DEBUG    | Message field filled in with: Unit rule charge power this which speech. Think himself range ahead media worker. Yes stuff upon.
+
+22:43:15.395 | DEBUG    | Upload field is presented
+
+22:43:15.415 | DEBUG    | File uploaded
+
+22:43:15.421 | DEBUG    | Submit button is presented
+
+22:43:15.497 | DEBUG    | Alert is presented
+
+22:43:15.529 | DEBUG    | Success message is presented
+
+22:43:15.530 | DEBUG    | Success message is correct
+
+22:43:15.535 | DEBUG    | Home button is presented
+
+22:43:16.529 | DEBUG    | Home button is clicked

@@ -1,0 +1,19 @@
+22:43:34.873 | DEBUG    | Login title is presented
+
+22:43:34.884 | DEBUG    | Login title text is correct
+
+22:43:34.891 | DEBUG    | Login email field is presented
+
+22:43:34.897 | DEBUG    | Password field is presented
+
+22:43:34.944 | DEBUG    | Email filled in
+
+22:43:34.984 | DEBUG    | Password filled in
+
+22:43:34.990 | DEBUG    | Login button is presented
+
+22:43:35.206 | DEBUG    | Login button is clicked
+
+22:43:35.213 | DEBUG    | Error is presented
+
+22:43:35.222 | DEBUG    | Error message is correct: Your email or password is incorrect!
