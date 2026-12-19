@@ -1,0 +1,137 @@
+22:00:41.838 | DEBUG    | New user Signup title is presented
+
+22:00:41.847 | DEBUG    | New user Signup title text is correct
+
+22:00:41.852 | DEBUG    | Signup email field is presented
+
+22:00:41.856 | DEBUG    | Signup name field is presented
+
+22:00:41.894 | DEBUG    | Email signup field filled
+
+22:00:41.921 | DEBUG    | Name signup field filled
+
+22:00:42.109 | DEBUG    | Signup button is clicked
+
+22:00:42.121 | DEBUG    | Account information title is presented
+
+22:00:42.128 | DEBUG    | Account information title text is correct
+
+22:00:42.148 | DEBUG    | Mr radiobutton is presented
+
+22:00:42.152 | DEBUG    | Mrs radiobutton is presented
+
+22:00:42.182 | DEBUG    | Selected MRS title
+
+22:00:42.188 | DEBUG    | Password field is presented
+
+22:00:42.220 | DEBUG    | Password is filled in
+
+22:00:42.226 | DEBUG    | Day of birth list is presented
+
+22:00:42.263 | DEBUG    | Day of birth selected
+
+22:00:42.269 | DEBUG    | Month of birth list is presented
+
+22:00:42.299 | DEBUG    | Month of birth selected
+
+22:00:42.304 | DEBUG    | Year of birth list is presented
+
+22:00:42.334 | DEBUG    | Year of birth selected
+
+22:00:42.335 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+22:00:42.367 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+22:00:42.372 | DEBUG    | First name field is presented
+
+22:00:42.399 | DEBUG    | First name is filled in
+
+22:00:42.405 | DEBUG    | Last name field is presented
+
+22:00:42.432 | DEBUG    | Last name is filled in
+
+22:00:42.437 | DEBUG    | Company field is presented
+
+22:00:42.466 | DEBUG    | Company is filled in
+
+22:00:42.471 | DEBUG    | Address 1 field is presented
+
+22:00:42.503 | DEBUG    | Address 1 is filled in
+
+22:00:42.508 | DEBUG    | Address 2 field is presented
+
+22:00:42.535 | DEBUG    | Address 2 is filled in
+
+22:00:42.572 | DEBUG    | State field is presented
+
+22:00:42.602 | DEBUG    | State is filled in
+
+22:00:42.607 | DEBUG    | City field is presented
+
+22:00:42.636 | DEBUG    | City is filled in
+
+22:00:42.641 | DEBUG    | Zipcode field is presented
+
+22:00:42.667 | DEBUG    | Zipcode is filled in
+
+22:00:42.672 | DEBUG    | Mobile number field is presented
+
+22:00:42.702 | DEBUG    | Mobile number is filled in
+
+22:00:43.520 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+22:00:43.536 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+22:00:43.536 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+22:00:43.541 | DEBUG    | Continue button is presented
+
+22:00:44.476 | DEBUG    | Username is correct Logged in as Valerie
+
+22:00:46.475 | DEBUG    | Product Blue Top added, quantity 1
+
+22:00:56.925 | DEBUG    | Product Blue Top added, quantity 2
+
+22:00:57.785 | DEBUG    | Product Men Tshirt added, quantity 1
+
+22:00:58.869 | DEBUG    | Product Men Tshirt added, quantity 2
+
+22:00:59.452 | DEBUG    | Proceed to checkout button clicked
+
+22:00:59.466 | DEBUG    | Name is correct in the delivery information: Mrs. Valerie Glover
+
+22:00:59.476 | DEBUG    | Company name is correct in the delivery information: Castillo LLC
+
+22:00:59.486 | DEBUG    | Address 1 is correct in the delivery information: 45156 Wilkins Gateway
+
+22:00:59.496 | DEBUG    | Address 2 is correct in the delivery information: Suite 458
+
+22:00:59.507 | DEBUG    | City is correct in the delivery information: Port Monique South Carolina 53980
+
+22:00:59.517 | DEBUG    | Country is correct in the delivery information: United States
+
+22:00:59.527 | DEBUG    | Phone is correct in the delivery information: 346.410.4339x04267
+
+22:00:59.538 | DEBUG    | Name is correct in the billing information: Mrs. Valerie Glover
+
+22:00:59.549 | DEBUG    | Company name is correct in the billing information: Castillo LLC
+
+22:00:59.559 | DEBUG    | Address 1 is correct in the billing information: 45156 Wilkins Gateway
+
+22:00:59.570 | DEBUG    | Address 2 is correct in the billing information: Suite 458
+
+22:00:59.581 | DEBUG    | City is correct in the billing information: Port Monique South Carolina 53980
+
+22:00:59.591 | DEBUG    | Country is correct in the billing information: United States
+
+22:00:59.603 | DEBUG    | Phone is correct in the billing information: 346.410.4339x04267
+
+22:00:59.611 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+22:00:59.627 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:00:59.634 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+22:00:59.643 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+22:00:59.643 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt

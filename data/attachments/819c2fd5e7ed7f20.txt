@@ -1,0 +1,43 @@
+22:01:00.699 | DEBUG    | New user details:
+
+22:01:00.699 | DEBUG    |   name: Christina
+
+22:01:00.699 | DEBUG    |   email: 3c8e62a5_christina41@example.org
+
+22:01:00.699 | DEBUG    |   title: Mrs
+
+22:01:00.699 | DEBUG    |   birth_day: 17
+
+22:01:00.699 | DEBUG    |   birth_month: 9
+
+22:01:00.699 | DEBUG    |   birth_year: 2009
+
+22:01:00.699 | DEBUG    |   firstname: Christina
+
+22:01:00.699 | DEBUG    |   lastname: Schwartz
+
+22:01:00.699 | DEBUG    |   company: Hernandez PLC
+
+22:01:00.699 | DEBUG    |   address1: 11665 Julie Locks
+
+22:01:00.699 | DEBUG    |   address2: Apt. 635
+
+22:01:00.699 | DEBUG    |   country: Canada
+
+22:01:00.699 | DEBUG    |   state: Louisiana
+
+22:01:00.699 | DEBUG    |   city: North Brittany
+
+22:01:00.699 | DEBUG    |   zipcode: 16080
+
+22:01:00.830 | DEBUG    | Status code correct: 200
+
+22:01:00.830 | DEBUG    | ResponseCode correct: 201
+
+22:01:00.830 | DEBUG    | Response message correct: "User created!"
+
+22:01:00.994 | DEBUG    | Status code correct: 200
+
+22:01:00.994 | DEBUG    | ResponseCode correct: 200
+
+22:01:00.994 | DEBUG    | Response message correct: "Account deleted!"

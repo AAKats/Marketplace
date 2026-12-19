@@ -1,0 +1,169 @@
+21:58:32.782 | DEBUG    | Product Blue Top added, quantity 1
+
+21:58:33.639 | DEBUG    | Product Blue Top added, quantity 2
+
+21:58:34.487 | DEBUG    | Product Men Tshirt added, quantity 1
+
+21:58:35.753 | DEBUG    | Product Men Tshirt added, quantity 2
+
+21:58:36.084 | DEBUG    | Proceed to checkout button clicked
+
+21:58:36.282 | DEBUG    | Register via modal button clicked
+
+21:58:36.291 | DEBUG    | New user Signup title is presented
+
+21:58:36.298 | DEBUG    | New user Signup title text is correct
+
+21:58:36.302 | DEBUG    | Signup email field is presented
+
+21:58:36.306 | DEBUG    | Signup name field is presented
+
+21:58:36.344 | DEBUG    | Email signup field filled
+
+21:58:36.374 | DEBUG    | Name signup field filled
+
+21:58:36.566 | DEBUG    | Signup button is clicked
+
+21:58:36.577 | DEBUG    | Account information title is presented
+
+21:58:36.583 | DEBUG    | Account information title text is correct
+
+21:58:36.605 | DEBUG    | Mr radiobutton is presented
+
+21:58:36.610 | DEBUG    | Mrs radiobutton is presented
+
+21:58:36.640 | DEBUG    | Selected MR title
+
+21:58:36.645 | DEBUG    | Password field is presented
+
+21:58:36.694 | DEBUG    | Password is filled in
+
+21:58:36.699 | DEBUG    | Day of birth list is presented
+
+21:58:36.734 | DEBUG    | Day of birth selected
+
+21:58:36.739 | DEBUG    | Month of birth list is presented
+
+21:58:36.767 | DEBUG    | Month of birth selected
+
+21:58:36.773 | DEBUG    | Year of birth list is presented
+
+21:58:36.803 | DEBUG    | Year of birth selected
+
+21:58:36.836 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+21:58:36.868 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+21:58:36.874 | DEBUG    | First name field is presented
+
+21:58:36.899 | DEBUG    | First name is filled in
+
+21:58:36.905 | DEBUG    | Last name field is presented
+
+21:58:36.932 | DEBUG    | Last name is filled in
+
+21:58:36.938 | DEBUG    | Company field is presented
+
+21:58:36.969 | DEBUG    | Company is filled in
+
+21:58:36.974 | DEBUG    | Address 1 field is presented
+
+21:58:37.009 | DEBUG    | Address 1 is filled in
+
+21:58:37.015 | DEBUG    | Address 2 field is presented
+
+21:58:37.043 | DEBUG    | Address 2 is filled in
+
+21:58:37.081 | DEBUG    | State field is presented
+
+21:58:37.108 | DEBUG    | State is filled in
+
+21:58:37.113 | DEBUG    | City field is presented
+
+21:58:37.143 | DEBUG    | City is filled in
+
+21:58:37.148 | DEBUG    | Zipcode field is presented
+
+21:58:37.173 | DEBUG    | Zipcode is filled in
+
+21:58:37.178 | DEBUG    | Mobile number field is presented
+
+21:58:37.206 | DEBUG    | Mobile number is filled in
+
+21:58:38.261 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+21:58:38.278 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+21:58:38.278 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+21:58:38.283 | DEBUG    | Continue button is presented
+
+21:58:38.931 | DEBUG    | Username is correct Logged in as Jeffrey
+
+21:58:39.741 | DEBUG    | Proceed to checkout button clicked
+
+21:58:39.755 | DEBUG    | Name is correct in the delivery information: Mr. Jeffrey Thompson
+
+21:58:39.766 | DEBUG    | Company name is correct in the delivery information: Harris-Nelson
+
+21:58:39.776 | DEBUG    | Address 1 is correct in the delivery information: 37410 Nathan Rue Apt. 342
+
+21:58:39.787 | DEBUG    | Address 2 is correct in the delivery information: Apt. 405
+
+21:58:39.797 | DEBUG    | City is correct in the delivery information: Port Annaborough Louisiana 06885
+
+21:58:39.807 | DEBUG    | Country is correct in the delivery information: Canada
+
+21:58:39.817 | DEBUG    | Phone is correct in the delivery information: 209.870.2976
+
+21:58:39.827 | DEBUG    | Name is correct in the billing information: Mr. Jeffrey Thompson
+
+21:58:39.838 | DEBUG    | Company name is correct in the billing information: Harris-Nelson
+
+21:58:39.847 | DEBUG    | Address 1 is correct in the billing information: 37410 Nathan Rue Apt. 342
+
+21:58:39.858 | DEBUG    | Address 2 is correct in the billing information: Apt. 405
+
+21:58:39.868 | DEBUG    | City is correct in the billing information: Port Annaborough Louisiana 06885
+
+21:58:39.878 | DEBUG    | Country is correct in the billing information: Canada
+
+21:58:39.889 | DEBUG    | Phone is correct in the billing information: 209.870.2976
+
+21:58:39.897 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+21:58:39.913 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+21:58:39.920 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+21:58:39.930 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+21:58:39.930 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+21:58:39.948 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+21:58:39.958 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+21:58:39.977 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+21:58:39.988 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+21:58:40.049 | DEBUG    | Comment filled in with: While look authority fall eat check rest. Standard important politics become.
+
+21:58:40.243 | DEBUG    | Place order button clicked
+
+21:58:40.289 | DEBUG    | Name on card filled in with: ****
+
+21:58:40.357 | DEBUG    | Card number filled in with: ****1456
+
+21:58:42.009 | DEBUG    | Pay and confirm button clicked
+
+21:58:42.038 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+21:58:42.260 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+21:58:42.260 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+21:58:42.260 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+21:58:42.789 | DEBUG    | Continue button clicked

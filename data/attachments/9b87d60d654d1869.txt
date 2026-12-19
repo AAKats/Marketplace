@@ -1,0 +1,39 @@
+21:59:34.403 | DEBUG    | Main title is presented
+
+21:59:34.420 | DEBUG    | Main title is correct: CONTACT US
+
+21:59:34.425 | DEBUG    | Second title is presented
+
+21:59:34.439 | DEBUG    | Second title is correct: GET IN TOUCH
+
+21:59:34.445 | DEBUG    | Name field is presented
+
+21:59:34.475 | DEBUG    | Name field filled in with: Brian
+
+21:59:34.481 | DEBUG    | Email field is presented
+
+21:59:34.519 | DEBUG    | Email field filled in with: c90845d6_garychristensen@example.net
+
+21:59:34.525 | DEBUG    | Subject field is presented
+
+21:59:34.552 | DEBUG    | Subject field filled in with: Necessary.
+
+21:59:34.559 | DEBUG    | Message field is presented
+
+21:59:34.610 | DEBUG    | Message field filled in with: About event hard region guy spend. Push expect similar either from.
+
+21:59:34.616 | DEBUG    | Upload field is presented
+
+21:59:34.637 | DEBUG    | File uploaded
+
+21:59:34.642 | DEBUG    | Submit button is presented
+
+21:59:34.706 | DEBUG    | Alert is presented
+
+21:59:34.733 | DEBUG    | Success message is presented
+
+21:59:34.733 | DEBUG    | Success message is correct
+
+21:59:34.738 | DEBUG    | Home button is presented
+
+21:59:35.278 | DEBUG    | Home button is clicked

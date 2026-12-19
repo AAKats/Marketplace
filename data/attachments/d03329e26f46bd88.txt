@@ -1,0 +1,11 @@
+22:00:09.834 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+22:00:09.876 | DEBUG    | Review name field filled in with "Dalton Sanchez"
+
+22:00:09.919 | DEBUG    | Review email field filled in with "f2a074b8_joanne87@example.com"
+
+22:00:09.982 | DEBUG    | Review message field filled in with "Word day address offer possible improve red. Gas accept hand region agree court social."
+
+22:00:10.019 | DEBUG    | Submit review button clicked
+
+22:00:10.038 | DEBUG    | Success review message is displayed
