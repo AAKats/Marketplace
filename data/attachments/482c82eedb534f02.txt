@@ -1,0 +1,5 @@
+22:15:36.827 | DEBUG    | Status code correct: 200
+
+22:15:36.827 | DEBUG    | ResponseCode correct: 405
+
+22:15:36.827 | DEBUG    | Response message correct: "This request method is not supported."

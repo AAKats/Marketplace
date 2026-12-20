@@ -1,0 +1,39 @@
+22:14:58.331 | DEBUG    | Main title is presented
+
+22:14:58.346 | DEBUG    | Main title is correct: CONTACT US
+
+22:14:58.352 | DEBUG    | Second title is presented
+
+22:14:58.362 | DEBUG    | Second title is correct: GET IN TOUCH
+
+22:14:58.367 | DEBUG    | Name field is presented
+
+22:14:58.392 | DEBUG    | Name field filled in with: Tiffany
+
+22:14:58.397 | DEBUG    | Email field is presented
+
+22:14:58.426 | DEBUG    | Email field filled in with: 15080cc2_natalie80@example.com
+
+22:14:58.432 | DEBUG    | Subject field is presented
+
+22:14:58.454 | DEBUG    | Subject field filled in with: Night.
+
+22:14:58.460 | DEBUG    | Message field is presented
+
+22:14:58.509 | DEBUG    | Message field filled in with: Value keep activity trial never do form. Town him response culture they. Experience theory I land.
+
+22:14:58.514 | DEBUG    | Upload field is presented
+
+22:14:58.533 | DEBUG    | File uploaded
+
+22:14:58.538 | DEBUG    | Submit button is presented
+
+22:14:58.599 | DEBUG    | Alert is presented
+
+22:14:58.624 | DEBUG    | Success message is presented
+
+22:14:58.624 | DEBUG    | Success message is correct
+
+22:14:58.628 | DEBUG    | Home button is presented
+
+22:14:59.144 | DEBUG    | Home button is clicked

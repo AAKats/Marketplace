@@ -1,0 +1,97 @@
+22:16:00.503 | DEBUG    | New user Signup title is presented
+
+22:16:00.511 | DEBUG    | New user Signup title text is correct
+
+22:16:00.516 | DEBUG    | Signup email field is presented
+
+22:16:00.520 | DEBUG    | Signup name field is presented
+
+22:16:00.553 | DEBUG    | Email signup field filled
+
+22:16:00.575 | DEBUG    | Name signup field filled
+
+22:16:00.605 | DEBUG    | Signup button is clicked
+
+22:16:01.131 | DEBUG    | Account information title is presented
+
+22:16:01.136 | DEBUG    | Account information title text is correct
+
+22:16:01.153 | DEBUG    | Mr radiobutton is presented
+
+22:16:01.157 | DEBUG    | Mrs radiobutton is presented
+
+22:16:01.184 | DEBUG    | Selected MRS title
+
+22:16:01.189 | DEBUG    | Password field is presented
+
+22:16:01.215 | DEBUG    | Password is filled in
+
+22:16:01.220 | DEBUG    | Day of birth list is presented
+
+22:16:01.251 | DEBUG    | Day of birth selected
+
+22:16:01.255 | DEBUG    | Month of birth list is presented
+
+22:16:01.281 | DEBUG    | Month of birth selected
+
+22:16:01.286 | DEBUG    | Year of birth list is presented
+
+22:16:01.312 | DEBUG    | Year of birth selected
+
+22:16:01.341 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+22:16:01.341 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+22:16:01.354 | DEBUG    | First name field is presented
+
+22:16:01.377 | DEBUG    | First name is filled in
+
+22:16:01.384 | DEBUG    | Last name field is presented
+
+22:16:01.407 | DEBUG    | Last name is filled in
+
+22:16:01.412 | DEBUG    | Company field is presented
+
+22:16:01.441 | DEBUG    | Company is filled in
+
+22:16:01.446 | DEBUG    | Address 1 field is presented
+
+22:16:01.473 | DEBUG    | Address 1 is filled in
+
+22:16:01.478 | DEBUG    | Address 2 field is presented
+
+22:16:01.502 | DEBUG    | Address 2 is filled in
+
+22:16:01.536 | DEBUG    | State field is presented
+
+22:16:01.558 | DEBUG    | State is filled in
+
+22:16:01.563 | DEBUG    | City field is presented
+
+22:16:01.589 | DEBUG    | City is filled in
+
+22:16:01.594 | DEBUG    | Zipcode field is presented
+
+22:16:01.615 | DEBUG    | Zipcode is filled in
+
+22:16:01.620 | DEBUG    | Mobile number field is presented
+
+22:16:01.645 | DEBUG    | Mobile number is filled in
+
+22:16:02.795 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+22:16:02.810 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+22:16:02.810 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+22:16:02.815 | DEBUG    | Continue button is presented
+
+22:16:03.331 | DEBUG    | Username is correct Logged in as Patrick
+
+22:16:03.513 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+22:16:03.513 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+22:16:03.514 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+22:16:04.168 | DEBUG    | Continue button clicked

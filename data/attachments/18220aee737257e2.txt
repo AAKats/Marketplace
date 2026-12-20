@@ -1,5 +1,0 @@
-22:01:00.091 | DEBUG    | Status code correct: 200
-
-22:01:00.092 | DEBUG    | ResponseCode correct: 200
-
-22:01:00.092 | DEBUG    | Response message correct: "User exists!"

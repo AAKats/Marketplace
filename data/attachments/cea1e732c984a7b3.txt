@@ -1,0 +1,13 @@
+22:13:46.511 | DEBUG    | Product "Stylish Dress" (ID: 4) opened
+
+22:13:46.557 | DEBUG    | Quantity = 9 selected
+
+22:13:46.591 | DEBUG    | Product was added to cart
+
+22:13:48.515 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+22:13:48.523 | DEBUG    | Product: Stylish Dress found in cart: Stylish Dress
+
+22:13:48.537 | DEBUG    | Product Stylish Dress price in cart: 1500 matches added price: 1500
+
+22:13:48.554 | DEBUG    | Product Stylish Dress quantity in cart: 9 matches added quantity: 9

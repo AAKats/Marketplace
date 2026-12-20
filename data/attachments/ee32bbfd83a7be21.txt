@@ -1,0 +1,11 @@
+22:15:36.209 | DEBUG    | View button for the 11 product from the start (id = 14) clicked
+
+22:15:36.246 | DEBUG    | Review name field filled in with "Lindsay Sexton"
+
+22:15:36.285 | DEBUG    | Review email field filled in with "fac92886_deborah40@example.net"
+
+22:15:36.330 | DEBUG    | Review message field filled in with "Weight paper me. Free better feeling develop rock bad economic."
+
+22:15:36.366 | DEBUG    | Submit review button clicked
+
+22:15:36.383 | DEBUG    | Success review message is displayed

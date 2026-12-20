@@ -1,0 +1,165 @@
+22:16:07.640 | DEBUG    | New user Signup title is presented
+
+22:16:07.649 | DEBUG    | New user Signup title text is correct
+
+22:16:07.654 | DEBUG    | Signup email field is presented
+
+22:16:07.658 | DEBUG    | Signup name field is presented
+
+22:16:07.692 | DEBUG    | Email signup field filled
+
+22:16:07.714 | DEBUG    | Name signup field filled
+
+22:16:07.743 | DEBUG    | Signup button is clicked
+
+22:16:07.943 | DEBUG    | Account information title is presented
+
+22:16:07.949 | DEBUG    | Account information title text is correct
+
+22:16:07.966 | DEBUG    | Mr radiobutton is presented
+
+22:16:07.970 | DEBUG    | Mrs radiobutton is presented
+
+22:16:07.996 | DEBUG    | Selected MR title
+
+22:16:08.001 | DEBUG    | Password field is presented
+
+22:16:08.024 | DEBUG    | Password is filled in
+
+22:16:08.029 | DEBUG    | Day of birth list is presented
+
+22:16:08.067 | DEBUG    | Day of birth selected
+
+22:16:08.072 | DEBUG    | Month of birth list is presented
+
+22:16:08.097 | DEBUG    | Month of birth selected
+
+22:16:08.103 | DEBUG    | Year of birth list is presented
+
+22:16:08.128 | DEBUG    | Year of birth selected
+
+22:16:08.157 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+22:16:08.188 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+22:16:08.194 | DEBUG    | First name field is presented
+
+22:16:08.216 | DEBUG    | First name is filled in
+
+22:16:08.221 | DEBUG    | Last name field is presented
+
+22:16:08.243 | DEBUG    | Last name is filled in
+
+22:16:08.250 | DEBUG    | Company field is presented
+
+22:16:08.278 | DEBUG    | Company is filled in
+
+22:16:08.284 | DEBUG    | Address 1 field is presented
+
+22:16:08.310 | DEBUG    | Address 1 is filled in
+
+22:16:08.316 | DEBUG    | Address 2 field is presented
+
+22:16:08.339 | DEBUG    | Address 2 is filled in
+
+22:16:08.373 | DEBUG    | State field is presented
+
+22:16:08.393 | DEBUG    | State is filled in
+
+22:16:08.400 | DEBUG    | City field is presented
+
+22:16:08.422 | DEBUG    | City is filled in
+
+22:16:08.427 | DEBUG    | Zipcode field is presented
+
+22:16:08.449 | DEBUG    | Zipcode is filled in
+
+22:16:08.454 | DEBUG    | Mobile number field is presented
+
+22:16:08.478 | DEBUG    | Mobile number is filled in
+
+22:16:09.193 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+22:16:09.209 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+22:16:09.209 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+22:16:09.213 | DEBUG    | Continue button is presented
+
+22:16:09.928 | DEBUG    | Username is correct Logged in as Luke
+
+22:16:11.333 | DEBUG    | Product Blue Top added, quantity 1
+
+22:16:12.172 | DEBUG    | Product Blue Top added, quantity 2
+
+22:16:13.022 | DEBUG    | Product Men Tshirt added, quantity 1
+
+22:16:14.120 | DEBUG    | Product Men Tshirt added, quantity 2
+
+22:16:14.696 | DEBUG    | Proceed to checkout button clicked
+
+22:16:14.708 | DEBUG    | Name is correct in the delivery information: Mr. Luke Oliver
+
+22:16:14.719 | DEBUG    | Company name is correct in the delivery information: Mcclure, Snyder and Campbell
+
+22:16:14.728 | DEBUG    | Address 1 is correct in the delivery information: 69758 Wilson Tunnel
+
+22:16:14.738 | DEBUG    | Address 2 is correct in the delivery information: Apt. 981
+
+22:16:14.747 | DEBUG    | City is correct in the delivery information: Port David Ohio 62269
+
+22:16:14.756 | DEBUG    | Country is correct in the delivery information: Singapore
+
+22:16:14.765 | DEBUG    | Phone is correct in the delivery information: +1-613-681-1039x5183
+
+22:16:14.773 | DEBUG    | Name is correct in the billing information: Mr. Luke Oliver
+
+22:16:14.784 | DEBUG    | Company name is correct in the billing information: Mcclure, Snyder and Campbell
+
+22:16:14.792 | DEBUG    | Address 1 is correct in the billing information: 69758 Wilson Tunnel
+
+22:16:14.801 | DEBUG    | Address 2 is correct in the billing information: Apt. 981
+
+22:16:14.810 | DEBUG    | City is correct in the billing information: Port David Ohio 62269
+
+22:16:14.818 | DEBUG    | Country is correct in the billing information: Singapore
+
+22:16:14.827 | DEBUG    | Phone is correct in the billing information: +1-613-681-1039x5183
+
+22:16:14.834 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+22:16:14.848 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+22:16:14.853 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+22:16:14.861 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+22:16:14.861 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+22:16:14.876 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+22:16:14.884 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+22:16:14.898 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+22:16:14.906 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+22:16:14.946 | DEBUG    | Comment filled in with: Language sell expect future can. Ball discuss collection.
+
+22:16:15.151 | DEBUG    | Place order button clicked
+
+22:16:15.185 | DEBUG    | Name on card filled in with: ****
+
+22:16:15.212 | DEBUG    | Card number filled in with: ****6105
+
+22:16:15.330 | DEBUG    | Pay and confirm button clicked
+
+22:16:16.668 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+22:16:16.864 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+22:16:16.865 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+22:16:16.865 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+22:16:17.782 | DEBUG    | Continue button clicked

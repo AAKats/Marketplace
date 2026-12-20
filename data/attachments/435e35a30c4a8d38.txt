@@ -1,0 +1,17 @@
+22:15:00.188 | DEBUG    | Login title is presented
+
+22:15:00.197 | DEBUG    | Login title text is correct
+
+22:15:00.202 | DEBUG    | Login email field is presented
+
+22:15:00.206 | DEBUG    | Password field is presented
+
+22:15:00.238 | DEBUG    | Email filled in
+
+22:15:00.261 | DEBUG    | Password filled in
+
+22:15:00.266 | DEBUG    | Login button is presented
+
+22:15:00.293 | DEBUG    | Login button is clicked
+
+22:15:01.401 | DEBUG    | Username is correct Logged in as Miguel

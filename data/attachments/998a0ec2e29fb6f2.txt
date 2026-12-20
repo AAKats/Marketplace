@@ -1,7 +1,0 @@
-22:00:13.448 | DEBUG    | Text is correct: SUBSCRIPTION
-
-22:00:13.494 | DEBUG    | Email filled in with "a939a311_qhale@example.net"
-
-22:00:13.532 | DEBUG    | Subscribe button is clicked
-
-22:00:13.552 | DEBUG    | Text is correct: You have been successfully subscribed!
