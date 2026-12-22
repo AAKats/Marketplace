@@ -1,0 +1,11 @@
+23:47:46.269 | DEBUG    | Women category selected
+
+23:47:47.887 | DEBUG    | DRESS subcategory selected
+
+23:47:47.904 | DEBUG    | Category title is correct: "WOMEN - DRESS PRODUCTS"
+
+23:47:47.937 | DEBUG    | Men category selected
+
+23:47:49.141 | DEBUG    | JEANS subcategory selected
+
+23:47:49.161 | DEBUG    | Category title is correct: "MEN - JEANS PRODUCTS"

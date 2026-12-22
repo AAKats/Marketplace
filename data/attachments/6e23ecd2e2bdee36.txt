@@ -1,0 +1,43 @@
+23:48:17.399 | DEBUG    | New user details:
+
+23:48:17.399 | DEBUG    |   name: Brandy
+
+23:48:17.399 | DEBUG    |   email: dab029db_jessica32@example.org
+
+23:48:17.399 | DEBUG    |   title: Mrs
+
+23:48:17.399 | DEBUG    |   birth_day: 9
+
+23:48:17.399 | DEBUG    |   birth_month: 8
+
+23:48:17.399 | DEBUG    |   birth_year: 1993
+
+23:48:17.399 | DEBUG    |   firstname: Brandy
+
+23:48:17.399 | DEBUG    |   lastname: Johnston
+
+23:48:17.399 | DEBUG    |   company: Warner, Hall and Dean
+
+23:48:17.399 | DEBUG    |   address1: 58022 Collins Light Suite 787
+
+23:48:17.399 | DEBUG    |   address2: Suite 196
+
+23:48:17.399 | DEBUG    |   country: Israel
+
+23:48:17.399 | DEBUG    |   state: Arkansas
+
+23:48:17.399 | DEBUG    |   city: North Johnstad
+
+23:48:17.399 | DEBUG    |   zipcode: 44958
+
+23:48:17.694 | DEBUG    | Status code correct: 200
+
+23:48:17.694 | DEBUG    | ResponseCode correct: 201
+
+23:48:17.694 | DEBUG    | Response message correct: "User created!"
+
+23:48:17.835 | DEBUG    | Status code correct: 200
+
+23:48:17.835 | DEBUG    | ResponseCode correct: 200
+
+23:48:17.835 | DEBUG    | Response message correct: "Account deleted!"

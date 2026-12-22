@@ -1,0 +1,169 @@
+23:45:55.000 | DEBUG    | Product Blue Top added, quantity 1
+
+23:45:55.841 | DEBUG    | Product Blue Top added, quantity 2
+
+23:45:56.671 | DEBUG    | Product Men Tshirt added, quantity 1
+
+23:45:57.795 | DEBUG    | Product Men Tshirt added, quantity 2
+
+23:45:58.111 | DEBUG    | Proceed to checkout button clicked
+
+23:45:58.276 | DEBUG    | Register via modal button clicked
+
+23:45:58.282 | DEBUG    | New user Signup title is presented
+
+23:45:58.289 | DEBUG    | New user Signup title text is correct
+
+23:45:58.293 | DEBUG    | Signup email field is presented
+
+23:45:58.297 | DEBUG    | Signup name field is presented
+
+23:45:58.328 | DEBUG    | Email signup field filled
+
+23:45:58.349 | DEBUG    | Name signup field filled
+
+23:45:58.376 | DEBUG    | Signup button is clicked
+
+23:45:58.901 | DEBUG    | Account information title is presented
+
+23:45:58.907 | DEBUG    | Account information title text is correct
+
+23:45:58.923 | DEBUG    | Mr radiobutton is presented
+
+23:45:58.926 | DEBUG    | Mrs radiobutton is presented
+
+23:45:58.952 | DEBUG    | Selected MR title
+
+23:45:58.957 | DEBUG    | Password field is presented
+
+23:45:58.979 | DEBUG    | Password is filled in
+
+23:45:58.983 | DEBUG    | Day of birth list is presented
+
+23:45:59.017 | DEBUG    | Day of birth selected
+
+23:45:59.021 | DEBUG    | Month of birth list is presented
+
+23:45:59.045 | DEBUG    | Month of birth selected
+
+23:45:59.049 | DEBUG    | Year of birth list is presented
+
+23:45:59.073 | DEBUG    | Year of birth selected
+
+23:45:59.100 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+23:45:59.126 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+23:45:59.130 | DEBUG    | First name field is presented
+
+23:45:59.151 | DEBUG    | First name is filled in
+
+23:45:59.156 | DEBUG    | Last name field is presented
+
+23:45:59.177 | DEBUG    | Last name is filled in
+
+23:45:59.181 | DEBUG    | Company field is presented
+
+23:45:59.203 | DEBUG    | Company is filled in
+
+23:45:59.209 | DEBUG    | Address 1 field is presented
+
+23:45:59.239 | DEBUG    | Address 1 is filled in
+
+23:45:59.244 | DEBUG    | Address 2 field is presented
+
+23:45:59.265 | DEBUG    | Address 2 is filled in
+
+23:45:59.284 | DEBUG    | State field is presented
+
+23:45:59.307 | DEBUG    | State is filled in
+
+23:45:59.312 | DEBUG    | City field is presented
+
+23:45:59.335 | DEBUG    | City is filled in
+
+23:45:59.341 | DEBUG    | Zipcode field is presented
+
+23:45:59.362 | DEBUG    | Zipcode is filled in
+
+23:45:59.367 | DEBUG    | Mobile number field is presented
+
+23:45:59.389 | DEBUG    | Mobile number is filled in
+
+23:46:00.302 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+23:46:00.318 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+23:46:00.318 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+23:46:00.323 | DEBUG    | Continue button is presented
+
+23:46:00.993 | DEBUG    | Username is correct Logged in as Emily
+
+23:46:02.245 | DEBUG    | Proceed to checkout button clicked
+
+23:46:02.257 | DEBUG    | Name is correct in the delivery information: Mr. Emily Grant
+
+23:46:02.266 | DEBUG    | Company name is correct in the delivery information: Smith LLC
+
+23:46:02.275 | DEBUG    | Address 1 is correct in the delivery information: 14632 Grant Hills Suite 380
+
+23:46:02.284 | DEBUG    | Address 2 is correct in the delivery information: Suite 807
+
+23:46:02.292 | DEBUG    | City is correct in the delivery information: Patriciachester California 81139
+
+23:46:02.301 | DEBUG    | Country is correct in the delivery information: India
+
+23:46:02.310 | DEBUG    | Phone is correct in the delivery information: 6202618575
+
+23:46:02.318 | DEBUG    | Name is correct in the billing information: Mr. Emily Grant
+
+23:46:02.327 | DEBUG    | Company name is correct in the billing information: Smith LLC
+
+23:46:02.335 | DEBUG    | Address 1 is correct in the billing information: 14632 Grant Hills Suite 380
+
+23:46:02.344 | DEBUG    | Address 2 is correct in the billing information: Suite 807
+
+23:46:02.352 | DEBUG    | City is correct in the billing information: Patriciachester California 81139
+
+23:46:02.361 | DEBUG    | Country is correct in the billing information: India
+
+23:46:02.369 | DEBUG    | Phone is correct in the billing information: 6202618575
+
+23:46:02.376 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+23:46:02.389 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+23:46:02.394 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+23:46:02.402 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+23:46:02.402 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+23:46:02.416 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+23:46:02.424 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+23:46:02.438 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+23:46:02.446 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+23:46:02.482 | DEBUG    | Comment filled in with: Keep the college southern even.
+
+23:46:02.700 | DEBUG    | Place order button clicked
+
+23:46:02.732 | DEBUG    | Name on card filled in with: ****
+
+23:46:02.760 | DEBUG    | Card number filled in with: ****7306
+
+23:46:04.232 | DEBUG    | Pay and confirm button clicked
+
+23:46:04.254 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+23:46:04.731 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+23:46:04.731 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+23:46:04.731 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+23:46:05.422 | DEBUG    | Continue button clicked
