@@ -1,0 +1,165 @@
+01:19:53.043 | DEBUG    | New user Signup title is presented
+
+01:19:53.054 | DEBUG    | New user Signup title text is correct
+
+01:19:53.061 | DEBUG    | Signup email field is presented
+
+01:19:53.066 | DEBUG    | Signup name field is presented
+
+01:19:53.116 | DEBUG    | Email signup field filled
+
+01:19:53.149 | DEBUG    | Name signup field filled
+
+01:19:53.189 | DEBUG    | Signup button is clicked
+
+01:19:53.729 | DEBUG    | Account information title is presented
+
+01:19:53.737 | DEBUG    | Account information title text is correct
+
+01:19:53.763 | DEBUG    | Mr radiobutton is presented
+
+01:19:53.769 | DEBUG    | Mrs radiobutton is presented
+
+01:19:53.807 | DEBUG    | Selected MR title
+
+01:19:53.814 | DEBUG    | Password field is presented
+
+01:19:53.848 | DEBUG    | Password is filled in
+
+01:19:53.859 | DEBUG    | Day of birth list is presented
+
+01:19:53.904 | DEBUG    | Day of birth selected
+
+01:19:53.910 | DEBUG    | Month of birth list is presented
+
+01:19:53.948 | DEBUG    | Month of birth selected
+
+01:19:53.955 | DEBUG    | Year of birth list is presented
+
+01:19:53.991 | DEBUG    | Year of birth selected
+
+01:19:54.032 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+01:19:54.032 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+01:19:54.040 | DEBUG    | First name field is presented
+
+01:19:54.074 | DEBUG    | First name is filled in
+
+01:19:54.081 | DEBUG    | Last name field is presented
+
+01:19:54.116 | DEBUG    | Last name is filled in
+
+01:19:54.124 | DEBUG    | Company field is presented
+
+01:19:54.160 | DEBUG    | Company is filled in
+
+01:19:54.167 | DEBUG    | Address 1 field is presented
+
+01:19:54.206 | DEBUG    | Address 1 is filled in
+
+01:19:54.213 | DEBUG    | Address 2 field is presented
+
+01:19:54.247 | DEBUG    | Address 2 is filled in
+
+01:19:54.296 | DEBUG    | State field is presented
+
+01:19:54.329 | DEBUG    | State is filled in
+
+01:19:54.337 | DEBUG    | City field is presented
+
+01:19:54.373 | DEBUG    | City is filled in
+
+01:19:54.380 | DEBUG    | Zipcode field is presented
+
+01:19:54.412 | DEBUG    | Zipcode is filled in
+
+01:19:54.419 | DEBUG    | Mobile number field is presented
+
+01:19:54.456 | DEBUG    | Mobile number is filled in
+
+01:19:56.014 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:19:56.035 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:19:56.035 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:19:56.041 | DEBUG    | Continue button is presented
+
+01:19:56.609 | DEBUG    | Username is correct Logged in as Laura
+
+01:19:58.724 | DEBUG    | Product Blue Top added, quantity 1
+
+01:19:59.594 | DEBUG    | Product Blue Top added, quantity 2
+
+01:20:00.480 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:20:01.628 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:20:02.637 | DEBUG    | Proceed to checkout button clicked
+
+01:20:02.654 | DEBUG    | Name is correct in the delivery information: Mr. Laura Ramirez
+
+01:20:02.669 | DEBUG    | Company name is correct in the delivery information: Matthews Group
+
+01:20:02.683 | DEBUG    | Address 1 is correct in the delivery information: 7889 Andrew Pike
+
+01:20:02.698 | DEBUG    | Address 2 is correct in the delivery information: Apt. 870
+
+01:20:02.712 | DEBUG    | City is correct in the delivery information: Welchfort Utah 25080
+
+01:20:02.727 | DEBUG    | Country is correct in the delivery information: New Zealand
+
+01:20:02.741 | DEBUG    | Phone is correct in the delivery information: 926.988.5961
+
+01:20:02.756 | DEBUG    | Name is correct in the billing information: Mr. Laura Ramirez
+
+01:20:02.770 | DEBUG    | Company name is correct in the billing information: Matthews Group
+
+01:20:02.784 | DEBUG    | Address 1 is correct in the billing information: 7889 Andrew Pike
+
+01:20:02.798 | DEBUG    | Address 2 is correct in the billing information: Apt. 870
+
+01:20:02.812 | DEBUG    | City is correct in the billing information: Welchfort Utah 25080
+
+01:20:02.826 | DEBUG    | Country is correct in the billing information: New Zealand
+
+01:20:02.840 | DEBUG    | Phone is correct in the billing information: 926.988.5961
+
+01:20:02.850 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+01:20:02.871 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:20:02.879 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:20:02.893 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+01:20:02.893 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+01:20:02.916 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:20:02.928 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:20:02.951 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:20:02.963 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:20:03.041 | DEBUG    | Comment filled in with: Travel first son. Red growth much despite. Could happen human especially identify.
+
+01:20:03.361 | DEBUG    | Place order button clicked
+
+01:20:03.410 | DEBUG    | Name on card filled in with: ****
+
+01:20:03.456 | DEBUG    | Card number filled in with: ****1570
+
+01:20:03.631 | DEBUG    | Pay and confirm button clicked
+
+01:20:05.025 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+01:20:05.296 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:20:05.296 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:20:05.296 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:20:05.992 | DEBUG    | Continue button clicked

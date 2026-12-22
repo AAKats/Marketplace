@@ -1,0 +1,169 @@
+01:17:25.387 | DEBUG    | Product Blue Top added, quantity 1
+
+01:17:26.277 | DEBUG    | Product Blue Top added, quantity 2
+
+01:17:27.173 | DEBUG    | Product Men Tshirt added, quantity 1
+
+01:17:30.332 | DEBUG    | Product Men Tshirt added, quantity 2
+
+01:17:31.519 | DEBUG    | Proceed to checkout button clicked
+
+01:17:31.852 | DEBUG    | Register via modal button clicked
+
+01:17:31.863 | DEBUG    | New user Signup title is presented
+
+01:17:31.873 | DEBUG    | New user Signup title text is correct
+
+01:17:31.879 | DEBUG    | Signup email field is presented
+
+01:17:31.885 | DEBUG    | Signup name field is presented
+
+01:17:31.933 | DEBUG    | Email signup field filled
+
+01:17:31.969 | DEBUG    | Name signup field filled
+
+01:17:32.012 | DEBUG    | Signup button is clicked
+
+01:17:32.550 | DEBUG    | Account information title is presented
+
+01:17:32.559 | DEBUG    | Account information title text is correct
+
+01:17:32.586 | DEBUG    | Mr radiobutton is presented
+
+01:17:32.591 | DEBUG    | Mrs radiobutton is presented
+
+01:17:32.631 | DEBUG    | Selected MR title
+
+01:17:32.638 | DEBUG    | Password field is presented
+
+01:17:32.689 | DEBUG    | Password is filled in
+
+01:17:32.697 | DEBUG    | Day of birth list is presented
+
+01:17:32.748 | DEBUG    | Day of birth selected
+
+01:17:32.755 | DEBUG    | Month of birth list is presented
+
+01:17:32.795 | DEBUG    | Month of birth selected
+
+01:17:32.802 | DEBUG    | Year of birth list is presented
+
+01:17:32.842 | DEBUG    | Year of birth selected
+
+01:17:32.843 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+01:17:32.885 | DEBUG    | Receive special offers from our partners! checkbox is selected
+
+01:17:32.893 | DEBUG    | First name field is presented
+
+01:17:32.925 | DEBUG    | First name is filled in
+
+01:17:32.932 | DEBUG    | Last name field is presented
+
+01:17:32.966 | DEBUG    | Last name is filled in
+
+01:17:32.973 | DEBUG    | Company field is presented
+
+01:17:33.021 | DEBUG    | Company is filled in
+
+01:17:33.028 | DEBUG    | Address 1 field is presented
+
+01:17:33.081 | DEBUG    | Address 1 is filled in
+
+01:17:33.094 | DEBUG    | Address 2 field is presented
+
+01:17:33.139 | DEBUG    | Address 2 is filled in
+
+01:17:33.179 | DEBUG    | State field is presented
+
+01:17:33.235 | DEBUG    | State is filled in
+
+01:17:33.244 | DEBUG    | City field is presented
+
+01:17:33.287 | DEBUG    | City is filled in
+
+01:17:33.296 | DEBUG    | Zipcode field is presented
+
+01:17:33.348 | DEBUG    | Zipcode is filled in
+
+01:17:33.356 | DEBUG    | Mobile number field is presented
+
+01:17:33.435 | DEBUG    | Mobile number is filled in
+
+01:17:35.145 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:17:35.171 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:17:35.171 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:17:35.179 | DEBUG    | Continue button is presented
+
+01:17:37.346 | DEBUG    | Username is correct Logged in as Eric
+
+01:17:40.599 | DEBUG    | Proceed to checkout button clicked
+
+01:17:40.618 | DEBUG    | Name is correct in the delivery information: Mr. Eric Greene
+
+01:17:40.634 | DEBUG    | Company name is correct in the delivery information: Schroeder, Lewis and Lloyd
+
+01:17:40.650 | DEBUG    | Address 1 is correct in the delivery information: 77489 Bobby Heights Suite 366
+
+01:17:40.665 | DEBUG    | Address 2 is correct in the delivery information: Apt. 236
+
+01:17:40.680 | DEBUG    | City is correct in the delivery information: New Tiffany Arkansas 10200
+
+01:17:40.695 | DEBUG    | Country is correct in the delivery information: India
+
+01:17:40.710 | DEBUG    | Phone is correct in the delivery information: 647.529.8210x22829
+
+01:17:40.725 | DEBUG    | Name is correct in the billing information: Mr. Eric Greene
+
+01:17:40.740 | DEBUG    | Company name is correct in the billing information: Schroeder, Lewis and Lloyd
+
+01:17:40.755 | DEBUG    | Address 1 is correct in the billing information: 77489 Bobby Heights Suite 366
+
+01:17:40.770 | DEBUG    | Address 2 is correct in the billing information: Apt. 236
+
+01:17:40.785 | DEBUG    | City is correct in the billing information: New Tiffany Arkansas 10200
+
+01:17:40.799 | DEBUG    | Country is correct in the billing information: India
+
+01:17:40.815 | DEBUG    | Phone is correct in the billing information: 647.529.8210x22829
+
+01:17:40.826 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+01:17:40.848 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+01:17:40.858 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+01:17:40.871 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+01:17:40.871 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+01:17:40.894 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+01:17:40.909 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+01:17:40.937 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+01:17:40.953 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+01:17:41.018 | DEBUG    | Comment filled in with: Court school campaign. Else reason election toward.
+
+01:17:41.327 | DEBUG    | Place order button clicked
+
+01:17:41.383 | DEBUG    | Name on card filled in with: ****
+
+01:17:41.432 | DEBUG    | Card number filled in with: ****8314
+
+01:17:43.438 | DEBUG    | Pay and confirm button clicked
+
+01:17:43.471 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+01:17:43.709 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:17:43.709 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:17:43.709 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:17:44.588 | DEBUG    | Continue button clicked

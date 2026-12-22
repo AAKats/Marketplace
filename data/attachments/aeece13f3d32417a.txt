@@ -1,0 +1,97 @@
+01:19:45.590 | DEBUG    | New user Signup title is presented
+
+01:19:45.603 | DEBUG    | New user Signup title text is correct
+
+01:19:45.609 | DEBUG    | Signup email field is presented
+
+01:19:45.615 | DEBUG    | Signup name field is presented
+
+01:19:45.668 | DEBUG    | Email signup field filled
+
+01:19:45.702 | DEBUG    | Name signup field filled
+
+01:19:45.744 | DEBUG    | Signup button is clicked
+
+01:19:46.049 | DEBUG    | Account information title is presented
+
+01:19:46.058 | DEBUG    | Account information title text is correct
+
+01:19:46.084 | DEBUG    | Mr radiobutton is presented
+
+01:19:46.090 | DEBUG    | Mrs radiobutton is presented
+
+01:19:46.131 | DEBUG    | Selected MRS title
+
+01:19:46.138 | DEBUG    | Password field is presented
+
+01:19:46.175 | DEBUG    | Password is filled in
+
+01:19:46.183 | DEBUG    | Day of birth list is presented
+
+01:19:46.232 | DEBUG    | Day of birth selected
+
+01:19:46.239 | DEBUG    | Month of birth list is presented
+
+01:19:46.280 | DEBUG    | Month of birth selected
+
+01:19:46.288 | DEBUG    | Year of birth list is presented
+
+01:19:46.326 | DEBUG    | Year of birth selected
+
+01:19:46.326 | DEBUG    | Sign up for our newsletter! checkbox is not selected
+
+01:19:46.326 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+01:19:46.333 | DEBUG    | First name field is presented
+
+01:19:46.368 | DEBUG    | First name is filled in
+
+01:19:46.377 | DEBUG    | Last name field is presented
+
+01:19:46.419 | DEBUG    | Last name is filled in
+
+01:19:46.426 | DEBUG    | Company field is presented
+
+01:19:46.462 | DEBUG    | Company is filled in
+
+01:19:46.470 | DEBUG    | Address 1 field is presented
+
+01:19:46.513 | DEBUG    | Address 1 is filled in
+
+01:19:46.521 | DEBUG    | Address 2 field is presented
+
+01:19:46.557 | DEBUG    | Address 2 is filled in
+
+01:19:46.605 | DEBUG    | State field is presented
+
+01:19:46.644 | DEBUG    | State is filled in
+
+01:19:46.650 | DEBUG    | City field is presented
+
+01:19:46.685 | DEBUG    | City is filled in
+
+01:19:46.692 | DEBUG    | Zipcode field is presented
+
+01:19:46.726 | DEBUG    | Zipcode is filled in
+
+01:19:46.732 | DEBUG    | Mobile number field is presented
+
+01:19:46.773 | DEBUG    | Mobile number is filled in
+
+01:19:48.161 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+01:19:48.182 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+01:19:48.182 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+01:19:48.189 | DEBUG    | Continue button is presented
+
+01:19:48.847 | DEBUG    | Username is correct Logged in as Larry
+
+01:19:49.064 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+01:19:49.064 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+01:19:49.064 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+01:19:49.592 | DEBUG    | Continue button clicked
