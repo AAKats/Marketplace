@@ -1,0 +1,31 @@
+23:46:20.568 | DEBUG    | New user details:
+
+23:46:20.568 | DEBUG    |   name: Christopher
+
+23:46:20.568 | DEBUG    |   email: 85d793d2_jennifer11@example.net
+
+23:46:20.568 | DEBUG    |   title: Mrs
+
+23:46:20.568 | DEBUG    |   birth_day: 15
+
+23:46:20.568 | DEBUG    |   birth_month: 3
+
+23:46:20.568 | DEBUG    |   birth_year: 1957
+
+23:46:20.568 | DEBUG    |   firstname: Christopher
+
+23:46:20.568 | DEBUG    |   lastname: Greene
+
+23:46:20.568 | DEBUG    |   company: Thompson-Jimenez
+
+23:46:20.568 | DEBUG    |   address1: 50123 Banks Point
+
+23:46:20.568 | DEBUG    |   address2: Apt. 420
+
+23:46:20.568 | DEBUG    |   country: Canada
+
+23:46:20.568 | DEBUG    |   state: Iowa
+
+23:46:20.568 | DEBUG    |   city: North Melissahaven
+
+23:46:20.568 | DEBUG    |   zipcode: 83606

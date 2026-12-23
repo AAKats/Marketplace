@@ -1,7 +1,0 @@
-23:47:57.813 | DEBUG    | Element ('css selector', '#footer h2') is in viewport
-
-23:47:57.813 | DEBUG    | Page scrolled down
-
-23:47:57.836 | DEBUG    | Element ('css selector', '#slider-carousel .active h2') is in viewport
-
-23:47:57.836 | DEBUG    | Page scrolled up
