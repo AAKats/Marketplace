@@ -1,0 +1,37 @@
+23:26:54.076 | DEBUG    | New user details:
+
+23:26:54.076 | DEBUG    |   name: Tammy
+
+23:26:54.076 | DEBUG    |   email: aa10d69a_achapman@example.net
+
+23:26:54.076 | DEBUG    |   title: Mrs
+
+23:26:54.076 | DEBUG    |   birth_day: 15
+
+23:26:54.076 | DEBUG    |   birth_month: 3
+
+23:26:54.076 | DEBUG    |   birth_year: 1910
+
+23:26:54.076 | DEBUG    |   firstname: Tammy
+
+23:26:54.076 | DEBUG    |   lastname: Mata
+
+23:26:54.076 | DEBUG    |   company: Anderson-Small
+
+23:26:54.076 | DEBUG    |   address1: 52447 Sharon Stream
+
+23:26:54.076 | DEBUG    |   address2: Suite 813
+
+23:26:54.076 | DEBUG    |   country: India
+
+23:26:54.076 | DEBUG    |   state: Hawaii
+
+23:26:54.076 | DEBUG    |   city: West Joshua
+
+23:26:54.076 | DEBUG    |   zipcode: 91969
+
+23:26:54.216 | DEBUG    | Status code correct: 200
+
+23:26:54.216 | DEBUG    | ResponseCode correct: 201
+
+23:26:54.216 | DEBUG    | Response message correct: "User created!"

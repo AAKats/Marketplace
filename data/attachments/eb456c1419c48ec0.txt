@@ -1,0 +1,17 @@
+23:25:45.219 | DEBUG    | Login title is presented
+
+23:25:45.228 | DEBUG    | Login title text is correct
+
+23:25:45.233 | DEBUG    | Login email field is presented
+
+23:25:45.238 | DEBUG    | Password field is presented
+
+23:25:45.275 | DEBUG    | Email filled in
+
+23:25:45.302 | DEBUG    | Password filled in
+
+23:25:45.308 | DEBUG    | Login button is presented
+
+23:25:46.394 | DEBUG    | Login button is clicked
+
+23:25:46.409 | DEBUG    | Username is correct Logged in as Shannon

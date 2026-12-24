@@ -1,0 +1,13 @@
+23:24:26.296 | DEBUG    | Product "Pure Cotton Neon Green Tshirt" (ID: 31) opened
+
+23:24:26.359 | DEBUG    | Quantity = 5 selected
+
+23:24:26.395 | DEBUG    | Product was added to cart
+
+23:24:27.218 | DEBUG    | Count of products in cart 1 is equal to count of added products 1
+
+23:24:27.228 | DEBUG    | Product: Pure Cotton Neon Green Tshirt found in cart: Pure Cotton Neon Green Tshirt
+
+23:24:27.242 | DEBUG    | Product Pure Cotton Neon Green Tshirt price in cart: 850 matches added price: 850
+
+23:24:27.259 | DEBUG    | Product Pure Cotton Neon Green Tshirt quantity in cart: 5 matches added quantity: 5

@@ -1,0 +1,27 @@
+23:24:50.139 | DEBUG    | Product Blue Top added, quantity 1
+
+23:24:50.983 | DEBUG    | Product Blue Top added, quantity 2
+
+23:24:51.833 | DEBUG    | Product Men Tshirt added, quantity 1
+
+23:24:52.990 | DEBUG    | Product Men Tshirt added, quantity 2
+
+23:24:53.328 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+23:24:53.328 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+23:24:53.341 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+23:24:53.347 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+23:24:53.364 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+23:24:53.373 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+23:24:53.390 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+23:24:53.399 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+23:24:58.022 | DEBUG    | All products deleted
+
+23:24:58.029 | DEBUG    | Empty cart text correct: Cart is empty!

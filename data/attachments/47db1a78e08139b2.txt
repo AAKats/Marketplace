@@ -1,0 +1,170 @@
+23:24:31.563 | DEBUG    | Product Blue Top added, quantity 1
+
+23:24:32.403 | DEBUG    | Product Blue Top added, quantity 2
+
+23:24:33.250 | DEBUG    | Product Men Tshirt added, quantity 1
+
+23:24:34.382 | DEBUG    | Product Men Tshirt added, quantity 2
+
+23:24:34.756 | DEBUG    | Proceed to checkout button clicked
+
+23:24:35.212 | DEBUG    | Register via modal button clicked
+
+23:24:35.220 | DEBUG    | New user Signup title is presented
+
+23:24:35.233 | DEBUG    | New user Signup title text is correct
+
+23:24:35.238 | DEBUG    | Signup email field is presented
+
+23:24:35.242 | DEBUG    | Signup name field is presented
+
+23:24:35.280 | DEBUG    | Email signup field filled
+
+23:24:35.310 | DEBUG    | Name signup field filled
+
+23:24:35.793 | DEBUG    | Signup button is clicked
+
+23:24:35.803 | DEBUG    | Account information title is presented
+
+23:24:35.810 | DEBUG    | Account information title text is correct
+
+23:24:35.830 | DEBUG    | Mr radiobutton is presented
+
+23:24:35.834 | DEBUG    | Mrs radiobutton is presented
+
+23:24:35.863 | DEBUG    | Selected MR title
+
+23:24:35.869 | DEBUG    | Password field is presented
+
+23:24:35.910 | DEBUG    | Password is filled in
+
+23:24:35.915 | DEBUG    | Day of birth list is presented
+
+23:24:35.951 | DEBUG    | Day of birth selected
+
+23:24:35.956 | DEBUG    | Month of birth list is presented
+
+23:24:35.985 | DEBUG    | Month of birth selected
+
+23:24:35.990 | DEBUG    | Year of birth list is presented
+
+23:24:36.019 | DEBUG    | Year of birth selected
+
+23:24:36.050 | DEBUG    | Sign up for our newsletter! checkbox is selected
+
+23:24:36.050 | DEBUG    | Receive special offers from our partners! checkbox is not selected
+
+23:24:36.057 | DEBUG    | First name field is presented
+
+23:24:36.081 | DEBUG    | First name is filled in
+
+23:24:36.087 | DEBUG    | Last name field is presented
+
+23:24:36.112 | DEBUG    | Last name is filled in
+
+23:24:36.117 | DEBUG    | Company field is presented
+
+23:24:36.147 | DEBUG    | Company is filled in
+
+23:24:36.153 | DEBUG    | Address 1 field is presented
+
+23:24:36.182 | DEBUG    | Address 1 is filled in
+
+23:24:36.189 | DEBUG    | Address 2 field is presented
+
+23:24:36.215 | DEBUG    | Address 2 is filled in
+
+23:24:36.239 | DEBUG    | State field is presented
+
+23:24:36.264 | DEBUG    | State is filled in
+
+23:24:36.270 | DEBUG    | City field is presented
+
+23:24:36.299 | DEBUG    | City is filled in
+
+23:24:36.305 | DEBUG    | Zipcode field is presented
+
+23:24:36.330 | DEBUG    | Zipcode is filled in
+
+23:24:36.336 | DEBUG    | Mobile number field is presented
+
+23:24:36.364 | DEBUG    | Mobile number is filled in
+
+23:24:38.773 | DEBUG    | Title is correct ACCOUNT CREATED!
+
+23:24:38.788 | DEBUG    | Congratilations text 1 is correct: Congratulations! Your new account has been successfully created!
+
+23:24:38.788 | DEBUG    | Congratilations text 2 is correct: You can now take advantage of member privileges to enhance your online shopping experience with us.
+
+23:24:38.793 | DEBUG    | Continue button is presented
+
+23:24:40.145 | DEBUG    | Username is correct Logged in as Eric
+
+23:24:43.126 | DEBUG    | Proceed to checkout button clicked
+
+23:24:43.139 | DEBUG    | Name is correct in the delivery information: Mr. Eric Hunter
+
+23:24:43.148 | DEBUG    | Company name is correct in the delivery information: Brown-Carlson
+
+23:24:43.159 | DEBUG    | Address 1 is correct in the delivery information: 3322 Jacob Fields
+
+23:24:43.169 | DEBUG    | Address 2 is correct in the delivery information: Suite 194
+
+23:24:43.178 | DEBUG    | City is correct in the delivery information: North Patrickstad Indiana 94251
+
+23:24:43.188 | DEBUG    | Country is correct in the delivery information: India
+
+23:24:43.198 | DEBUG    | Phone is correct in the delivery information: 869-967-7613x06867
+
+23:24:43.209 | DEBUG    | Name is correct in the billing information: Mr. Eric Hunter
+
+23:24:43.219 | DEBUG    | Company name is correct in the billing information: Brown-Carlson
+
+23:24:43.229 | DEBUG    | Address 1 is correct in the billing information: 3322 Jacob Fields
+
+23:24:43.239 | DEBUG    | Address 2 is correct in the billing information: Suite 194
+
+23:24:43.249 | DEBUG    | City is correct in the billing information: North Patrickstad Indiana 94251
+
+23:24:43.259 | DEBUG    | Country is correct in the billing information: India
+
+23:24:43.269 | DEBUG    | Phone is correct in the billing information: 869-967-7613x06867
+
+23:24:43.277 | DEBUG    | Count of products in cart 2 is equal to count of added products 2
+
+23:24:43.292 | DEBUG    | Product Blue Top price in cart: 500 matches added price: 500
+
+23:24:43.298 | DEBUG    | Product Men Tshirt price in cart: 400 matches added price: 400
+
+23:24:43.308 | DEBUG    | Product: Blue Top found in cart: Blue Top, Men Tshirt
+
+23:24:43.308 | DEBUG    | Product: Men Tshirt found in cart: Blue Top, Men Tshirt
+
+23:24:43.324 | DEBUG    | Product Blue Top quantity in cart: 2 matches added quantity: 2
+
+23:24:43.334 | DEBUG    | Product Men Tshirt quantity in cart: 2 matches added quantity: 2
+
+23:24:43.351 | DEBUG    | Product Blue Top total in cart: 1000 matches expected total: 1000
+
+23:24:43.361 | DEBUG    | Product Men Tshirt total in cart: 800 matches expected total: 800
+
+23:24:43.422 | DEBUG    | Comment filled in with: Among by friend almost. Camera we dog team star.
+Remain method significant large.
+
+23:24:43.673 | DEBUG    | Place order button clicked
+
+23:24:43.710 | DEBUG    | Name on card filled in with: ****
+
+23:24:43.744 | DEBUG    | Card number filled in with: ****1699
+
+23:24:45.291 | DEBUG    | Pay and confirm button clicked
+
+23:24:45.316 | DEBUG    | Success message is correct: "ORDER PLACED!" / "Congratulations! Your order has been confirmed!"
+
+23:24:45.547 | DEBUG    | Delete title is correct ACCOUNT DELETED!
+
+23:24:45.547 | DEBUG    | Delete message 1 is correct Your account has been permanently deleted!
+
+23:24:45.547 | DEBUG    | Delete message 2 is correct You can create new account to take advantage of member privileges to enhance your online shopping experience with us.
+
+23:24:46.195 | DEBUG    | Continue button clicked

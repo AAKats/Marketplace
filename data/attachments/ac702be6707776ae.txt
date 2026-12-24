@@ -1,0 +1,49 @@
+23:25:00.475 | DEBUG    | Search field is presented
+
+23:25:00.512 | DEBUG    | Search field is filled in with: "Little Girls Mr. Panda Shirt"
+
+23:25:00.518 | DEBUG    | Search button is presented
+
+23:25:00.941 | DEBUG    | Search button is clicked
+
+23:25:00.954 | DEBUG    | Title is presented
+
+23:25:00.954 | DEBUG    | Title SEARCHED PRODUCTS correct
+
+23:25:00.957 | DEBUG    | 1 products found
+
+23:25:00.960 | DEBUG    | "Little Girls Mr. Panda Shirt" product found, and contains "Little Girls Mr. Panda Shirt"
+
+23:25:02.479 | DEBUG    | Product Little Girls Mr. Panda Shirt added, quantity 1
+
+23:25:02.816 | DEBUG    | Product: Little Girls Mr. Panda Shirt found in cart: Little Girls Mr. Panda Shirt
+
+23:25:02.831 | DEBUG    | Product Little Girls Mr. Panda Shirt price in cart: 1200 matches added price: 1200
+
+23:25:02.848 | DEBUG    | Product Little Girls Mr. Panda Shirt quantity in cart: 1 matches added quantity: 1
+
+23:25:02.865 | DEBUG    | Product Little Girls Mr. Panda Shirt total in cart: 1200 matches expected total: 1200
+
+23:25:03.048 | DEBUG    | Login email field is presented
+
+23:25:03.053 | DEBUG    | Password field is presented
+
+23:25:03.088 | DEBUG    | Email filled in
+
+23:25:03.114 | DEBUG    | Password filled in
+
+23:25:03.119 | DEBUG    | Login button is presented
+
+23:25:03.148 | DEBUG    | Login button is clicked
+
+23:25:05.228 | DEBUG    | Product: Little Girls Mr. Panda Shirt found in cart: Little Girls Mr. Panda Shirt
+
+23:25:05.241 | DEBUG    | Product Little Girls Mr. Panda Shirt price in cart: 1200 matches added price: 1200
+
+23:25:05.256 | DEBUG    | Product Little Girls Mr. Panda Shirt quantity in cart: 1 matches added quantity: 1
+
+23:25:05.271 | DEBUG    | Product Little Girls Mr. Panda Shirt total in cart: 1200 matches expected total: 1200
+
+23:25:09.871 | DEBUG    | All products deleted
+
+23:25:09.878 | DEBUG    | Empty cart text correct: Cart is empty!
