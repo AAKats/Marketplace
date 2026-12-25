@@ -1,0 +1,33 @@
+23:28:06.278 | DEBUG    | New user details:
+
+23:28:06.278 | DEBUG    |   name: Evan
+
+23:28:06.278 | DEBUG    |   email: 0979ca29_tyronethompson@example.net
+
+23:28:06.278 | DEBUG    |   title: Mr
+
+23:28:06.278 | DEBUG    |   birth_day: 17
+
+23:28:06.278 | DEBUG    |   birth_month: 7
+
+23:28:06.278 | DEBUG    |   birth_year: 1961
+
+23:28:06.278 | DEBUG    |   firstname: Evan
+
+23:28:06.278 | DEBUG    |   lastname: Griffith
+
+23:28:06.278 | DEBUG    |   company: Flores-Mathews
+
+23:28:06.278 | DEBUG    |   address1: 56152 Veronica Trail
+
+23:28:06.278 | DEBUG    |   address2: Apt. 045
+
+23:28:06.278 | DEBUG    |   country: New Zealand
+
+23:28:06.278 | DEBUG    |   state: Oklahoma
+
+23:28:06.278 | DEBUG    |   city: Kathleenside
+
+23:28:06.278 | DEBUG    |   zipcode: 07495
+
+23:28:06.334 | DEBUG    | Status code correct: 200

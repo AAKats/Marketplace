@@ -1,0 +1,33 @@
+23:28:06.439 | DEBUG    | New user details:
+
+23:28:06.439 | DEBUG    |   name: Darren
+
+23:28:06.439 | DEBUG    |   email: f5bd0891_richardslisa@example.com
+
+23:28:06.440 | DEBUG    |   title: Mr
+
+23:28:06.440 | DEBUG    |   birth_day: 28
+
+23:28:06.440 | DEBUG    |   birth_month: 3
+
+23:28:06.440 | DEBUG    |   birth_year: 1945
+
+23:28:06.440 | DEBUG    |   firstname: Darren
+
+23:28:06.440 | DEBUG    |   lastname: Johnson
+
+23:28:06.440 | DEBUG    |   company: Johnson LLC
+
+23:28:06.440 | DEBUG    |   address1: 000 Wright Divide
+
+23:28:06.440 | DEBUG    |   address2: Apt. 788
+
+23:28:06.440 | DEBUG    |   country: Canada
+
+23:28:06.440 | DEBUG    |   state: Florida
+
+23:28:06.440 | DEBUG    |   city: South Mark
+
+23:28:06.440 | DEBUG    |   zipcode: 43614
+
+23:28:06.499 | DEBUG    | Status code correct: 200

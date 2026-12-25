@@ -1,0 +1,33 @@
+23:28:06.200 | DEBUG    | New user details:
+
+23:28:06.200 | DEBUG    |   name: Tyler
+
+23:28:06.200 | DEBUG    |   email: c1448aa4_cmoore@example.org
+
+23:28:06.200 | DEBUG    |   title: Mr
+
+23:28:06.200 | DEBUG    |   birth_day: 1
+
+23:28:06.200 | DEBUG    |   birth_month: 9
+
+23:28:06.200 | DEBUG    |   birth_year: 1958
+
+23:28:06.200 | DEBUG    |   firstname: Tyler
+
+23:28:06.201 | DEBUG    |   lastname: Adkins
+
+23:28:06.201 | DEBUG    |   company: Myers, Allen and Garcia
+
+23:28:06.201 | DEBUG    |   address1: 9701 Scott Fall
+
+23:28:06.201 | DEBUG    |   address2: Suite 537
+
+23:28:06.201 | DEBUG    |   country: Singapore
+
+23:28:06.201 | DEBUG    |   state: Florida
+
+23:28:06.201 | DEBUG    |   city: Bartonborough
+
+23:28:06.201 | DEBUG    |   zipcode: 80708
+
+23:28:06.255 | DEBUG    | Status code correct: 200
